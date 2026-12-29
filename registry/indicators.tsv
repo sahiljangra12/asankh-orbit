@@ -1,0 +1,214 @@
+id	source	code	topics	title	unit	kind	decimals
+population-total	wdi	SP.POP.TOTL	population	Total population	people	count	0
+population-growth	wdi	SP.POP.GROW	population	Population growth	% per year	growth	2
+population-density	wdi	EN.POP.DNST	population	Population density	people per km²	rate	1
+population-ages-0-14	wdi	SP.POP.0014.TO.ZS	population	Population ages 0–14	% of total population	share	1
+population-ages-15-64	wdi	SP.POP.1564.TO.ZS	population	Population ages 15–64	% of total population	share	1
+population-ages-65-plus	wdi	SP.POP.65UP.TO.ZS	population	Population ages 65 and above	% of total population	share	1
+population-female	wdi	SP.POP.TOTL.FE.ZS	population	Female population	% of total population	share	1
+fertility-rate	wdi	SP.DYN.TFRT.IN	population	Fertility rate	births per woman	rate	2
+birth-rate	wdi	SP.DYN.CBRT.IN	population	Crude birth rate	per 1,000 people	rate	1
+death-rate	wdi	SP.DYN.CDRT.IN	population	Crude death rate	per 1,000 people	rate	1
+adolescent-fertility	wdi	SP.ADO.TFRT	population,health	Adolescent fertility rate	births per 1,000 women ages 15–19	rate	1
+net-migration	wdi	SM.POP.NETM	population	Net migration	people	balance	0
+refugees-by-asylum	wdi	SM.POP.RHCR.EA	population	Refugees by country of asylum (UNHCR mandate)	people	count	0
+refugees-by-origin	wdi	SM.POP.RHCR.EO	population	Refugees by country of origin (UNHCR mandate)	people	count	0
+dependency-ratio	wdi	SP.POP.DPND	population	Age dependency ratio	% of working-age population	rate	1
+dependency-ratio-old	wdi	SP.POP.DPND.OL	population	Old-age dependency ratio	% of working-age population	rate	1
+dependency-ratio-young	wdi	SP.POP.DPND.YG	population	Young-age dependency ratio	% of working-age population	rate	1
+gdp-current	wdi	NY.GDP.MKTP.CD	economy	GDP (current US$)	current US$	money-nominal	0
+gdp-constant	wdi	NY.GDP.MKTP.KD	economy	Real GDP (constant US$)	constant US$	money-real	0
+gdp-ppp	wdi	NY.GDP.MKTP.PP.KD	economy	GDP, PPP (constant international $)	constant international $	money-ppp	0
+gdp-growth	wdi	NY.GDP.MKTP.KD.ZG	economy	GDP growth	% per year	growth	1
+gdp-per-capita	wdi	NY.GDP.PCAP.CD	economy	GDP per capita (current US$)	current US$	money-nominal	0
+gdp-per-capita-constant	wdi	NY.GDP.PCAP.KD	economy	Real GDP per capita (constant US$)	constant US$	money-real	0
+gdp-per-capita-ppp	wdi	NY.GDP.PCAP.PP.KD	economy	GDP per capita, PPP (constant international $)	constant international $	money-ppp	0
+gdp-per-capita-growth	wdi	NY.GDP.PCAP.KD.ZG	economy	GDP per capita growth	% per year	growth	1
+inflation-consumer	wdi	FP.CPI.TOTL.ZG	economy	Inflation, consumer prices	% per year	growth	1
+inflation-gdp-deflator	wdi	NY.GDP.DEFL.KD.ZG	economy	Inflation, GDP deflator	% per year	growth	1
+gni-per-capita-atlas	wdi	NY.GNP.PCAP.CD	economy	GNI per capita, Atlas method	current US$	money-nominal	0
+gni-current	wdi	NY.GNP.MKTP.CD	economy	Gross national income (current US$)	current US$	money-nominal	0
+gni-per-capita-ppp	wdi	NY.GNP.PCAP.PP.CD	economy	GNI per capita, PPP (current international $)	current international $	money-ppp	0
+exports-share-gdp	wdi	NE.EXP.GNFS.ZS	economy	Exports of goods and services	% of GDP	ratio	1
+imports-share-gdp	wdi	NE.IMP.GNFS.ZS	economy	Imports of goods and services	% of GDP	ratio	1
+trade-share-gdp	wdi	NE.TRD.GNFS.ZS	economy	Trade openness	% of GDP	ratio	1
+trade-balance	wdi	NE.RSB.GNFS.ZS	economy	External balance on goods and services	% of GDP	balance	1
+current-account	wdi	BN.CAB.XOKA.GD.ZS	economy	Current account balance	% of GDP	balance	1
+fdi-inflows	wdi	BX.KLT.DINV.WD.GD.ZS	economy	Foreign direct investment, net inflows	% of GDP	balance	2
+government-consumption	wdi	NE.CON.GOVT.ZS	economy,governance	Government final consumption expenditure	% of GDP	ratio	1
+government-expense	wdi	GC.XPN.TOTL.GD.ZS	economy,governance	Government expense	% of GDP	ratio	1
+government-debt	wdi	GC.DOD.TOTL.GD.ZS	economy	Central government debt	% of GDP	ratio	1
+tax-revenue	wdi	GC.TAX.TOTL.GD.ZS	economy,governance	Tax revenue	% of GDP	ratio	1
+gross-savings	wdi	NY.GNS.ICTR.ZS	economy	Gross savings	% of GDP	balance	1
+capital-formation	wdi	NE.GDI.TOTL.ZS	economy	Gross capital formation	% of GDP	balance	1
+remittances	wdi	BX.TRF.PWKR.DT.GD.ZS	economy	Personal remittances received	% of GDP	ratio	2
+industry-value-added	wdi	NV.IND.TOTL.ZS	economy	Industry value added	% of GDP	ratio	1
+manufacturing-value-added	wdi	NV.IND.MANF.ZS	economy	Manufacturing value added	% of GDP	ratio	1
+services-value-added	wdi	NV.SRV.TOTL.ZS	economy	Services value added	% of GDP	ratio	1
+domestic-credit	wdi	FS.AST.PRVT.GD.ZS	economy	Domestic credit to private sector	% of GDP	ratio	1
+real-interest-rate	wdi	FR.INR.RINR	economy	Real interest rate	%	balance	1
+poverty-extreme	wdi	SI.POV.DDAY	poverty	Extreme poverty headcount ratio	% of population	share	1
+poverty-lower-middle	wdi	SI.POV.LMIC	poverty	Poverty headcount, lower-middle-income line	% of population	share	1
+poverty-upper-middle	wdi	SI.POV.UMIC	poverty	Poverty headcount, upper-middle-income line	% of population	share	1
+poverty-national	wdi	SI.POV.NAHC	poverty	Poverty headcount, national lines	% of population	share	1
+poverty-multidimensional	wdi	SI.POV.MDIM	poverty	Multidimensional poverty headcount	% of population	share	1
+gini-index	wdi	SI.POV.GINI	poverty	Gini index	index (0–100)	index	1
+income-share-top10	wdi	SI.DST.10TH.10	poverty	Income share held by highest 10%	% of income	share	1
+income-share-bottom20	wdi	SI.DST.FRST.20	poverty	Income share held by lowest 20%	% of income	share	1
+income-share-bottom10	wdi	SI.DST.FRST.10	poverty	Income share held by lowest 10%	% of income	share	1
+account-ownership	wdi	FX.OWN.TOTL.ZS	poverty	Account ownership at a financial institution or mobile-money provider	% of population ages 15+	share	1
+account-ownership-female	wdi	FX.OWN.TOTL.FE.ZS	poverty,governance	Account ownership, women	% of women ages 15+	share	1
+literacy-adult	wdi	SE.ADT.LITR.ZS	education	Adult literacy rate	% of people ages 15+	share	1
+literacy-youth	wdi	SE.ADT.1524.LT.ZS	education	Youth literacy rate	% of people ages 15–24	share	1
+enrollment-preprimary	wdi	SE.PRE.ENRR	education	Pre-primary school enrollment	% gross	ratio	1
+enrollment-primary	wdi	SE.PRM.ENRR	education	Primary school enrollment	% gross	ratio	1
+enrollment-secondary	wdi	SE.SEC.ENRR	education	Secondary school enrollment	% gross	ratio	1
+enrollment-tertiary	wdi	SE.TER.ENRR	education	Tertiary school enrollment	% gross	ratio	1
+completion-primary	wdi	SE.PRM.CMPT.ZS	education	Primary completion rate	% of relevant age group	ratio	1
+completion-lower-secondary	wdi	SE.SEC.CMPT.LO.ZS	education	Lower secondary completion rate	% of relevant age group	ratio	1
+education-spending	wdi	SE.XPD.TOTL.GD.ZS	education,governance	Government expenditure on education	% of GDP	ratio	1
+education-spending-budget	wdi	SE.XPD.TOTL.GB.ZS	education	Government expenditure on education, share of budget	% of government expenditure	share	1
+gender-parity-school	wdi	SE.ENR.PRSC.FM.ZS	education,governance	Gender parity index, primary and secondary enrollment	index (1 = parity)	index	2
+pupil-teacher-primary	wdi	SE.PRM.ENRL.TC.ZS	education	Pupil–teacher ratio, primary	pupils per teacher	rate	1
+out-of-school-primary	wdi	SE.PRM.UNER.ZS	education	Children out of school	% of primary school age	share	1
+attainment-upper-secondary	wdi	SE.SEC.CUAT.UP.ZS	education	Adults with at least completed upper secondary education	% of population ages 25+	share	1
+attainment-bachelors	wdi	SE.TER.CUAT.BA.ZS	education	Adults with at least a bachelor's degree	% of population ages 25+	share	1
+life-expectancy	wdi	SP.DYN.LE00.IN	health,population	Life expectancy at birth	years	years	1
+life-expectancy-female	wdi	SP.DYN.LE00.FE.IN	health,population	Life expectancy at birth, female	years	years	1
+life-expectancy-male	wdi	SP.DYN.LE00.MA.IN	health,population	Life expectancy at birth, male	years	years	1
+infant-mortality	wdi	SP.DYN.IMRT.IN	health	Infant mortality rate	per 1,000 live births	rate	1
+under5-mortality	wdi	SH.DYN.MORT	health	Under-5 mortality rate	per 1,000 live births	rate	1
+neonatal-mortality	wdi	SH.DYN.NMRT	health	Neonatal mortality rate	per 1,000 live births	rate	1
+maternal-mortality	wdi	SH.STA.MMRT	health	Maternal mortality ratio	per 100,000 live births	rate	0
+health-spending-gdp	wdi	SH.XPD.CHEX.GD.ZS	health,governance	Current health expenditure	% of GDP	ratio	1
+health-spending-per-capita	wdi	SH.XPD.CHEX.PC.CD	health	Current health expenditure per capita	current US$	money-nominal	0
+health-out-of-pocket	wdi	SH.XPD.OOPC.CH.ZS	health	Out-of-pocket health expenditure	% of current health expenditure	share	1
+hospital-beds	wdi	SH.MED.BEDS.ZS	health	Hospital beds	per 1,000 people	rate	1
+physicians	wdi	SH.MED.PHYS.ZS	health	Physicians	per 1,000 people	rate	2
+nurses	wdi	SH.MED.NUMW.P3	health	Nurses and midwives	per 1,000 people	rate	2
+immunization-dpt	wdi	SH.IMM.IDPT	health	Immunization, DPT	% of children ages 12–23 months	share	0
+immunization-measles	wdi	SH.IMM.MEAS	health	Immunization, measles	% of children ages 12–23 months	share	0
+uhc-index	wdi	SH.UHC.SRVS.CV.XD	health	Universal health coverage service index	index (0–100)	index	0
+skilled-birth	wdi	SH.STA.BRTC.ZS	health	Births attended by skilled health staff	% of births	share	1
+tuberculosis-incidence	wdi	SH.TBS.INCD	health	Incidence of tuberculosis	per 100,000 people	rate	0
+hiv-prevalence	wdi	SH.DYN.AIDS.ZS	health	Prevalence of HIV	% of population ages 15–49	share	1
+diabetes-prevalence	wdi	SH.STA.DIAB.ZS	health	Diabetes prevalence	% of population ages 20–79	share	1
+stunting	wdi	SH.STA.STNT.ME.ZS	health,agriculture	Child stunting (modeled estimate)	% of children under 5	share	1
+overweight-children	wdi	SH.STA.OWGH.ME.ZS	health	Child overweight (modeled estimate)	% of children under 5	share	1
+road-traffic-deaths	wdi	SH.STA.TRAF.P5	health,infrastructure	Mortality from road traffic injury	per 100,000 people	rate	1
+co2-emissions	wdi	EN.GHG.CO2.MT.CE.AR5	climate	Carbon dioxide emissions, excluding land use	Mt CO₂e	count	1
+co2-per-capita	wdi	EN.GHG.CO2.PC.CE.AR5	climate	Carbon dioxide emissions per capita, excluding land use	t CO₂e per person	rate	2
+ghg-emissions	wdi	EN.GHG.ALL.MT.CE.AR5	climate	Greenhouse gas emissions, excluding land use	Mt CO₂e	count	1
+ghg-per-capita	wdi	EN.GHG.ALL.PC.CE.AR5	climate	Greenhouse gas emissions per capita, excluding land use	t CO₂e per person	rate	2
+methane-emissions	wdi	EN.GHG.CH4.MT.CE.AR5	climate	Methane emissions, excluding land use	Mt CO₂e	count	1
+nitrous-oxide-emissions	wdi	EN.GHG.N2O.MT.CE.AR5	climate	Nitrous oxide emissions, excluding land use	Mt CO₂e	count	1
+co2-intensity-gdp	wdi	EN.GHG.CO2.RT.GDP.PP.KD	climate	Carbon intensity of GDP	kg CO₂e per PPP $ of GDP	rate	3
+forest-area	wdi	AG.LND.FRST.ZS	climate	Forest area	% of land area	share	1
+pm25-exposure	wdi	EN.ATM.PM25.MC.M3	climate,health,cities	PM2.5 air pollution, mean annual exposure	µg per m³	rate	1
+pm25-above-who	wdi	EN.ATM.PM25.MC.ZS	climate,cities	Population exposed to PM2.5 above WHO guideline	% of population	share	1
+protected-terrestrial	wdi	ER.LND.PTLD.ZS	climate	Terrestrial protected areas	% of land area	share	1
+protected-marine	wdi	ER.MRN.PTMR.ZS	climate	Marine protected areas	% of territorial waters	share	1
+freshwater-per-capita	wdi	ER.H2O.INTR.PC	climate	Renewable internal freshwater resources per capita	m³ per person	rate	0
+freshwater-withdrawals	wdi	ER.H2O.FWTL.ZS	climate	Annual freshwater withdrawals	% of internal resources	ratio	1
+water-stress	wdi	ER.H2O.FWST.ZS	climate	Level of water stress	% of available freshwater	ratio	1
+resource-rents	wdi	NY.GDP.TOTL.RT.ZS	climate,economy	Total natural resources rents	% of GDP	ratio	1
+electricity-access	wdi	EG.ELC.ACCS.ZS	energy,infrastructure	Access to electricity	% of population	share	1
+electricity-access-rural	wdi	EG.ELC.ACCS.RU.ZS	energy,infrastructure	Access to electricity, rural	% of rural population	share	1
+electricity-access-urban	wdi	EG.ELC.ACCS.UR.ZS	energy,cities	Access to electricity, urban	% of urban population	share	1
+electricity-consumption	wdi	EG.USE.ELEC.KH.PC	energy	Electric power consumption per capita	kWh per person	rate	0
+renewable-energy-share	wdi	EG.FEC.RNEW.ZS	energy,climate	Renewable energy consumption	% of total final energy consumption	share	1
+renewable-electricity-output	wdi	EG.ELC.RNEW.ZS	energy	Renewable electricity output	% of total electricity output	share	1
+fossil-fuel-consumption	wdi	EG.USE.COMM.FO.ZS	energy	Fossil fuel energy consumption	% of total energy use	share	1
+energy-intensity	wdi	EG.EGY.PRIM.PP.KD	energy	Energy intensity level of primary energy	MJ per PPP $ of GDP	rate	2
+energy-use	wdi	EG.USE.PCAP.KG.OE	energy	Energy use per capita	kg of oil equivalent per person	rate	0
+energy-imports	wdi	EG.IMP.CONS.ZS	energy	Energy imports, net	% of energy use	balance	1
+clean-cooking	wdi	EG.CFT.ACCS.ZS	energy	Access to clean fuels and technologies for cooking	% of population	share	1
+grid-losses	wdi	EG.ELC.LOSS.ZS	energy,infrastructure	Electric power transmission and distribution losses	% of output	share	1
+electricity-coal	wdi	EG.ELC.COAL.ZS	energy	Electricity production from coal	% of total	share	1
+electricity-nuclear	wdi	EG.ELC.NUCL.ZS	energy	Electricity production from nuclear	% of total	share	1
+electricity-hydro	wdi	EG.ELC.HYRO.ZS	energy	Electricity production from hydroelectric sources	% of total	share	1
+internet-users	wdi	IT.NET.USER.ZS	technology,infrastructure	Individuals using the Internet	% of population	share	1
+broadband	wdi	IT.NET.BBND.P2	technology,infrastructure	Fixed broadband subscriptions	per 100 people	rate	1
+mobile-subscriptions	wdi	IT.CEL.SETS.P2	technology	Mobile cellular subscriptions	per 100 people	rate	0
+fixed-telephone	wdi	IT.MLT.MAIN.P2	technology	Fixed telephone subscriptions	per 100 people	rate	1
+secure-servers	wdi	IT.NET.SECR.P6	technology,infrastructure	Secure Internet servers	per million people	rate	0
+hightech-exports	wdi	TX.VAL.TECH.MF.ZS	technology,innovation	High-technology exports	% of manufactured exports	share	1
+ict-goods-exports	wdi	TX.VAL.ICTG.ZS.UN	technology	ICT goods exports	% of total goods exports	share	1
+ict-service-exports	wdi	BX.GSR.CCIS.ZS	technology	ICT service exports	% of service exports	share	1
+unemployment	wdi	SL.UEM.TOTL.ZS	employment	Unemployment (modeled ILO estimate)	% of labor force	share	1
+unemployment-female	wdi	SL.UEM.TOTL.FE.ZS	employment	Unemployment, female (modeled ILO estimate)	% of female labor force	share	1
+unemployment-male	wdi	SL.UEM.TOTL.MA.ZS	employment	Unemployment, male (modeled ILO estimate)	% of male labor force	share	1
+unemployment-youth	wdi	SL.UEM.1524.ZS	employment	Youth unemployment (modeled ILO estimate)	% of labor force ages 15–24	share	1
+labor-participation	wdi	SL.TLF.CACT.ZS	employment	Labor force participation rate	% of population ages 15+	share	1
+labor-participation-female	wdi	SL.TLF.CACT.FE.ZS	employment,governance	Female labor force participation rate	% of female population ages 15+	share	1
+labor-participation-male	wdi	SL.TLF.CACT.MA.ZS	employment	Male labor force participation rate	% of male population ages 15+	share	1
+employment-ratio	wdi	SL.EMP.TOTL.SP.ZS	employment	Employment-to-population ratio	% of population ages 15+	share	1
+employment-agriculture	wdi	SL.AGR.EMPL.ZS	employment,agriculture	Employment in agriculture	% of total employment	share	1
+employment-industry	wdi	SL.IND.EMPL.ZS	employment	Employment in industry	% of total employment	share	1
+employment-services	wdi	SL.SRV.EMPL.ZS	employment	Employment in services	% of total employment	share	1
+vulnerable-employment	wdi	SL.EMP.VULN.ZS	employment	Vulnerable employment	% of total employment	share	1
+self-employed	wdi	SL.EMP.SELF.ZS	employment	Self-employed	% of total employment	share	1
+labor-productivity	wdi	SL.GDP.PCAP.EM.KD	employment	GDP per person employed, PPP	constant international $	money-ppp	0
+neet-youth	wdi	SL.UEM.NEET.ZS	employment,education	Youth not in education, employment or training	% of youth population	share	1
+agricultural-land	wdi	AG.LND.AGRI.ZS	agriculture	Agricultural land	% of land area	share	1
+arable-land	wdi	AG.LND.ARBL.ZS	agriculture	Arable land	% of land area	share	1
+cereal-yield	wdi	AG.YLD.CREL.KG	agriculture	Cereal yield	kg per hectare	rate	0
+food-production-index	wdi	AG.PRD.FOOD.XD	agriculture	Food production index	index (2014–2016 = 100)	index	1
+crop-production-index	wdi	AG.PRD.CROP.XD	agriculture	Crop production index	index (2014–2016 = 100)	index	1
+livestock-production-index	wdi	AG.PRD.LVSK.XD	agriculture	Livestock production index	index (2014–2016 = 100)	index	1
+fertilizer-consumption	wdi	AG.CON.FERT.ZS	agriculture	Fertilizer consumption	kg per hectare of arable land	rate	1
+undernourishment	wdi	SN.ITK.DEFC.ZS	agriculture,health	Prevalence of undernourishment	% of population	share	1
+food-insecurity	wdi	SN.ITK.MSFI.ZS	agriculture,poverty	Moderate or severe food insecurity	% of population	share	1
+agriculture-value-added	wdi	NV.AGR.TOTL.ZS	agriculture,economy	Agriculture, forestry and fishing value added	% of GDP	ratio	1
+rural-population	wdi	SP.RUR.TOTL.ZS	agriculture,population	Rural population	% of total population	share	1
+water-basic	wdi	SH.H2O.BASW.ZS	infrastructure	At least basic drinking water services	% of population	share	1
+water-safe	wdi	SH.H2O.SMDW.ZS	infrastructure	Safely managed drinking water services	% of population	share	1
+sanitation-basic	wdi	SH.STA.BASS.ZS	infrastructure	At least basic sanitation services	% of population	share	1
+sanitation-safe	wdi	SH.STA.SMSS.ZS	infrastructure	Safely managed sanitation services	% of population	share	1
+open-defecation	wdi	SH.STA.ODFC.ZS	infrastructure	People practicing open defecation	% of population	share	1
+logistics-index	wdi	LP.LPI.OVRL.XQ	infrastructure	Logistics performance index	index (1–5)	index	2
+air-passengers	wdi	IS.AIR.PSGR	infrastructure	Air transport, passengers carried	passengers	count	0
+rail-lines	wdi	IS.RRS.TOTL.KM	infrastructure	Rail lines	total route-km	count	0
+container-traffic	wdi	IS.SHP.GOOD.TU	infrastructure	Container port traffic	20-foot equivalent units	count	0
+women-parliament	wdi	SG.GEN.PARL.ZS	governance	Seats held by women in national parliaments	% of seats	share	1
+women-business-law	wdi	SG.LAW.INDX	governance	Women, Business and the Law index	index (0–100)	index	1
+oda-received-gni	wdi	DT.ODA.ODAT.GN.ZS	governance	Net official development assistance received	% of GNI	balance	2
+oda-per-capita	wdi	DT.ODA.ODAT.PC.ZS	governance	Net official development assistance received per capita	current US$	balance	1
+military-expenditure	wdi	MS.MIL.XPND.GD.ZS	governance	Military expenditure	% of GDP	ratio	1
+statistical-performance	wdi	IQ.SPI.OVRL	governance	Statistical performance indicators, overall score	index (0–100)	index	1
+hdi	hdr	hdi	governance	Human Development Index	index (0–1)	index	3
+hdi-female	hdr	hdi_f	governance	Human Development Index, female	index (0–1)	index	3
+hdi-male	hdr	hdi_m	governance	Human Development Index, male	index (0–1)	index	3
+inequality-adjusted-hdi	hdr	ihdi	governance,poverty	Inequality-adjusted Human Development Index	index (0–1)	index	3
+gender-inequality-index	hdr	gii	governance	Gender Inequality Index	index (0–1)	index	3
+gender-development-index	hdr	gdi	governance	Gender Development Index	index (1 = parity)	index	3
+expected-schooling	hdr	eys	education	Expected years of schooling	years	years	1
+mean-schooling	hdr	mys	education	Mean years of schooling	years	years	1
+rd-expenditure	wdi	GB.XPD.RSDV.GD.ZS	innovation,technology	Research and development expenditure	% of GDP	ratio	2
+researchers	wdi	SP.POP.SCIE.RD.P6	innovation	Researchers in R&D	per million people	rate	0
+rd-technicians	wdi	SP.POP.TECH.RD.P6	innovation	Technicians in R&D	per million people	rate	0
+patents-resident	wdi	IP.PAT.RESD	innovation,technology	Patent applications, residents	applications	count	0
+patents-nonresident	wdi	IP.PAT.NRES	innovation	Patent applications, nonresidents	applications	count	0
+trademarks	wdi	IP.TMK.TOTL	innovation	Trademark applications	applications	count	0
+journal-articles	wdi	IP.JRN.ARTC.SC	innovation,technology	Scientific and technical journal articles	articles	count	0
+ip-receipts	wdi	BX.GSR.ROYL.CD	innovation	Charges for the use of intellectual property, receipts	current US$	money-nominal	0
+urban-population-share	wdi	SP.URB.TOTL.IN.ZS	cities,population	Urban population	% of total population	share	1
+urban-population	wdi	SP.URB.TOTL	cities	Urban population, total	people	count	0
+urban-growth	wdi	SP.URB.GROW	cities	Urban population growth	% per year	growth	2
+largest-city-share	wdi	EN.URB.LCTY.UR.ZS	cities	Population in the largest city	% of urban population	share	1
+agglomerations-million	wdi	EN.URB.MCTY.TL.ZS	cities	Population in urban agglomerations of more than 1 million	% of total population	share	1
+slum-population	wdi	EN.POP.SLUM.UR.ZS	cities	Population living in slums	% of urban population	share	1
+sanitation-urban	wdi	SH.STA.BASS.UR.ZS	cities	At least basic sanitation services, urban	% of urban population	share	1
+water-urban	wdi	SH.H2O.BASW.UR.ZS	cities	At least basic drinking water services, urban	% of urban population	share	1
+co2-consumption-per-capita	owid-co2	consumption_co2_per_capita	climate	Consumption-based CO₂ emissions per capita	t CO₂ per person	rate	2
+co2-territorial-gcp	owid-co2	co2	climate	Fossil CO₂ emissions (Global Carbon Budget)	Mt CO₂	count	1
+co2-territorial-pc-gcp	owid-co2	co2_per_capita	climate	Fossil CO₂ emissions per capita (Global Carbon Budget)	t CO₂ per person	rate	2
+co2-cumulative-share	owid-co2	share_global_cumulative_co2	climate	Share of global cumulative fossil CO₂ emissions	% of world total	share	2
+co2-traded	owid-co2	trade_co2_share	climate	CO₂ embedded in trade	% of territorial emissions	balance	1
+solar-electricity-share	owid-energy	solar_share_elec	energy	Solar share of electricity generation	% of generation	share	1
+wind-electricity-share	owid-energy	wind_share_elec	energy	Wind share of electricity generation	% of generation	share	1
+renewable-electricity-share	owid-energy	renewables_share_elec	energy	Renewable share of electricity generation (Ember)	% of generation	share	1
+fossil-electricity-share	owid-energy	fossil_share_elec	energy	Fossil share of electricity generation (Ember)	% of generation	share	1
+electricity-carbon-intensity	owid-energy	carbon_intensity_elec	energy,climate	Carbon intensity of electricity	g CO₂e per kWh	rate	0
+electricity-generation	owid-energy	electricity_generation	energy	Electricity generation	TWh	count	1
+electricity-demand-per-capita	owid-energy	electricity_demand_per_capita	energy	Electricity demand per person	kWh per person	rate	0
