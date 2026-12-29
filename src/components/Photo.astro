@@ -4,4 +4,4 @@ interface Props { name: string; eager?: boolean; tile?: boolean; high?: boolean 
 const { name, eager, tile, high } = Astro.props, p = photo(name);
 ---
 {tile ? <img class="ph-img" src={url(high ? p.p : p.m)} alt="" width={high ? 1200 : 1300} height={high ? 1800 : 731} loading="lazy" decoding="async" /> :
-<picture><source media="(max-width:1100px) and (orientation:portrait)" srcset={url(p.p)} /><source media="(max-width:1300px)" srcset={url(p.m2 ?? p.l)} /><img class="ph-img" src={url(p.l)} alt={p.alt} style={p.pos && `object-position:${p.pos}`} width="1920" height="1080" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding="async" /></picture>}
+<picture><source media="(max-width:1100px) and (orientation:portrait)" srcset={url(p.p)} /><source media="(max-width:1300px) and (max-resolution:1.4dppx)" srcset={url(p.m2 ?? p.l)} /><img class="ph-img" src={url(p.l)} alt={p.alt} style={p.pos && `object-position:${p.pos}`} width="1920" height="1080" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding={eager ? 'sync' : 'async'} /></picture>}
