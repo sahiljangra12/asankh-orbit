@@ -12,5 +12,5 @@ print("\n### Automation\n| Workflow | Runs | Failed | Minutes |\n|---|---|---|--
 for n in sorted({r["name"] for r in runs}):
     g = [r for r in runs if r["name"] == n]; mins = sum((dt.datetime.fromisoformat(r["updatedAt"]) - dt.datetime.fromisoformat(r["startedAt"])).total_seconds() for r in g) / 60; print(f"| {n} | {len(g)} | {sum(r['conclusion'] == 'failure' for r in g)} | {mins:.0f} |")
 print("\nActions minutes are free for public repositories.\n\n### Waiting for a person\n- Research status: no study has been reviewed by an outside expert.\n- Approve unit or definition changes in registry/approved-changes.json when a series is on hold for that reason.")
-for f in ("cross.log", "repro.log"):
+for f in ("cross.log", "repro.log", "links.log"):
     if Path(f).exists(): print(f"\n### {f}\n```\n{Path(f).read_text()[-2500:]}\n```")

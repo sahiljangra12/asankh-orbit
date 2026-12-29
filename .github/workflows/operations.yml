@@ -15,6 +15,10 @@ permissions:
   contents: read
 concurrency:
   group: operations
+# With this shell a failed command stops the job even when its output is piped to tee.
+defaults:
+  run:
+    shell: bash
 jobs:
   health:
     if: vars.AUTOMATION_PAUSED != 'true' && (github.event.schedule == '11 22 * * *' || inputs.task == 'health')
@@ -54,6 +58,9 @@ jobs:
         run: |
           python3 pipeline/crosscheck.py snapshot/current | tee cross.log
           for i in $(ls research/investigations | grep ^AO-); do make -s reproduce RESEARCH_ID=$i; done | tee repro.log
+      - name: Check the links to other Sahil Lab sites
+        if: ${{ !cancelled() }}
+        run: node scripts/check-links.mjs | tee links.log
       - name: Weekly report
         if: always()
         run: python3 scripts/weekly_report.py | tee weekly-report.md >> "$GITHUB_STEP_SUMMARY"

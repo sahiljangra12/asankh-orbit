@@ -20,6 +20,10 @@ permissions:
 concurrency:
   group: refresh-data
   cancel-in-progress: false
+# With this shell a failed command stops the job even when its output is piped to tee.
+defaults:
+  run:
+    shell: bash
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -50,7 +54,7 @@ jobs:
         run: |
           mkdir -p /tmp/prev
           if git fetch -q --depth 1 origin data; then git archive FETCH_HEAD | tar -x -C /tmp/prev; fi
-          ls -R /tmp/prev | head -20
+          ls -R /tmp/prev
       - name: Fetch, validate and compare
         id: refresh
         if: steps.gate.outputs.go == 'true'
