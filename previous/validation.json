@@ -1,0 +1,4559 @@
+{
+ "population-total": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. LBN, SYC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 2715.0,
+   "median": 6835222.0,
+   "max": 8216360214.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-growth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 33 entities, e.g. BEN, BIH, BTN, ERI, ETH, GNB"
+  ],
+  "stats": {
+   "n": 17193,
+   "entities": 265,
+   "min": -27.4707864795381,
+   "median": 1.68866980012568,
+   "max": 21.4259113885264
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-density": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 22 entities, e.g. ARB, CEB, CSS, ECA, ECS, ECU"
+  ],
+  "stats": {
+   "n": 15558,
+   "entities": 264,
+   "min": 0.0986245244366403,
+   "median": 57.556873476936644,
+   "max": 21530.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-ages-0-14": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 10.2044670479846,
+   "median": 35.55393305417145,
+   "max": 54.6980585850296
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-ages-15-64": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 36.4287424284172,
+   "median": 59.64362569513325,
+   "max": 85.249493997149
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-ages-65-plus": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAF"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 0.862464636843677,
+   "median": 4.516199362270585,
+   "max": 37.3192825810471
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. CUW, MHL, RWA, VUT"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 23.8179934937608,
+   "median": 50.3185174320128,
+   "max": 55.9049795444806
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "fertility-rate": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. IRQ"
+  ],
+  "stats": {
+   "n": 17193,
+   "entities": 265,
+   "min": 0.582,
+   "median": 3.315,
+   "max": 8.864
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "birth-rate": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. KHM, KWT"
+  ],
+  "stats": {
+   "n": 17195,
+   "entities": 265,
+   "min": 3.519,
+   "median": 26.448,
+   "max": 57.613
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "death-rate": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 36 entities, e.g. ARM, ASM, BDI, BGD, BIH, CAF"
+  ],
+  "stats": {
+   "n": 17195,
+   "entities": 265,
+   "min": 0.841,
+   "median": 9.1,
+   "max": 153.963
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "adolescent-fertility": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 17225,
+   "entities": 265,
+   "min": 0.465,
+   "median": 60.93,
+   "max": 229.604
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "net-migration": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 100 entities, e.g. ARE, ARM, AZE, BEN, BGR, BHR"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": -10308971.0,
+   "median": -1128.0,
+   "max": 10261166.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "refugees-by-asylum": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 117 entities, e.g. AFG, AGO, ALB, ARE, ARG, AUS"
+  ],
+  "stats": {
+   "n": 10522,
+   "entities": 237,
+   "min": 0.0,
+   "median": 25630.5,
+   "max": 31637408.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "refugees-by-origin": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 78 entities, e.g. ARM, BFA, BGD, BOL, BRA, CAN"
+  ],
+  "stats": {
+   "n": 10188,
+   "entities": 251,
+   "min": 0.0,
+   "median": 6222.5,
+   "max": 31302644.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "dependency-ratio": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 17.3027784465212,
+   "median": 67.79626408636045,
+   "max": 174.508438987093
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "dependency-ratio-old": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 1.01168720316911,
+   "median": 7.833473448719225,
+   "max": 74.7919267582189
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "dependency-ratio-young": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 14.6900594581344,
+   "median": 59.38290284367725,
+   "max": 144.877837245661
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-current": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 12 entities, e.g. CHN, EAP, ETH, GHA, GNQ, GUY"
+  ],
+  "stats": {
+   "n": 14786,
+   "entities": 262,
+   "min": 2585955.87411804,
+   "median": 18225965145.5862,
+   "max": 118618878739043.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-constant": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. GUY, YEM"
+  ],
+  "stats": {
+   "n": 14572,
+   "entities": 261,
+   "min": 10288334.1690648,
+   "median": 36143535616.1752,
+   "max": 99875204961421.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. GUY"
+  ],
+  "stats": {
+   "n": 8714,
+   "entities": 247,
+   "min": 27419264.0702805,
+   "median": 111678458185.5715,
+   "max": 180493383831582.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-growth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. LBR, TZA"
+  ],
+  "stats": {
+   "n": 14400,
+   "entities": 262,
+   "min": -64.0471069734517,
+   "median": 3.80020428203356,
+   "max": 149.972963487965
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. CHN, GIN, GNQ, GUY, IRQ, ZWE"
+  ],
+  "stats": {
+   "n": 14816,
+   "entities": 262,
+   "min": 11.8013216738981,
+   "median": 1986.693984433535,
+   "max": 312316.953230325
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-per-capita-constant": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. GUY"
+  ],
+  "stats": {
+   "n": 14572,
+   "entities": 261,
+   "min": 122.67890096177,
+   "median": 3768.989152931485,
+   "max": 254669.557570274
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-per-capita-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. GUY"
+  ],
+  "stats": {
+   "n": 8714,
+   "entities": 247,
+   "min": 510.82282292831,
+   "median": 12057.90451196855,
+   "max": 174569.611322003
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-per-capita-growth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. LBR, TZA"
+  ],
+  "stats": {
+   "n": 14400,
+   "entities": 262,
+   "min": -64.4235820475057,
+   "median": 2.1336793119804502,
+   "max": 140.490577857747
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "inflation-consumer": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 30 entities, e.g. AGO, ALB, ARM, AZE, BGR, BLR"
+  ],
+  "stats": {
+   "n": 11545,
+   "entities": 241,
+   "min": -17.6404240920371,
+   "median": 4.81506167461512,
+   "max": 65374.0820842087
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "inflation-gdp-deflator": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 42 entities, e.g. AGO, ALB, ARG, ARM, AZE, BGD"
+  ],
+  "stats": {
+   "n": 14251,
+   "entities": 261,
+   "min": -98.7038313429228,
+   "median": 5.19536553184503,
+   "max": 225652.234993614
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gni-per-capita-atlas": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. GUY, IRQ"
+  ],
+  "stats": {
+   "n": 13222,
+   "entities": 255,
+   "min": 10.0,
+   "median": 2160.730078508915,
+   "max": 149760.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gni-current": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. CHN, EAP, ETH, GHA, GNQ, GUY"
+  ],
+  "stats": {
+   "n": 13902,
+   "entities": 257,
+   "min": 5078956.21010191,
+   "median": 18546803293.92785,
+   "max": 118033410327245.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gni-per-capita-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. GUY"
+  ],
+  "stats": {
+   "n": 8518,
+   "entities": 250,
+   "min": 280.0,
+   "median": 8500.0,
+   "max": 159000.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "exports-share-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. COM"
+  ],
+  "stats": {
+   "n": 11473,
+   "entities": 239,
+   "min": 0.0,
+   "median": 26.7863453247579,
+   "max": 433.836003770028
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "imports-share-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. COM, CUB, RUS"
+  ],
+  "stats": {
+   "n": 11544,
+   "entities": 240,
+   "min": 0.0,
+   "median": 30.802759150446448,
+   "max": 429.359095193214
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "trade-share-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. COM, CUB, VEN"
+  ],
+  "stats": {
+   "n": 11197,
+   "entities": 239,
+   "min": 0.0,
+   "median": 60.1125517490239,
+   "max": 863.195098963242
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "trade-balance": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. ALB, COM"
+  ],
+  "stats": {
+   "n": 11448,
+   "entities": 239,
+   "min": -164.794852760272,
+   "median": -1.79272480336536,
+   "max": 78.7885351238178
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "current-account": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 7797,
+   "entities": 200,
+   "min": -147.997312487613,
+   "median": -2.75588125508464,
+   "max": 311.746057299892
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "fdi-inflows": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 12 entities, e.g. AUT, BRN, CYP, GIN, IRQ, KWT"
+  ],
+  "stats": {
+   "n": 12049,
+   "entities": 251,
+   "min": -1303.10826691135,
+   "median": 1.50925042253521,
+   "max": 1709.82723167558
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "government-consumption": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. COM, NIC, VEN"
+  ],
+  "stats": {
+   "n": 10861,
+   "entities": 227,
+   "min": 0.0,
+   "median": 15.2256954146802,
+   "max": 147.735003637192
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "government-expense": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 5 entities, e.g. AFE, HPC, LDC, NIC, SDN"
+  ],
+  "stats": {
+   "n": 5221,
+   "entities": 190,
+   "min": 2.04576770561336,
+   "median": 25.5420457215706,
+   "max": 832.300789795794
+  },
+  "withheld": [
+   {
+    "entity": "HPC",
+    "year": 2020,
+    "source_value": 1191.49889206004,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2023,
+    "source_value": 167202.884489903,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2020,
+    "source_value": 139921.932737845,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2019,
+    "source_value": 86335.6684165254,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2018,
+    "source_value": 78846.8864166801,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2017,
+    "source_value": 72847.1787198845,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   }
+  ],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "government-debt": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. PER"
+  ],
+  "stats": {
+   "n": 1810,
+   "entities": 119,
+   "min": 0.277603198530483,
+   "median": 49.3938221312351,
+   "max": 865.873242919908
+  },
+  "withheld": [
+   {
+    "entity": "DOM",
+    "year": 2024,
+    "source_value": -0.238334288371614,
+    "reason": "Gross government debt cannot be negative."
+   },
+   {
+    "entity": "NAM",
+    "year": 2012,
+    "source_value": -1.17072566818484,
+    "reason": "Gross government debt cannot be negative."
+   },
+   {
+    "entity": "SOM",
+    "year": 2024,
+    "source_value": 345062.793087949,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2022,
+    "source_value": 1152868.42993107,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2021,
+    "source_value": 1220628.25016928,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "ESP",
+    "year": 1971,
+    "source_value": 1768.64893323575,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "ESP",
+    "year": 1970,
+    "source_value": 2003.94175624302,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   }
+  ],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "tax-revenue": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. AFE, IDX, LDC"
+  ],
+  "stats": {
+   "n": 5707,
+   "entities": 197,
+   "min": 0.0406834376060833,
+   "median": 15.9028434483155,
+   "max": 638.661722364669
+  },
+  "withheld": [
+   {
+    "entity": "SOM",
+    "year": 2024,
+    "source_value": 61004.9260029613,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2023,
+    "source_value": 54485.7221322947,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2022,
+    "source_value": 47327.929224515,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2021,
+    "source_value": 44287.266421263,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2020,
+    "source_value": 41304.3011821295,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2019,
+    "source_value": 49782.0410477652,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2018,
+    "source_value": 54660.5266545576,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 2017,
+    "source_value": 43399.9259529184,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   }
+  ],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gross-savings": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 8087,
+   "entities": 223,
+   "min": -128.956793224492,
+   "median": 22.2000992430884,
+   "max": 372.975197494274
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "capital-formation": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. COM"
+  ],
+  "stats": {
+   "n": 10877,
+   "entities": 227,
+   "min": -63.1222288206298,
+   "median": 23.2850050640196,
+   "max": 76.7823246780685
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "remittances": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. ABW, CAF, ETH, GHA, KWT, MDV"
+  ],
+  "stats": {
+   "n": 9274,
+   "entities": 246,
+   "min": 2.88918074404212e-05,
+   "median": 1.37667659276083,
+   "max": 235.927952657648
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "industry-value-added": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. COM, EAS, VEN"
+  ],
+  "stats": {
+   "n": 11433,
+   "entities": 256,
+   "min": 0.0,
+   "median": 26.2071926714792,
+   "max": 115.483988395994
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "manufacturing-value-added": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. DZA, PER, PLW, VEN"
+  ],
+  "stats": {
+   "n": 10073,
+   "entities": 251,
+   "min": 0.0,
+   "median": 12.5265708578114,
+   "max": 56.5807883790818
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "services-value-added": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. COM, NPL, PER, VEN"
+  ],
+  "stats": {
+   "n": 10840,
+   "entities": 253,
+   "min": 0.0,
+   "median": 51.52700055638345,
+   "max": 98.618307392507
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "domestic-credit": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. HPC, LDC"
+  ],
+  "stats": {
+   "n": 9933,
+   "entities": 234,
+   "min": 0.00772579694202912,
+   "median": 32.4638682094059,
+   "max": 983.828458533013
+  },
+  "withheld": [
+   {
+    "entity": "SOM",
+    "year": 1989,
+    "source_value": 7600.64128254645,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 1988,
+    "source_value": 2818.47522641047,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SOM",
+    "year": 1987,
+    "source_value": 1826.64370194803,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2011,
+    "source_value": 2074.25247885746,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2010,
+    "source_value": 2193.64546988431,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2009,
+    "source_value": 1963.74605309447,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2008,
+    "source_value": 1753.81740371534,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2007,
+    "source_value": 1508.49833719341,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2006,
+    "source_value": 1469.85479185556,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2005,
+    "source_value": 1476.46415958551,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2004,
+    "source_value": 1165.45334540679,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 2003,
+    "source_value": 1010.42393007393,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1995,
+    "source_value": 1115.05757695171,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1994,
+    "source_value": 1034.24612873715,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1993,
+    "source_value": 1074.47644137231,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1967,
+    "source_value": 1053.67142205932,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1966,
+    "source_value": 2072.71597240754,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1965,
+    "source_value": 1838.58336482449,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1964,
+    "source_value": 1803.64234911586,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1963,
+    "source_value": 2024.76864483183,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1962,
+    "source_value": 2053.20264351182,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1961,
+    "source_value": 2169.63649575632,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   },
+   {
+    "entity": "SYR",
+    "year": 1960,
+    "source_value": 2526.88269043997,
+    "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+   }
+  ],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "real-interest-rate": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. BGR, NIC"
+  ],
+  "stats": {
+   "n": 4779,
+   "entities": 148,
+   "min": -97.693477115506,
+   "median": 5.45217630875773,
+   "max": 628.319666268084
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "poverty-extreme": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. BLR, KAZ, MDA"
+  ],
+  "stats": {
+   "n": 3013,
+   "entities": 186,
+   "min": 0.0,
+   "median": 3.2,
+   "max": 97.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "poverty-lower-middle": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. POL"
+  ],
+  "stats": {
+   "n": 3013,
+   "entities": 186,
+   "min": 0.0,
+   "median": 8.3,
+   "max": 99.7
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "poverty-upper-middle": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. POL"
+  ],
+  "stats": {
+   "n": 3013,
+   "entities": 186,
+   "min": 0.0,
+   "median": 31.2,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "poverty-national": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1185,
+   "entities": 161,
+   "min": 0.0,
+   "median": 20.6,
+   "max": 82.3
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gini-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2434,
+   "entities": 171,
+   "min": 20.2,
+   "median": 35.3,
+   "max": 71.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "income-share-top10": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2434,
+   "entities": 171,
+   "min": 18.2,
+   "median": 27.0,
+   "max": 61.5
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "income-share-bottom20": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2434,
+   "entities": 171,
+   "min": 1.1,
+   "median": 7.0,
+   "max": 11.7
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "income-share-bottom10": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2434,
+   "entities": 171,
+   "min": 0.2,
+   "median": 2.7,
+   "max": 5.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "account-ownership": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 939,
+   "entities": 208,
+   "min": 0.404911517118832,
+   "median": 58.8434986936505,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "account-ownership-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 913,
+   "entities": 206,
+   "min": 2.95357740083598,
+   "median": 57.489800362367,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "literacy-adult": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. SAS, TSA"
+  ],
+  "stats": {
+   "n": 3018,
+   "entities": 216,
+   "min": 8.82999992370605,
+   "median": 78.43000030517581,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "literacy-youth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. TUR"
+  ],
+  "stats": {
+   "n": 3196,
+   "entities": 218,
+   "min": 14.3800001144409,
+   "median": 90.6024169921875,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "enrollment-preprimary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 9 entities, e.g. AFW, CRI, DZA, ETH, IND, JPN"
+  ],
+  "stats": {
+   "n": 8312,
+   "entities": 252,
+   "min": 0.0,
+   "median": 43.3268394470215,
+   "max": 245.847183227539
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "enrollment-primary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. FIN, IRL, LAC, NLD, NOR, SWE"
+  ],
+  "stats": {
+   "n": 11143,
+   "entities": 257,
+   "min": 3.118,
+   "median": 100.47344,
+   "max": 214.64263
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "enrollment-secondary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. BEL, LAC, LCN, NAC, TLA, VUT"
+  ],
+  "stats": {
+   "n": 9761,
+   "entities": 255,
+   "min": 0.0,
+   "median": 70.71349,
+   "max": 164.07982
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "enrollment-tertiary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. KEN, MWI, TZA"
+  ],
+  "stats": {
+   "n": 8929,
+   "entities": 252,
+   "min": 0.0,
+   "median": 17.4502506256104,
+   "max": 166.389556884766
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "completion-primary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. NAC, SLV"
+  ],
+  "stats": {
+   "n": 8074,
+   "entities": 250,
+   "min": 0.0,
+   "median": 90.21819305419925,
+   "max": 209.7493036
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "completion-lower-secondary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. POL, RWA"
+  ],
+  "stats": {
+   "n": 6981,
+   "entities": 248,
+   "min": 0.0,
+   "median": 70.5020980834961,
+   "max": 147.362976074219
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "education-spending": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. CUW"
+  ],
+  "stats": {
+   "n": 6530,
+   "entities": 249,
+   "min": 0.0,
+   "median": 4.04816308670227,
+   "max": 66.9003067016602
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "education-spending-budget": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 17 entities, e.g. ARM, AUT, AZE, BEL, CHE, EST"
+  ],
+  "stats": {
+   "n": 5808,
+   "entities": 247,
+   "min": 0.0,
+   "median": 13.33253985,
+   "max": 68.4738464355469
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gender-parity-school": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. CZE"
+  ],
+  "stats": {
+   "n": 8084,
+   "entities": 249,
+   "min": 0.0,
+   "median": 0.983799993991852,
+   "max": 1.44929003715515
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "pupil-teacher-primary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. FSM, GUM"
+  ],
+  "stats": {
+   "n": 9874,
+   "entities": 256,
+   "min": 4.43505001068115,
+   "median": 25.268448944685048,
+   "max": 438.15625
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "out-of-school-primary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 5 entities, e.g. AUS, HRV, JPN, NOR, SYR"
+  ],
+  "stats": {
+   "n": 5256,
+   "entities": 210,
+   "min": 0.0,
+   "median": 5.832625150680545,
+   "max": 89.7125778198242
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "attainment-upper-secondary": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MUS"
+  ],
+  "stats": {
+   "n": 2251,
+   "entities": 201,
+   "min": 0.200000002980232,
+   "median": 50.5293502807617,
+   "max": 98.383918762207
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "attainment-bachelors": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. LKA"
+  ],
+  "stats": {
+   "n": 1509,
+   "entities": 192,
+   "min": 0.0,
+   "median": 15.7300701141357,
+   "max": 59.2608795166016
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-expectancy": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 41 entities, e.g. AFG, AND, ARM, ASM, BDI, BGD"
+  ],
+  "stats": {
+   "n": 17191,
+   "entities": 265,
+   "min": 10.989,
+   "median": 67.251,
+   "max": 86.497
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-expectancy-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 35 entities, e.g. ARM, ASM, BDI, BGD, BIH, BOL"
+  ],
+  "stats": {
+   "n": 17191,
+   "entities": 265,
+   "min": 11.274,
+   "median": 70.052,
+   "max": 88.626
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-expectancy-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 53 entities, e.g. AND, ARM, ASM, BDI, BGD, BIH"
+  ],
+  "stats": {
+   "n": 17191,
+   "entities": 265,
+   "min": 10.128,
+   "median": 64.463,
+   "max": 84.56
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "infant-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 16 entities, e.g. AFG, BGD, BIH, CAF, COD, ERI"
+  ],
+  "stats": {
+   "n": 13510,
+   "entities": 244,
+   "min": 1.2,
+   "median": 33.7,
+   "max": 484.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "under5-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 21 entities, e.g. AFG, ARM, BGD, BHS, BIH, CAF"
+  ],
+  "stats": {
+   "n": 13541,
+   "entities": 244,
+   "min": 1.3,
+   "median": 41.7939032990082,
+   "max": 780.9
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "neonatal-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. MCO, PRY, SLB"
+  ],
+  "stats": {
+   "n": 11750,
+   "entities": 244,
+   "min": 0.5,
+   "median": 18.4,
+   "max": 104.2
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "maternal-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. BRN, COL, CSS, CUB, GUY, JOR"
+  ],
+  "stats": {
+   "n": 9438,
+   "entities": 242,
+   "min": 1.0,
+   "median": 86.0,
+   "max": 8045.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "health-spending-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5716,
+   "entities": 241,
+   "min": 1.22260201,
+   "median": 5.45901799,
+   "max": 27.08968544
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "health-spending-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5713,
+   "entities": 241,
+   "min": 4.17578602,
+   "median": 253.63349915,
+   "max": 13473.19335938
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "health-out-of-pocket": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5716,
+   "entities": 241,
+   "min": 0.04458594,
+   "median": 32.265535355,
+   "max": 87.90393829
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hospital-beds": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. BIH, ISR, KNA, PRY, RWA, SWE"
+  ],
+  "stats": {
+   "n": 5862,
+   "entities": 249,
+   "min": 0.115763798356056,
+   "median": 3.0999999046,
+   "max": 40.3154563903809
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "physicians": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. BRA, CAN, FIN, GEO, ITA, PHL"
+  ],
+  "stats": {
+   "n": 5533,
+   "entities": 256,
+   "min": 0.004,
+   "median": 1.411,
+   "max": 9.542
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "nurses": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. ATG, AUT, BRA, DNK, FIN, MOZ"
+  ],
+  "stats": {
+   "n": 3548,
+   "entities": 246,
+   "min": 0.047,
+   "median": 4.153,
+   "max": 20.83
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "immunization-dpt": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. BLR, CEB, CYP, GNQ, IRL, KWT"
+  ],
+  "stats": {
+   "n": 10169,
+   "entities": 241,
+   "min": 1.0,
+   "median": 86.5064754023475,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "immunization-measles": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. CEB, EAP, EAS, GNQ, GRC, IRL"
+  ],
+  "stats": {
+   "n": 10046,
+   "entities": 241,
+   "min": 0.0130536349015572,
+   "median": 85.0,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "skilled-birth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. BRA, BRB, ECU, MKD"
+  ],
+  "stats": {
+   "n": 3149,
+   "entities": 254,
+   "min": 5.0,
+   "median": 98.6,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "tuberculosis-incidence": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. ERI, IDN, MCO"
+  ],
+  "stats": {
+   "n": 5632,
+   "entities": 227,
+   "min": 0.0,
+   "median": 63.0,
+   "max": 2700.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hiv-prevalence": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 9 entities, e.g. BFA, EMU, EUU, GAB, MEA, MNA"
+  ],
+  "stats": {
+   "n": 6051,
+   "entities": 178,
+   "min": 0.1,
+   "median": 0.4,
+   "max": 30.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "diabetes-prevalence": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 525,
+   "entities": 257,
+   "min": 0.0,
+   "median": 8.1,
+   "max": 31.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "stunting": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 7 entities, e.g. IRL, LTU, LVA, POL, PRT, SGP"
+  ],
+  "stats": {
+   "n": 5186,
+   "entities": 208,
+   "min": 0.9,
+   "median": 19.5,
+   "max": 63.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "overweight-children": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 18 entities, e.g. BGD, BWA, CUB, FJI, GHA, GIN"
+  ],
+  "stats": {
+   "n": 5225,
+   "entities": 209,
+   "min": 0.6,
+   "median": 5.8,
+   "max": 28.7
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "road-traffic-deaths": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. WSM"
+  ],
+  "stats": {
+   "n": 4629,
+   "entities": 238,
+   "min": 0.0,
+   "median": 17.6,
+   "max": 64.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-emissions": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. GNQ, GRL, LAO, TCA"
+  ],
+  "stats": {
+   "n": 13805,
+   "entities": 251,
+   "min": 0.0,
+   "median": 17.9121,
+   "max": 39632.6642185422
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 11 entities, e.g. ASM, COG, FSM, GNQ, GRL, GUM"
+  ],
+  "stats": {
+   "n": 13805,
+   "entities": 251,
+   "min": 0.0,
+   "median": 2.0634133658395,
+   "max": 202.865184351252
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "ghg-emissions": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. GRL, GUM, ISR, TCA, VIR, YEM"
+  ],
+  "stats": {
+   "n": 13805,
+   "entities": 251,
+   "min": 0.0006,
+   "median": 37.214,
+   "max": 53206.40126586
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "ghg-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. GRL, GUM, ISR, NER, TCA, VIR"
+  ],
+  "stats": {
+   "n": 13805,
+   "entities": 251,
+   "min": 0.047076949413678,
+   "median": 3.72774999223385,
+   "max": 225.409506861673
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "methane-emissions": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 7 entities, e.g. ABW, ATG, BMU, CYM, ISR, PNG"
+  ],
+  "stats": {
+   "n": 13805,
+   "entities": 251,
+   "min": 0.0005,
+   "median": 11.3813,
+   "max": 9536.49388054425
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "nitrous-oxide-emissions": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. BRN, GAB, GRL, SGP"
+  ],
+  "stats": {
+   "n": 13805,
+   "entities": 251,
+   "min": 0.0001,
+   "median": 3.2133,
+   "max": 2527.41095710846
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-intensity-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. ARM, BIH, GNQ, GRL"
+  ],
+  "stats": {
+   "n": 8263,
+   "entities": 239,
+   "min": 0.0,
+   "median": 0.171228968501885,
+   "max": 11.9319358216483
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "forest-area": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 89 entities, e.g. AFE, AGO, ARB, ARM, ATG, AUS"
+  ],
+  "stats": {
+   "n": 8882,
+   "entities": 262,
+   "min": 0.0,
+   "median": 31.40136371008935,
+   "max": 96.2263814616756
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "pm25-exposure": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. BRA, ECU"
+  ],
+  "stats": {
+   "n": 8432,
+   "entities": 248,
+   "min": 1.38685225018092,
+   "median": 22.67993549232265,
+   "max": 124.657449236908
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "pm25-above-who": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 29 entities, e.g. BGR, BHS, CHN, CRI, CSS, DOM"
+  ],
+  "stats": {
+   "n": 2904,
+   "entities": 242,
+   "min": 0.0,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "protected-terrestrial": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 23 entities, e.g. ALB, ASM, AUT, BEL, BIH, CEB"
+  ],
+  "stats": {
+   "n": 3370,
+   "entities": 261,
+   "min": 0.0,
+   "median": 15.4840297611563,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "protected-marine": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 25 entities, e.g. AFE, AFW, ARB, CAN, CHL, COL"
+  ],
+  "stats": {
+   "n": 2847,
+   "entities": 222,
+   "min": 0.0,
+   "median": 1.7,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "freshwater-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 5 entities, e.g. CEB, HIC, MDA, QAT, UKR"
+  ],
+  "stats": {
+   "n": 13316,
+   "entities": 231,
+   "min": 0.0,
+   "median": 4434.9392189603,
+   "max": 949566.829954923
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "freshwater-withdrawals": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 33 entities, e.g. AFE, BLR, BOL, CHL, CMR, CPV"
+  ],
+  "stats": {
+   "n": 6658,
+   "entities": 224,
+   "min": 0.013758865248227,
+   "median": 9.45533774208786,
+   "max": 7750.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "water-stress": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 29 entities, e.g. BLR, BOL, CHL, CMR, CPV, CUB"
+  ],
+  "stats": {
+   "n": 6200,
+   "entities": 178,
+   "min": 0.023866348,
+   "median": 12.089049835,
+   "max": 3850.5
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "resource-rents": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. BHS, CYP, GRL, HKG, JOR, LKA"
+  ],
+  "stats": {
+   "n": 11712,
+   "entities": 262,
+   "min": 0.0,
+   "median": 2.804732183377155,
+   "max": 88.5923456549581
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-access": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 18 entities, e.g. ATG, BFA, BGR, BLR, BLZ, CEB"
+  ],
+  "stats": {
+   "n": 8122,
+   "entities": 264,
+   "min": 0.533898532390594,
+   "median": 98.61361712547006,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-access-rural": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 17 entities, e.g. ARG, ATG, BGR, BLZ, CEB, COG"
+  ],
+  "stats": {
+   "n": 7707,
+   "entities": 262,
+   "min": 0.4,
+   "median": 97.9,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-access-urban": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 23 entities, e.g. BFA, BGR, BLR, CAF, CEB, COM"
+  ],
+  "stats": {
+   "n": 8093,
+   "entities": 262,
+   "min": 3.5,
+   "median": 99.6,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-consumption": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 6795,
+   "entities": 194,
+   "min": 0.0,
+   "median": 1805.47531941824,
+   "max": 55085.1684476218
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "renewable-energy-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. KNA"
+  ],
+  "stats": {
+   "n": 8234,
+   "entities": 260,
+   "min": 0.0,
+   "median": 21.45,
+   "max": 98.3
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "renewable-electricity-output": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 30 entities, e.g. ABW, ASM, ATG, BRB, CAF, COG"
+  ],
+  "stats": {
+   "n": 7323,
+   "entities": 257,
+   "min": 0.0,
+   "median": 19.756300311713,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "fossil-fuel-consumption": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. ARE, CSS, CUW, EAS, FCV, IBD"
+  ],
+  "stats": {
+   "n": 8077,
+   "entities": 227,
+   "min": 0.0,
+   "median": 75.38,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "energy-intensity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5556,
+   "entities": 249,
+   "min": 0.11,
+   "median": 4.662953591765065,
+   "max": 30.44
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "energy-use": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. ERI, RWA"
+  ],
+  "stats": {
+   "n": 6864,
+   "entities": 227,
+   "min": 0.0,
+   "median": 1179.968617483235,
+   "max": 20889.5398908534
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "energy-imports": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. PRK"
+  ],
+  "stats": {
+   "n": 6150,
+   "entities": 192,
+   "min": -3300.14726184997,
+   "median": 10.6970650337556,
+   "max": 450.181459427082
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "clean-cooking": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 6000,
+   "entities": 240,
+   "min": 0.0,
+   "median": 79.05423414883255,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "grid-losses": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. AGO, ARE, BOL, CUW, DOM, ETH"
+  ],
+  "stats": {
+   "n": 7891,
+   "entities": 197,
+   "min": 0.0,
+   "median": 10.8926173151322,
+   "max": 89.7280966767372
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-coal": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 15 entities, e.g. BGD, EAR, IBD, IBT, LMY, LTE"
+  ],
+  "stats": {
+   "n": 7909,
+   "entities": 257,
+   "min": 0.0,
+   "median": 1.61420500403551,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-nuclear": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. LTU"
+  ],
+  "stats": {
+   "n": 7697,
+   "entities": 257,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 86.821046668083
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-hydro": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. CAF, IBD, IBT, IRQ, LAO, LBR"
+  ],
+  "stats": {
+   "n": 8084,
+   "entities": 257,
+   "min": 0.0,
+   "median": 16.64048187545655,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "internet-users": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 11 entities, e.g. CIV, COD, COM, ERI, ETH, KHM"
+  ],
+  "stats": {
+   "n": 7263,
+   "entities": 261,
+   "min": 0.0,
+   "median": 22.927112036,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "broadband": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. CMR, COG, HTI, LBY, MHL, NER"
+  ],
+  "stats": {
+   "n": 5531,
+   "entities": 256,
+   "min": 0.0,
+   "median": 4.97758158138963,
+   "max": 75.7496992291354
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mobile-subscriptions": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 102 entities, e.g. ABW, AGO, ALB, ARM, ATG, AZE"
+  ],
+  "stats": {
+   "n": 13275,
+   "entities": 262,
+   "min": 0.0,
+   "median": 2.09477956084382,
+   "max": 574.152332512188
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "fixed-telephone": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 32 entities, e.g. AGO, ALB, BEN, BGD, BMU, BTN"
+  ],
+  "stats": {
+   "n": 14779,
+   "entities": 261,
+   "min": 0.0,
+   "median": 6.2374245472837,
+   "max": 140.085252435784
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "secure-servers": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. BHR, CYP, DNK, ERI, GHA, KHM"
+  ],
+  "stats": {
+   "n": 3913,
+   "entities": 263,
+   "min": 0.0,
+   "median": 222.358958065439,
+   "max": 3262663.43067408
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hightech-exports": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 5 entities, e.g. BHS, BLZ, GUY, VCT, WSM"
+  ],
+  "stats": {
+   "n": 3588,
+   "entities": 234,
+   "min": 0.0,
+   "median": 7.686327028142355,
+   "max": 95.6179350728442
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "ict-goods-exports": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. ARM, BFA, CAF, COM, DMA, GUY"
+  ],
+  "stats": {
+   "n": 4984,
+   "entities": 239,
+   "min": 0.0,
+   "median": 0.94,
+   "max": 63.64
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "ict-service-exports": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L3 1 of 6683 values outside [0, 100], e.g. ('ALB', 1997, 134.433962264151)",
+   "L4 large year-to-year jumps in 5 entities, e.g. ALB, BFA, BRN, DMA, LAO"
+  ],
+  "stats": {
+   "n": 6683,
+   "entities": 238,
+   "min": 0.00193682559127653,
+   "median": 5.07332069899996,
+   "max": 134.433962264151
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "unemployment": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. AFG, BRN, IND, KGZ, MMR, NPL"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.1,
+   "median": 6.278,
+   "max": 38.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "unemployment-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 11 entities, e.g. AFG, BDI, BRN, IND, KGZ, MLI"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.151,
+   "median": 6.628,
+   "max": 44.419
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "unemployment-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. AFG, BRN, IND, KGZ, MMR, NPL"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.045,
+   "median": 5.863,
+   "max": 36.969
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "unemployment-youth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 12 entities, e.g. AFG, BOL, BRN, GNB, KGZ, MLI"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.295,
+   "median": 14.0669441384704,
+   "max": 81.882
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "labor-participation": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 28 entities, e.g. AFG, AGO, BFA, BHS, BLZ, BOL"
+  ],
+  "stats": {
+   "n": 8446,
+   "entities": 235,
+   "min": 23.123,
+   "median": 61.46,
+   "max": 90.094
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "labor-participation-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 29 entities, e.g. AFG, AGO, BFA, BHS, BLZ, BOL"
+  ],
+  "stats": {
+   "n": 8446,
+   "entities": 235,
+   "min": 4.663,
+   "median": 51.16765051463475,
+   "max": 90.451
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "labor-participation-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 15 entities, e.g. BFA, BHS, BLZ, BOL, CPV, GHA"
+  ],
+  "stats": {
+   "n": 8446,
+   "entities": 235,
+   "min": 23.605,
+   "median": 73.5082897428378,
+   "max": 95.893
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "employment-ratio": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 9 entities, e.g. AFG, CPV, LAO, LBR, MLI, MMR"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 19.841,
+   "median": 56.965,
+   "max": 87.461
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "employment-agriculture": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. BRN, HKG, MAC, SGP"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.0795801860241645,
+   "median": 24.6362556267214,
+   "max": 92.4201948287766
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "employment-industry": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. GNB, SAU, SWZ"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 1.66877844102429,
+   "median": 20.6408274426354,
+   "max": 59.5790966770086
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "employment-services": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. BTN, GTM, SAU, STP"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 5.38185562237857,
+   "median": 51.2956789479524,
+   "max": 93.6906278728449
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "vulnerable-employment": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. GTM, HND, MLI, NCL, RWA, SEN"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.200008151183776,
+   "median": 35.4595250009195,
+   "max": 95.52982507781
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "self-employed": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. BTN, GTM, HND, MLI, MNE, NCL"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.493694086072851,
+   "median": 39.9723457151883,
+   "max": 95.6302805287954
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "labor-productivity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. GUY"
+  ],
+  "stats": {
+   "n": 7801,
+   "entities": 225,
+   "min": 1150.84234808751,
+   "median": 32617.3054681883,
+   "max": 320335.617919496
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "neet-youth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. BLZ, CZE, SWE"
+  ],
+  "stats": {
+   "n": 2971,
+   "entities": 212,
+   "min": 2.97,
+   "median": 16.264,
+   "max": 68.658
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "agricultural-land": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 63 entities, e.g. AFE, AFG, ARB, ARE, ARG, BGD"
+  ],
+  "stats": {
+   "n": 15353,
+   "entities": 258,
+   "min": 0.255439601898003,
+   "median": 37.1155444721529,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "arable-land": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 34 entities, e.g. ARB, ARG, BFA, BGR, BIH, BWA"
+  ],
+  "stats": {
+   "n": 15099,
+   "entities": 254,
+   "min": 0.0429799426934097,
+   "median": 9.53511594914908,
+   "max": 73.3886456172697
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "cereal-yield": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. OMN, PRI, VCT"
+  ],
+  "stats": {
+   "n": 13485,
+   "entities": 229,
+   "min": 0.1,
+   "median": 1939.3,
+   "max": 36761.9
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "food-production-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. FRO, FSM"
+  ],
+  "stats": {
+   "n": 14344,
+   "entities": 243,
+   "min": 3.08,
+   "median": 76.05,
+   "max": 754.48
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "crop-production-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. ATG, FSM, GIN"
+  ],
+  "stats": {
+   "n": 14374,
+   "entities": 243,
+   "min": 0.05,
+   "median": 77.64257350666036,
+   "max": 955.93
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "livestock-production-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. BTN, FRO, MMR"
+  ],
+  "stats": {
+   "n": 14273,
+   "entities": 242,
+   "min": 1.31,
+   "median": 74.8,
+   "max": 861.91
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "fertilizer-consumption": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 9 entities, e.g. BDI, BTN, BWA, COM, DJI, HTI"
+  ],
+  "stats": {
+   "n": 12945,
+   "entities": 248,
+   "min": 0.0,
+   "median": 61.5730593643699,
+   "max": 16171.4285714286
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "undernourishment": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5142,
+   "entities": 216,
+   "min": 2.5,
+   "median": 7.26884787968818,
+   "max": 72.5
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "food-insecurity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1533,
+   "entities": 180,
+   "min": 1.0,
+   "median": 23.6,
+   "max": 89.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "agriculture-value-added": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. ABW, BIH, COM, OMN, PER, VEN"
+  ],
+  "stats": {
+   "n": 11448,
+   "entities": 254,
+   "min": 0.0,
+   "median": 11.712410413758999,
+   "max": 89.4145098039216
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "rural-population": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 7 entities, e.g. CZE, KHM, LBR, MNP, SUR, SYR"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 0.0,
+   "median": 50.49493207501835,
+   "max": 98.161433435535
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "water-basic": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 51 entities, e.g. ASM, BFA, BHS, BLR, BLZ, BRN"
+  ],
+  "stats": {
+   "n": 6398,
+   "entities": 262,
+   "min": 18.7590608817132,
+   "median": 93.63396255918715,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "water-safe": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 35 entities, e.g. AFG, AUT, BEL, BGR, BHR, BIH"
+  ],
+  "stats": {
+   "n": 4411,
+   "entities": 179,
+   "min": 1.28395845752752,
+   "median": 71.3119157299908,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sanitation-basic": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 57 entities, e.g. AFG, AGO, ATG, AUS, BGR, BHR"
+  ],
+  "stats": {
+   "n": 6363,
+   "entities": 262,
+   "min": 2.9657663244498,
+   "median": 85.5096832210543,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sanitation-safe": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 24 entities, e.g. AND, ARG, ASM, AUT, DJI, DOM"
+  ],
+  "stats": {
+   "n": 4319,
+   "entities": 176,
+   "min": 0.0,
+   "median": 45.4978643473646,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "open-defecation": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 54 entities, e.g. ABW, AFG, AFW, ATG, AZE, BHS"
+  ],
+  "stats": {
+   "n": 6265,
+   "entities": 262,
+   "min": 0.0,
+   "median": 1.33707128982804,
+   "max": 87.5149660789736
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "logistics-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1407,
+   "entities": 217,
+   "min": 1.21,
+   "median": 2.69297297297297,
+   "max": 4.3
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "air-passengers": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 105 entities, e.g. AFE, AFG, ARB, ARE, AUS, AUT"
+  ],
+  "stats": {
+   "n": 10300,
+   "entities": 233,
+   "min": 0.0,
+   "median": 1946011.5,
+   "max": 4455690101.02828
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "rail-lines": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 20 entities, e.g. AZE, BGR, BIH, DZA, EST, FIN"
+  ],
+  "stats": {
+   "n": 2139,
+   "entities": 116,
+   "min": 100.0,
+   "median": 2838.0,
+   "max": 203875.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "container-traffic": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. PRY"
+  ],
+  "stats": {
+   "n": 2802,
+   "entities": 210,
+   "min": 472.614,
+   "median": 1335984.5,
+   "max": 913279048.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "women-parliament": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 19 entities, e.g. AZE, COL, DEU, EGY, ESP, FRA"
+  ],
+  "stats": {
+   "n": 6599,
+   "entities": 241,
+   "min": 0.0,
+   "median": 17.5,
+   "max": 63.75
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "oda-received-gni": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 19 entities, e.g. AGO, ALB, BIH, BRA, COD, CUB"
+  ],
+  "stats": {
+   "n": 10159,
+   "entities": 210,
+   "min": -8.22394934283269,
+   "median": 2.17318877499283,
+   "max": 260.366430467505
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "oda-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 16 entities, e.g. BMU, COG, CUB, ECA, ECS, FJI"
+  ],
+  "stats": {
+   "n": 11568,
+   "entities": 218,
+   "min": -800.924588359941,
+   "median": 19.7069312949945,
+   "max": 12038.759653527
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "statistical-performance": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1649,
+   "entities": 192,
+   "min": 11.7695833333333,
+   "median": 64.9958333333333,
+   "max": 95.2558333333333
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hdi": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. HTI"
+  ],
+  "stats": {
+   "n": 6365,
+   "entities": 193,
+   "min": 0.221,
+   "median": 0.707,
+   "max": 0.975
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "inequality-adjusted-hdi": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2456,
+   "entities": 177,
+   "min": 0.132,
+   "median": 0.6045,
+   "max": 0.93
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gender-inequality-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 11 entities, e.g. ARE, COM, FSM, HTI, KGZ, MRT"
+  ],
+  "stats": {
+   "n": 4967,
+   "entities": 181,
+   "min": 0.002,
+   "median": 0.397,
+   "max": 0.838
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gender-development-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5299,
+   "entities": 184,
+   "min": 0.396,
+   "median": 0.96,
+   "max": 1.053
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "expected-schooling": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 34 entities, e.g. AGO, ARE, ATG, AUS, AUT, AZE"
+  ],
+  "stats": {
+   "n": 6705,
+   "entities": 195,
+   "min": 1.888479948,
+   "median": 12.35536925,
+   "max": 23.24768066
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mean-schooling": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 28 entities, e.g. AFG, AGO, ARG, ATG, BDI, BGD"
+  ],
+  "stats": {
+   "n": 6496,
+   "entities": 193,
+   "min": 0.32312139,
+   "median": 8.2521662235,
+   "max": 14.36162139
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "rd-expenditure": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 196,
+   "entities": 196,
+   "min": 0.0061,
+   "median": 0.5723750000000001,
+   "max": 7851616267.40946
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "researchers": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. KWT"
+  ],
+  "stats": {
+   "n": 2489,
+   "entities": 177,
+   "min": 1.44569,
+   "median": 1465.27746,
+   "max": 20047.04652
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "rd-technicians": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1306,
+   "entities": 139,
+   "min": 0.12599,
+   "median": 348.775201901639,
+   "max": 3766.86146
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "patents-resident": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. BGR, COL, DZA, IDN, LIC, SAU"
+  ],
+  "stats": {
+   "n": 4761,
+   "entities": 172,
+   "min": 0.0,
+   "median": 293.0,
+   "max": 2702600.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "patents-nonresident": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. ALB, CZE, DNK, ESP, EST, FIN"
+  ],
+  "stats": {
+   "n": 5119,
+   "entities": 182,
+   "min": 1.0,
+   "median": 348.0,
+   "max": 1024800.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "journal-articles": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. IDN, IRQ, SOM, UZB"
+  ],
+  "stats": {
+   "n": 6860,
+   "entities": 245,
+   "min": 0.0,
+   "median": 484.03499999999997,
+   "max": 3271296.24439727
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "ip-receipts": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L3 2 of 6576 values outside [0, inf], e.g. ('BTN', 2024, -8581.42183829314)",
+   "L4 large year-to-year jumps in 51 entities, e.g. ABW, AFE, AFW, AGO, ARB, BOL"
+  ],
+  "stats": {
+   "n": 6576,
+   "entities": 222,
+   "min": -1450000.0,
+   "median": 39946487.7346247,
+   "max": 615869090684.111
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "urban-population-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 7 entities, e.g. CZE, KHM, LBR, MNP, SUR, SYR"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 1.83856656446502,
+   "median": 49.50506792498165,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "urban-population": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. LBN"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 692.0,
+   "median": 2988238.5,
+   "max": 4751171285.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "urban-growth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 23 entities, e.g. BIH, CPV, CYP, CZE, ERI, HND"
+  ],
+  "stats": {
+   "n": 17195,
+   "entities": 265,
+   "min": -142.877396721778,
+   "median": 2.61405193329294,
+   "max": 43.7504580689066
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "largest-city-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. KHM, LBR, RWA, UKR"
+  ],
+  "stats": {
+   "n": 12972,
+   "entities": 197,
+   "min": 2.79280150310562,
+   "median": 27.804272265046052,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "agglomerations-million": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 5 entities, e.g. HTI, KHM, KWT, LBR, RWA"
+  ],
+  "stats": {
+   "n": 10494,
+   "entities": 159,
+   "min": 0.291554832318762,
+   "median": 17.16920929966085,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "slum-population": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2435,
+   "entities": 244,
+   "min": 0.0,
+   "median": 22.0180522420134,
+   "max": 99.80584
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sanitation-urban": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 71 entities, e.g. AGO, ALB, ARG, ARM, ATG, AUT"
+  ],
+  "stats": {
+   "n": 5656,
+   "entities": 230,
+   "min": 8.99640314075445,
+   "median": 87.8557920115522,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "water-urban": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 85 entities, e.g. AFG, ARE, ARG, ARM, ATG, AUS"
+  ],
+  "stats": {
+   "n": 5728,
+   "entities": 232,
+   "min": 48.0642368390066,
+   "median": 96.67224774724684,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-consumption-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4185,
+   "entities": 120,
+   "min": 0.0,
+   "median": 4.098,
+   "max": 60.108
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-territorial-gcp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 36 entities, e.g. ABW, ARM, ATG, BFA, BIH, BOL"
+  ],
+  "stats": {
+   "n": 22200,
+   "entities": 206,
+   "min": 0.0,
+   "median": 3.458,
+   "max": 38995.105
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-territorial-pc-gcp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 18 entities, e.g. ARE, ARM, ATG, BHS, BRN, DZA"
+  ],
+  "stats": {
+   "n": 22091,
+   "entities": 206,
+   "min": 0.0,
+   "median": 1.054,
+   "max": 1062.532
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-cumulative-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. AGO, BHR, JOR, KWT, TUN, YEM"
+  ],
+  "stats": {
+   "n": 22200,
+   "entities": 206,
+   "min": 0.0,
+   "median": 0.02,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "co2-traded": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. GTM, HND, NAM"
+  ],
+  "stats": {
+   "n": 4184,
+   "entities": 120,
+   "min": -99.219,
+   "median": 12.902,
+   "max": 1020.102
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "solar-electricity-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 35 entities, e.g. AFG, AGO, ARE, BIH, CHL, COL"
+  ],
+  "stats": {
+   "n": 5156,
+   "entities": 204,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 40.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "wind-electricity-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. ARG, BLR, CUB, ECU, ISR, KEN"
+  ],
+  "stats": {
+   "n": 4973,
+   "entities": 202,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 58.214
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "renewable-electricity-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. ABW, ARE, COD, HKG, JOR, LAO"
+  ],
+  "stats": {
+   "n": 5159,
+   "entities": 204,
+   "min": 0.0,
+   "median": 19.693,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "fossil-electricity-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. ABW, ARE, BLR, COD, HKG, JOR"
+  ],
+  "stats": {
+   "n": 5159,
+   "entities": 204,
+   "min": 0.0,
+   "median": 72.308,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-carbon-intensity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 7 entities, e.g. ARE, BDI, LAO, LBR, MOZ, QAT"
+  ],
+  "stats": {
+   "n": 5159,
+   "entities": 204,
+   "min": 0.0,
+   "median": 511.75,
+   "max": 1306.72
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-generation": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. GRD, LBR, SOM"
+  ],
+  "stats": {
+   "n": 5161,
+   "entities": 204,
+   "min": 0.0,
+   "median": 8.84,
+   "max": 31772.35
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "electricity-demand-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. GNB, GRD, KIR, NRU, TON, VUT"
+  ],
+  "stats": {
+   "n": 5161,
+   "entities": 204,
+   "min": 8.89,
+   "median": 2215.357,
+   "max": 56048.727
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "multidimensional-poverty-un": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 108,
+   "entities": 108,
+   "min": 0.1,
+   "median": 9.2,
+   "max": 84.2
+  },
+  "withheld": [],
+  "checked": "2026-12-29T13:26:29Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ }
+}

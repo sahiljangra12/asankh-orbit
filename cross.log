@@ -1,0 +1,20 @@
+PASS GDP per capita equals GDP divided by population | 11602 of 11746 values agree
+PASS Real GDP per capita equals real GDP divided by population | 11370 of 11544 values agree
+PASS Emissions per capita equals emissions divided by population | 11015 of 11015 values agree
+PASS Urban share equals urban population divided by total | 14292 of 14292 values agree
+PASS Population growth equals the log change of population | 14071 of 14073 values agree
+PASS Countries add up to the published world population | largest gap in any year is 0.40%
+PASS Member countries add up to the published population: East Asia & Pacific | largest gap in any year is 1.14%
+PASS Member countries add up to the published population: Europe & Central Asia | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: Latin America & Caribbean | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: Middle East, North Africa, Afghanistan & Pakistan | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: North America | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: South Asia | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: Sub-Saharan Africa | largest gap in any year is 0.00%
+PASS Population-weighted world average rebuilt: Access to electricity | largest gap since 2010 is 0.00 points
+PASS Population-weighted world average rebuilt: Urban population | largest gap since 2010 is 0.09 points
+NOTE Population-weighted world average rebuilt: Individuals using the Internet | largest gap since 2010 is 8.67 points
+NOTE CO₂ per person: World Bank (EDGAR) against Global Carbon Budget | rank correlation 0.917, correlation 0.702, median absolute difference 0.125 t CO₂e per person. Largest typical gaps: Palau, Faroe Islands, Aruba. The two use different inventories and treatment of bunker fuels and cement, so equality is not expected.
+PASS Renewable electricity: World Bank (IEA) against Ember | rank correlation 0.964, correlation 0.978, median absolute difference 0.416 % of total electricity output. Largest typical gaps: Sao Tome and Principe, Liberia, Luxembourg. Differences reflect how waste and pumped storage are counted.
+PASS Life expectancy: World Bank (UN Population Division) against WHO | rank correlation 0.983, correlation 0.980, median absolute difference 0.754 years. Largest typical gaps: Nigeria, Chad, Bolivia. WHO builds its own life tables, so small gaps are expected, above all during 2020–2021.
+PASS Random values fetched again from the official API | 25 of 25 match

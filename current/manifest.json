@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "version": "2026.12.29.1335",
+ "created": "2026-12-29T13:35:23Z",
+ "registry_hash": "caa1422e0ef46941",
+ "source_versions": {
+  "wdi": "2026-12-16",
+  "hdr": "87a62b603feb86467f393eacb87dbc3d5049d3ed676dd0786713a0d48c97ff67",
+  "owid-co2": "300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7",
+  "owid-energy": "266f2e2baad7975351bc9bb4aa061d22b1da9fe4c47d51d2ac6071e01e171f76"
+ },
+ "n_indicators": 207,
+ "n_observations": 1827237,
+ "files": {
+  "observations.csv.gz": "ffa1f5b61d596ddcc18e08bcf437322199d7d071bb5af28956ecbe72f732bf13",
+  "entities.json": "e866b055d4912704cf0c8e8c1c5068da002f5f21f2fbf1ed91bf6303fbc57c13",
+  "catalog.json": "2a90416118858f2cc42a995b5da64e3519bf5df576dd596418131adfe9873db3",
+  "validation.json": "2c8488d0e131d38c0cb81c5537ff3677ae23c1cfa20c8056882d3fa0884e4c87",
+  "quarantine.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ "history": [
+  {
+   "version": "2026.12.29.1223",
+   "at": "2026-12-29T12:23:46Z",
+   "changed": 206,
+   "added": 1827298,
+   "revised": 0,
+   "removed": 0,
+   "quarantined": 7,
+   "sources": [
+    "hdr",
+    "owid-co2",
+    "owid-energy",
+    "wdi"
+   ]
+  },
+  {
+   "version": "2026.12.29.1229",
+   "at": "2026-12-29T12:29:54Z",
+   "changed": 5,
+   "added": 108,
+   "revised": 0,
+   "removed": 44,
+   "quarantined": 1,
+   "sources": [
+    "wdi"
+   ]
+  },
+  {
+   "version": "2026.12.29.1326",
+   "at": "2026-12-29T13:26:29Z",
+   "changed": 0,
+   "added": 0,
+   "revised": 0,
+   "removed": 0,
+   "quarantined": 0,
+   "sources": []
+  },
+  {
+   "version": "2026.12.29.1335",
+   "at": "2026-12-29T13:35:23Z",
+   "changed": 4,
+   "added": 0,
+   "revised": 0,
+   "removed": 125,
+   "quarantined": 0,
+   "sources": [
+    "wdi"
+   ]
+  }
+ ]
+}
