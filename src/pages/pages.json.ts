@@ -1,0 +1,2 @@
+import { STUDIES } from '@/content/research'; import { STATIC } from '@/server/routes'; import { TOPICS } from '@/server/site';
+export const GET = () => new Response(JSON.stringify([...STATIC.filter(s => s[0]).map(([u, t]) => ({ u, t, k: 'Page' })), { u: 'workspace/', t: 'My workspace', k: 'Page' }, ...TOPICS.map(t => ({ u: `topic/${t.id}/`, t: t.name, k: 'Topic' })), ...STUDIES.map(s => ({ u: `research/${s.id}/`, t: s.title, k: 'Research' }))]), { headers: { 'content-type': 'application/json' } });

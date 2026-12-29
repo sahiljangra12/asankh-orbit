@@ -1,0 +1,9 @@
+import { defineConfig } from 'astro/config';
+// SITE_ORIGIN and BASE_PATH come from the GitHub Pages step at deploy time, so no address is written into the pages by hand.
+export default defineConfig({
+  site: process.env.SITE_ORIGIN || 'https://sahiljangra12.github.io',
+  base: process.env.BASE_PATH || '/asankh-orbit',
+  trailingSlash: 'ignore',
+  build: { format: 'directory', inlineStylesheets: 'never' },
+  devToolbar: { enabled: false },
+});

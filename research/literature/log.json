@@ -1,0 +1,839 @@
+{
+ "checked": "2026-12-29",
+ "references": {
+  "10.1257/aer.101.7.3078": {
+   "doi": "10.1257/aer.101.7.3078",
+   "title": "The Effects of Rural Electrification on Employment: New Evidence from South Africa",
+   "authors": [
+    "Taryn Dinkelman"
+   ],
+   "year": 2011,
+   "venue": "American Economic Review",
+   "volume": "101",
+   "issue": "7",
+   "pages": "3078-3108",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-001",
+   "review": "abstract",
+   "relevance": "Studies a grid roll-out in South Africa and its effect on employment.",
+   "cited": true
+  },
+  "10.1086/705417": {
+   "doi": "10.1086/705417",
+   "title": "Experimental Evidence on the Economics of Rural Electrification",
+   "authors": [
+    "Kenneth Lee",
+    "Edward Miguel",
+    "Catherine Wolfram"
+   ],
+   "year": 2020,
+   "venue": "Journal of Political Economy",
+   "volume": "128",
+   "issue": "4",
+   "pages": "1523-1565",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-001",
+   "review": "abstract",
+   "relevance": "Randomised grid connections in rural Kenya. New customers used little power, and medium-run effects on living standards were not meaningful.",
+   "cited": true
+  },
+  "10.1257/jep.34.1.145": {
+   "doi": "10.1257/jep.34.1.145",
+   "title": "The Consequences of Treating Electricity as a Right",
+   "authors": [
+    "Robin Burgess",
+    "Michael Greenstone",
+    "Nicholas Ryan",
+    "Anant Sudarshan"
+   ],
+   "year": 2020,
+   "venue": "Journal of Economic Perspectives",
+   "volume": "34",
+   "issue": "1",
+   "pages": "145-169",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-001",
+   "review": "abstract",
+   "relevance": "Argues that shortfalls in supply come from treating power as a right, which leaves utilities unable to recover costs.",
+   "cited": true
+  },
+  "10.1038/s41597-019-0122-6": {
+   "doi": "10.1038/s41597-019-0122-6",
+   "title": "A high-resolution gridded dataset to assess electrification in sub-Saharan Africa",
+   "authors": [
+    "Giacomo Falchetta",
+    "Shonali Pachauri",
+    "Simon Parkinson",
+    "Edward Byers"
+   ],
+   "year": 2019,
+   "venue": "Scientific Data",
+   "volume": "6",
+   "issue": "1",
+   "pages": null,
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-001",
+   "review": "abstract",
+   "relevance": "Maps electrification in sub-Saharan Africa with satellite light data, as a check on survey-based access.",
+   "cited": true
+  },
+  "10.1080/00324728.1975.10410201": {
+   "doi": "10.1080/00324728.1975.10410201",
+   "title": "The Changing Relation between Mortality and level of Economic Development",
+   "authors": [
+    "Samuel H. Preston"
+   ],
+   "year": 1975,
+   "venue": "Population Studies",
+   "volume": "29",
+   "issue": "2",
+   "pages": "231-248",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-002",
+   "review": "metadata only",
+   "relevance": "The origin of the income and life expectancy curve that carries the author's name.",
+   "cited": true
+  },
+  "10.1257/002205103321544710": {
+   "doi": "10.1257/jel.41.1.113",
+   "title": "Health, Inequality, and Economic Development",
+   "authors": [
+    "Angus Deaton"
+   ],
+   "year": 2003,
+   "venue": "Journal of Economic Literature",
+   "volume": "41",
+   "issue": "1",
+   "pages": "113-158",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-002",
+   "review": "metadata only",
+   "relevance": "Reviews the link between health, income and inequality.",
+   "cited": false
+  },
+  "10.1257/jep.20.3.97": {
+   "doi": "10.1257/jep.20.3.97",
+   "title": "The Determinants of Mortality",
+   "authors": [
+    "David Cutler",
+    "Angus Deaton",
+    "Adriana Lleras-Muney"
+   ],
+   "year": 2006,
+   "venue": "Journal of Economic Perspectives",
+   "volume": "20",
+   "issue": "3",
+   "pages": "97-120",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-002",
+   "review": "abstract",
+   "relevance": "Reviews what drives mortality. Finds a strong income correlation but no consensus on the mechanism.",
+   "cited": true
+  },
+  "10.1086/529000": {
+   "doi": "10.1086/529000",
+   "title": "Disease and Development: The Effect of Life Expectancy on Economic Growth",
+   "authors": [
+    "Daron Acemoglu",
+    "Simon Johnson"
+   ],
+   "year": 2007,
+   "venue": "Journal of Political Economy",
+   "volume": "115",
+   "issue": "6",
+   "pages": "925-985",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-002",
+   "review": "abstract",
+   "relevance": "Finds no evidence that the large rise in life expectancy after 1940 raised income per person. Later work disputes this result.",
+   "cited": true
+  },
+  "10.2307/146149": {
+   "doi": "10.2307/146149",
+   "title": "Wealthier is Healthier",
+   "authors": [
+    "Lant Pritchett",
+    "Lawrence H. Summers"
+   ],
+   "year": 1996,
+   "venue": "The Journal of Human Resources",
+   "volume": "31",
+   "issue": "4",
+   "pages": "841",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-002",
+   "review": "abstract",
+   "relevance": "Uses instrumental variables and argues that higher income does improve health.",
+   "cited": true
+  },
+  "10.1111/roiw.12013": {
+   "doi": "10.1111/roiw.12013",
+   "title": "Africa's Statistical Tragedy",
+   "authors": [
+    "Shantayanan Devarajan"
+   ],
+   "year": 2013,
+   "venue": "Review of Income and Wealth",
+   "volume": "59",
+   "issue": "S1",
+   "pages": null,
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-003",
+   "review": "abstract",
+   "relevance": "Argues that African growth and poverty figures rest on weak statistical foundations.",
+   "cited": true
+  },
+  "10.1080/00220388.2014.968138": {
+   "doi": "10.1080/00220388.2014.968138",
+   "title": "The Political Economy of Bad Data: Evidence from African Survey and Administrative Statistics",
+   "authors": [
+    "Justin Sandefur",
+    "Amanda Glassman"
+   ],
+   "year": 2015,
+   "venue": "The Journal of Development Studies",
+   "volume": "51",
+   "issue": "2",
+   "pages": "116-132",
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-003",
+   "review": "metadata only",
+   "relevance": "Compares African survey and administrative figures and finds gaps linked to incentives.",
+   "cited": false
+  },
+  "10.1038/s41597-023-01971-0": {
+   "doi": "10.1038/s41597-023-01971-0",
+   "title": "Statistical performance indicators and index—a new tool to measure country statistical capacity",
+   "authors": [
+    "Hai-Anh H. Dang",
+    "John Pullinger",
+    "Umar Serajuddin",
+    "Brian Stacy"
+   ],
+   "year": 2023,
+   "venue": "Scientific Data",
+   "volume": "10",
+   "issue": "1",
+   "pages": null,
+   "type": "journal-article",
+   "corrections": [],
+   "confirmed": "2026-12-29",
+   "retracted": null,
+   "research": "AO-2026-003",
+   "review": "abstract",
+   "relevance": "Introduces the World Bank's index of country statistical performance.",
+   "cited": true
+  }
+ },
+ "searches": [
+  {
+   "research": "AO-2026-001",
+   "query": "electricity access developing countries",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.47191/jefms/v7-i7-88",
+     "title": "Analysis of Access to Electricity, Clean Water, and Sanitation on Malnutrition in Developing Countries",
+     "year": 2024,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.renene.2013.01.057",
+     "title": "Alternative pathways for providing access to electricity in developing countries",
+     "year": 2013,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.jup.2022.101486",
+     "title": "Gauging energy poverty in developing countries with a composite metric of electricity access",
+     "year": 2023,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.enpol.2013.08.028",
+     "title": "To regulate or not to regulate off-grid electricity access in developing countries",
+     "year": 2013,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.tej.2005.04.011",
+     "title": "Developing Sustainable Electricity Supplies in Rural Areas of Developing Countries",
+     "year": 2005,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.enpol.2008.01.041",
+     "title": "Assessment of access to electricity and the socio-economic impacts in rural areas of developing countries",
+     "year": 2008,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.tej.2012.07.002",
+     "title": "The Impacts of Electricity Sector Reforms in Developing Countries",
+     "year": 2012,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.enpol.2010.05.014",
+     "title": "Estimating rural populations without access to electricity in developing countries through night-time light satellite imagery",
+     "year": 2010,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-001",
+   "query": "electricity access developing countries",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=electricity%20access%20developing%20countries&per-page=8&filter=type:article&select=doi,title,publication_year,is_retracte",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-001",
+   "query": "rural electrification impact evaluation",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.32479/ijeep.8941",
+     "title": "OVERCOMING ONE-WAY IMPACT EVALUATION OF RURAL ELECTRIFICATION PROJECTS",
+     "year": 2020,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/s0973-0826(08)60434-2",
+     "title": "Rural electrification in Bhutan and a methodology for evaluation of distributed generation system as an alternative option for rural electrification",
+     "year": 2008,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.tej.2025.107460",
+     "title": "Assessing the impact of rural electrification on gender inequality in rural India: A state-level analysis",
+     "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.1038/s41467-023-42533-7",
+     "title": "The changing impact of rural electrification on Indian agriculture",
+     "year": 2023,
+     "retracted": null
+    },
+    {
+     "doi": "10.31014/aior.1992.03.04.305",
+     "title": "Rural Electrification and Its Impact on Households’ Welfare",
+     "year": 2020,
+     "retracted": null
+    },
+    {
+     "doi": "10.3917/edd.hs03.0049",
+     "title": "The Impact of Rural Electrification: Challenges and Ways Forward",
+     "year": 2016,
+     "retracted": null
+    },
+    {
+     "doi": "10.20508/ijrer.v9i1.9044.g7610",
+     "title": "Economic and Reliability Evaluation of Hybrid Photovoltaic Energy Systems for Rural Electrification",
+     "year": 2019,
+     "retracted": null
+    },
+    {
+     "doi": "10.24191/jibe.v10i1.3647",
+     "title": "Energy Use in Rural Kenyan Households: A Case Study on the Welfare Impact of Rural Electrification",
+     "year": 2025,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-001",
+   "query": "rural electrification impact evaluation",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=rural%20electrification%20impact%20evaluation&per-page=8&filter=type:article&select=doi,title,publication_year,is_retracte",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-001",
+   "query": "electrification sub-Saharan Africa measurement",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.1111/j.1467-6346.2019.08919.x",
+     "title": "Sub‐Saharan Africa Off‐Grid Electrification",
+     "year": 2019,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.esd.2016.07.008",
+     "title": "Rural electrification, electrification inequality and democratic institutions in sub-Saharan Africa",
+     "year": 2016,
+     "retracted": null
+    },
+    {
+     "doi": "10.1038/s41560-024-01609-4",
+     "title": "Inconsistent measurement calls into question progress on electrification in sub-Saharan Africa",
+     "year": 2024,
+     "retracted": null
+    },
+    {
+     "doi": "10.19088/1968-2017.161",
+     "title": "Planning for Electrification: On- and Off-Grid Considerations in Sub-Saharan Africa",
+     "year": 2017,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.enpol.2015.12.044",
+     "title": "A survey informed PV-based cost-effective electrification options for rural sub-Saharan Africa",
+     "year": 2016,
+     "retracted": null
+    },
+    {
+     "doi": "10.1017/s1355770x26100825",
+     "title": "Rural electrification and attitudes towards domestic violence in sub-Saharan Africa",
+     "year": 2026,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.worlddev.2021.105784",
+     "title": "Impact of official development assistance projects for renewable energy on electrification in sub-Saharan Africa",
+     "year": 2022,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.enpol.2025.114720",
+     "title": "Rural electrification in sub-Saharan Africa: A willingness to pay analysis of electricity access in Kenya",
+     "year": 2025,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-001",
+   "query": "electrification sub-Saharan Africa measurement",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=electrification%20sub-Saharan%20Africa%20measurement&per-page=8&filter=type:article&select=doi,title,publication_year,is_r",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-002",
+   "query": "Preston curve life expectancy income",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.18069/firatsbed.1642449",
+     "title": "Türkiye in the Framework of the Preston Curve and Wilkinson Hypothesis: The Transformation of Income Growth, Income Distribution, and Life Expectancy",
+     "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.3390/systems13070577",
+     "title": "Beyond the Preston Curve: Analyzing Variations in Life Expectancy Around the World Using Multivariate Regression Circa 2000 and 2015",
+     "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.32861/jssr.111.15.22",
+     "title": "Regional Life Expectancy in Russia 1996-2019 – A Preston Curve and Convergence Clubs",
+     "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.18502/jchr.v12i26.14417",
+     "title": "Assessment of Factors Associated with Life Expectancy Gap Based on the Preston Curve: A Cross-Sectional Study",
+     "year": 2023,
+     "retracted": null
+    },
+    {
+     "doi": "10.1111/rode.13253",
+     "title": "Multidimensional Determinants of Life Expectancy in Developing Countries: Evidence From Preston Curve Hypothesis",
+     "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.1136/bmj.k3399",
+     "title": "Reversals in life expectancy in high income countries?",
+     "year": 2018,
+     "retracted": null
+    },
+    {
+     "doi": "10.1134/s2079057024600654",
+     "title": "Peculiar Relations of Life Expectancy with Economics according to the Preston Curve and with Cultural Values according to the Hofstede Dimensions in Former Soviet Union and Yugoslavia Countries",
+     "year": 2024,
+     "retracted": null
+    },
+    {
+     "doi": "10.31988/scitrends.27861",
+     "title": "Life Expectancy Decreased In Many High-Income Nations, Including US And UK",
+     "year": 2018,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-002",
+   "query": "Preston curve life expectancy income",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=Preston%20curve%20life%20expectancy%20income&per-page=8&filter=type:article&select=doi,title,publication_year,is_retracted",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-002",
+   "query": "income and health across countries",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.1093/eurpub/ckag169.417",
+     "title": "Income disparities in the affordability of health services across high-income countries, 2026",
+     "year": 2026,
+     "retracted": null
+    },
+    {
+     "doi": "10.1377/hlthaff.2022.00343",
+     "title": "Financing And Funding Gap For 16 Vaccines Across 94 Low- And Middle-Income Countries, 2011–30",
+     "year": 2023,
+     "retracted": null
+    },
+    {
+     "doi": "10.1002/hec.3312",
+     "title": "Comparison of Economic Evaluation Methods Across Low‐income, Middle‐income and High‐income Countries: What are the Differences and Why?",
+     "year": 2016,
+     "retracted": null
+    },
+    {
+     "doi": "10.1002/hec.918",
+     "title": "Explaining the differences in income‐related health inequalities across European countries",
+     "year": 2004,
+     "retracted": null
+    },
+    {
+     "doi": "10.1186/s12889-021-11014-1",
+     "title": "Socioeconomic inequalities in lifestyle risk factors across low- and middle-income countries",
+     "year": 2021,
+     "retracted": null
+    },
+    {
+     "doi": "10.1093/eurpub/cku151.007",
+     "title": "Does socioeconomic inequality in health care utilisation vary across different health care needs in low- and middle-income countries?",
+     "year": 2014,
+     "retracted": null
+    },
+    {
+     "doi": "10.1093/eurpub/ckag169.415",
+     "title": "Trends and gender differences in PCP well-being across high-income countries, 2012-2022",
+     "year": 2026,
+     "retracted": null
+    },
+    {
+     "doi": "10.1093/eurpub/ckae144.014",
+     "title": "The cost of not getting care: income disparities in the affordability of health services across high-income countries",
+     "year": 2024,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-002",
+   "query": "income and health across countries",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=income%20and%20health%20across%20countries&per-page=8&filter=type:article&select=doi,title,publication_year,is_retracted,a",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-002",
+   "query": "economic growth mortality decline causality",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.1023/a:1020831902045",
+     "title": "Does the Mortality Decline Promote Economic Growth?",
+     "year": 2002,
+     "retracted": null
+    },
+    {
+     "doi": "10.58884/akademik-hassasiyetler.1263224",
+     "title": "MULTIFACETED FINANCIAL DEVELOPMENT AND ECONOMIC GROWTH: BOOTSTRAP PANEL CAUSALITY APPROACH",
+     "year": 2023,
+     "retracted": null
+    },
+    {
+     "doi": "10.1080/03585522.1988.10408114",
+     "title": "Ultimate and proximate growth causality: A critique of Mancur Olson on the rise and decline of nations 1",
+     "year": 1988,
+     "retracted": null
+    },
+    {
+     "doi": "10.14419/ijh.v5i1.7533",
+     "title": "Economic growth and under-five malaria mortality in Tanzania mainland: from correlation analysis to causality",
+     "year": 2017,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/s0047-2727(00)00122-5",
+     "title": "Mortality decline and long-run economic growth",
+     "year": 2001,
+     "retracted": null
+    },
+    {
+     "doi": "10.1111/j.1468-0106.2010.00522.x",
+     "title": "RESEARCH PUBLICATIONS, ECONOMIC GROWTH AND CAUSALITY: JAPAN'S EXPERIENCE",
+     "year": 2010,
+     "retracted": null
+    },
+    {
+     "doi": "10.21275/sr211101104435",
+     "title": "Financial Development and Economic Growth in Kenya: Granger Causality Approach",
+     "year": 2021,
+     "retracted": null
+    },
+    {
+     "doi": "10.5296/rae.v13i3.19042",
+     "title": "Investigating the Causality Between Remittances, Infant Mortality, and Economic Growth in India: A Cointegration and Vector Error Correction Model Analysis",
+     "year": 2021,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-002",
+   "query": "economic growth mortality decline causality",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=economic%20growth%20mortality%20decline%20causality&per-page=8&filter=type:article&select=doi,title,publication_year,is_re",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-003",
+   "query": "missing data development indicators",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.1016/j.worlddev.2025.106957",
+     "title": "Missing SDG gender indicators",
+     "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.2196/64354",
+     "title": "Imputation and Missing Indicators for Handling Missing Longitudinal Data: Data Simulation Analysis Based on Electronic Health Record Data",
+     "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.ecolind.2011.04.023",
+     "title": "A global Water Quality Index and hot-deck imputation of missing data",
+     "year": 2012,
+     "retracted": null
+    },
+    {
+     "doi": "10.1007/s10985-010-9175-8",
+     "title": "Linear regression analysis of survival data with missing censoring indicators",
+     "year": 2010,
+     "retracted": null
+    },
+    {
+     "doi": "10.1177/09622802231165001",
+     "title": "Imputation and missing indicators for handling missing data in the development and deployment of clinical prediction models: A simulation study",
+     "year": 2023,
+     "retracted": null
+    },
+    {
+     "doi": "10.1186/s13104-018-3228-6",
+     "title": "Simple descriptive missing data indicators in longitudinal studies with attrition, intermittent missing data and a high number of follow-ups",
+     "year": 2018,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.ecolind.2017.08.040",
+     "title": "Imputing missing data in non-renewable empower time series from night-time lights observations",
+     "year": 2018,
+     "retracted": null
+    },
+    {
+     "doi": "10.1007/s10985-023-09614-7",
+     "title": "Quantile difference estimation with censoring indicators missing at random",
+     "year": 2024,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-003",
+   "query": "missing data development indicators",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=missing%20data%20development%20indicators&per-page=8&filter=type:article&select=doi,title,publication_year,is_retracted,au",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-003",
+   "query": "statistical capacity developing countries",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.5089/9781475552003.001",
+     "title": "Can Statistical Capacity Building Help Reduce Procyclical Fiscal Policy in Developing Countries?",
+     "year": 2016,
+     "retracted": null
+    },
+    {
+     "doi": "10.2307/1403734",
+     "title": "Developing Samplers for Developing Countries",
+     "year": 1996,
+     "retracted": null
+    },
+    {
+     "doi": "10.2307/1403736",
+     "title": "[Developing Samplers for Developing Countries]: Discussion",
+     "year": 1996,
+     "retracted": null
+    },
+    {
+     "doi": "10.2307/1403735",
+     "title": "[Developing Samplers for Developing Countries]: Discussion",
+     "year": 1996,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/s1471-0846(03)80099-9",
+     "title": "Solar PV capacity building needed in developing countries",
+     "year": 2003,
+     "retracted": null
+    },
+    {
+     "doi": "10.1097/00001648-200509000-00146",
+     "title": "ENVIRONMENTAL EPIDEMIOLOGY CAPACITY-BUILDING IN DEVELOPING COUNTRIES",
+     "year": 2005,
+     "retracted": null
+    },
+    {
+     "doi": "10.22605/rrh1537",
+     "title": "Building capacity for acute care in developing countries",
+     "year": 2010,
+     "retracted": null
+    },
+    {
+     "doi": "10.20935/al4672",
+     "title": "Building bio-technical capacity among future researchers and industrial work-force in developing countries",
+     "year": 2022,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-003",
+   "query": "statistical capacity developing countries",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=statistical%20capacity%20developing%20countries&per-page=8&filter=type:article&select=doi,title,publication_year,is_retrac",
+   "hits": []
+  },
+  {
+   "research": "AO-2026-003",
+   "query": "World Bank statistical performance indicators",
+   "source": "Crossref",
+   "date": "2026-12-29",
+   "hits": [
+    {
+     "doi": "10.1108/srj-12-2022-0553",
+     "title": "Do countries capture their inclusive growth, sustainability, and poverty correctly? A study on statistical performance indicators defined by World Bank",
+     "year": 2023,
+     "retracted": null
+    },
+    {
+     "doi": "10.5430/rwe.v12n1p68",
+     "title": "Statistical Analysis of Performance Indicators of the Leading Russian Exporters",
+     "year": 2021,
+     "retracted": null
+    },
+    {
+     "doi": "10.1093/wber/lhh041",
+     "title": "Governance Matters III: Governance Indicators for 1996, 1998, 2000, and 2002",
+     "year": 2004,
+     "retracted": null
+    },
+    {
+     "doi": "10.1093/wbro/lkm012",
+     "title": "Governance Indicators: Where Are We, Where Should We Be Going?",
+     "year": 2007,
+     "retracted": null
+    },
+    {
+     "doi": "10.1093/wber/6.2.255",
+     "title": "Project Evaluation and Uncertainty in Practice: A Statistical Analysis of Rate-of-Return Divergences of 1,015 World Bank Projects",
+     "year": 1992,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.physa.2014.07.024",
+     "title": "Capital market based warning indicators of bank runs",
+     "year": 2015,
+     "retracted": null
+    },
+    {
+     "doi": "10.35618/hsr2021.01.en090",
+     "title": "Statistical comparison of typical Hungarian administrative public service processes using key performance indicators",
+     "year": 2021,
+     "retracted": null
+    },
+    {
+     "doi": "10.1177/0258042x9902400208",
+     "title": "World Development Indicators 1997. The World Bank",
+     "year": 1999,
+     "retracted": null
+    }
+   ]
+  },
+  {
+   "research": "AO-2026-003",
+   "query": "World Bank statistical performance indicators",
+   "source": "OpenAlex",
+   "date": "2026-12-29",
+   "error": "https://api.openalex.org/works?search=World%20Bank%20statistical%20performance%20indicators&per-page=8&filter=type:article&select=doi,title,publication_year,is_",
+   "hits": []
+  }
+ ]
+}

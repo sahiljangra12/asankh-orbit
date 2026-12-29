@@ -1,0 +1,46 @@
+{
+ "data_version": "2026.12.29.1229",
+ "created": "2026-12-29T12:29:54Z",
+ "indicators": [
+  {
+   "id": "population-total",
+   "code": "SP.POP.TOTL",
+   "source": "wdi",
+   "official_name": "Population, total",
+   "unit": "people",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+  },
+  {
+   "id": "electricity-access",
+   "code": "EG.ELC.ACCS.ZS",
+   "source": "wdi",
+   "official_name": "Access to electricity (% of population)",
+   "unit": "% of population",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "source_url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"
+  },
+  {
+   "id": "electricity-access-rural",
+   "code": "EG.ELC.ACCS.RU.ZS",
+   "source": "wdi",
+   "official_name": "Access to electricity, rural (% of rural population)",
+   "unit": "% of rural population",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "source_url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS"
+  },
+  {
+   "id": "electricity-access-urban",
+   "code": "EG.ELC.ACCS.UR.ZS",
+   "source": "wdi",
+   "official_name": "Access to electricity, urban (% of urban population)",
+   "unit": "% of urban population",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "source_url": "https://data.worldbank.org/indicator/EG.ELC.ACCS.UR.ZS"
+  }
+ ]
+}

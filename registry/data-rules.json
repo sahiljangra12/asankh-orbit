@@ -35,6 +35,23 @@
    ],
    "entity": "EGY",
    "note": "Values above 100% are possible. The denominator counts only water that originates inside the country, and Egypt relies on the Nile."
+  },
+  {
+   "indicators": [
+    "rd-expenditure"
+   ],
+   "entity": "*",
+   "note": "The current World Bank release holds only one recent value for most countries. The earlier history is missing at the source, so trends cannot be read here."
+  },
+  {
+   "indicators": [
+    "diabetes-prevalence",
+    "account-ownership",
+    "account-ownership-female",
+    "logistics-index"
+   ],
+   "entity": "*",
+   "note": "This measure is collected only in selected years. Gaps between those years are expected."
   }
  ]
 }

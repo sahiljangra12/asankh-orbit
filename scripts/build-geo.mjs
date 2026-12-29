@@ -8,7 +8,7 @@ delete w.objects.land;
 const pre = presimplify(w);
 let t = simplify(pre, quantile(pre, 0.55));
 t = quantize(t, 1e4);
-const special = { Kosovo: 'XKX' };
+const special = { Kosovo: 'XKX', 'Ashmore and Cartier Is.': 'X-Ashmore' }; // the second shares Australia's code in the source file
 for (const g of t.objects.countries.geometries) {
   const name = g.properties.name;
   g.id = special[name] ?? (g.id ? iso.numericToAlpha3(String(g.id).padStart(3, '0')) : undefined) ?? `X-${name.replace(/\W+/g, '')}`;

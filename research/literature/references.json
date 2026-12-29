@@ -1,0 +1,8 @@
+{
+ "AO-2026-001": {"queries":["electricity access developing countries","rural electrification impact evaluation","electrification sub-Saharan Africa measurement"],
+  "dois":["10.1257/aer.101.7.3078","10.1086/705417","10.1257/jep.34.1.145","10.1038/s41597-019-0122-6"]},
+ "AO-2026-002": {"queries":["Preston curve life expectancy income","income and health across countries","economic growth mortality decline causality"],
+  "dois":["10.1080/00324728.1975.10410201","10.1257/002205103321544710","10.1257/jep.20.3.97","10.1086/529000","10.2307/146149"]},
+ "AO-2026-003": {"queries":["missing data development indicators","statistical capacity developing countries","World Bank statistical performance indicators"],
+  "dois":["10.1111/roiw.12013","10.1080/00220388.2014.968138","10.1038/s41597-023-01971-0"]}
+}

@@ -1,0 +1,62 @@
+{
+ "10.1257/aer.101.7.3078": {
+  "review": "abstract",
+  "relevance": "Studies a grid roll-out in South Africa and its effect on employment.",
+  "cited": true
+ },
+ "10.1086/705417": {
+  "review": "abstract",
+  "relevance": "Randomised grid connections in rural Kenya. New customers used little power, and medium-run effects on living standards were not meaningful.",
+  "cited": true
+ },
+ "10.1257/jep.34.1.145": {
+  "review": "abstract",
+  "relevance": "Argues that shortfalls in supply come from treating power as a right, which leaves utilities unable to recover costs.",
+  "cited": true
+ },
+ "10.1038/s41597-019-0122-6": {
+  "review": "abstract",
+  "relevance": "Maps electrification in sub-Saharan Africa with satellite light data, as a check on survey-based access.",
+  "cited": true
+ },
+ "10.1080/00324728.1975.10410201": {
+  "review": "metadata only",
+  "relevance": "The origin of the income and life expectancy curve that carries the author's name.",
+  "cited": true
+ },
+ "10.1257/jep.20.3.97": {
+  "review": "abstract",
+  "relevance": "Reviews what drives mortality. Finds a strong income correlation but no consensus on the mechanism.",
+  "cited": true
+ },
+ "10.1086/529000": {
+  "review": "abstract",
+  "relevance": "Finds no evidence that the large rise in life expectancy after 1940 raised income per person. Later work disputes this result.",
+  "cited": true
+ },
+ "10.2307/146149": {
+  "review": "abstract",
+  "relevance": "Uses instrumental variables and argues that higher income does improve health.",
+  "cited": true
+ },
+ "10.1111/roiw.12013": {
+  "review": "abstract",
+  "relevance": "Argues that African growth and poverty figures rest on weak statistical foundations.",
+  "cited": true
+ },
+ "10.1038/s41597-023-01971-0": {
+  "review": "abstract",
+  "relevance": "Introduces the World Bank's index of country statistical performance.",
+  "cited": true
+ },
+ "10.1257/002205103321544710": {
+  "review": "metadata only",
+  "relevance": "Reviews the link between health, income and inequality.",
+  "cited": false
+ },
+ "10.1080/00220388.2014.968138": {
+  "review": "metadata only",
+  "relevance": "Compares African survey and administrative figures and finds gaps linked to incentives.",
+  "cited": false
+ }
+}

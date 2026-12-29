@@ -11,6 +11,7 @@ from validate import check, compare_versions
 
 WB = "https://api.worldbank.org/v2"
 SCHEMA = 1
+MINIMUM = 100  # a first run with fewer valid indicators is refused
 NOW = dt.datetime.now(dt.timezone.utc)
 # World Bank economies that are not UN member or observer states. A neutral label, not a political determination.
 TERRITORIES = set("ABW ASM BMU CHI CUW CYM FRO GIB GRL GUM HKG IMN MAC MAF MNP NCL PRI PYF SXM TCA VGB VIR XKX TWN".split())
@@ -255,7 +256,7 @@ def main():
             res["withheld"] = held
             new = {(e, y): v for e, y, v in rows}
             reasons = list(res["errors"])
-            diff, summary = compare_versions(old, new, old_meta, meta)
+            diff, summary = compare_versions(old, new, old_meta, meta) if not reasons else ([], {})
             if diff and approved.get(iid) != meta.get("release"):
                 reasons += diff
             if not reasons:
@@ -273,7 +274,7 @@ def main():
             quarantine.append({"id": iid, "code": ind["code"], "source": ind["source"], "title": ind["title"], "reasons": reasons, "at": stamp, "kept_previous": bool(old)})
         if old:
             obs[iid] = old; catalog.append(old_meta); validation[iid] = prev["validation"].get(iid, {})
-    if len(catalog) < (0.9 * len(prev["catalog"]) if prev else 100):
+    if len(catalog) < (0.9 * len(prev["catalog"]) if prev else MINIMUM):
         print("\n".join(log)); print(json.dumps(quarantine, indent=1)[:6000])
         raise SystemExit(f"only {len(catalog)} indicators passed; refusing to publish")
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)

@@ -1,14 +1,15 @@
 {
   "name": "asankh-orbit",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "doc": "docs",
-    "test": "tests"
-  },
+  "description": "AsankhOrbit global data intelligence platform",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest run",
+    "prepare-data": "node scripts/build-geo.mjs && node scripts/publish-data.mjs && node scripts/copy-research.mjs && node scripts/build-brand.mjs",
+    "build": "npm run prepare-data && astro build",
+    "dev": "astro dev",
+    "serve": "node scripts/serve.mjs",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "e2e": "playwright test"
   },
   "repository": {
     "type": "git",
@@ -16,7 +17,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "bugs": {
     "url": "https://github.com/sahiljangra12/asankh-orbit/issues"
   },
@@ -35,7 +36,7 @@
     "typescript": "^5.9.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.1",
+    "@playwright/test": "^1.63.0",
     "@types/d3-array": "^3.2.2",
     "@types/d3-geo": "^3.1.1",
     "@types/d3-scale": "^4.0.9",
@@ -48,5 +49,11 @@
     "topojson-simplify": "^3.0.3",
     "vitest": "^5.1.2",
     "world-atlas": "^2.0.2"
+  },
+  "type": "module",
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2"
   }
 }

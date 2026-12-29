@@ -1,0 +1,28 @@
+---
+import Base from '@/layouts/Base.astro'; import { REPO, url } from '@/server/site'; import { manifest } from '@/server/db'; const b = new URL(url('data/v1/'), Astro.site).href, m = manifest();
+const E = [['manifest.json', 'Current version, checksums and change history'], ['countries.json', 'Countries, territories and economies with codes, region and income group'], ['regions.json', 'Regions, income groups and other groups'], ['indicators.json', 'All indicators with unit, years, coverage and licence'], ['sources.json', 'Sources and licences'], ['indicators/{id}.json', 'One indicator, all places and years'], ['csv/{id}.csv', 'The same as a plain table'], ['countries/{code}.json', 'One country, all indicators'], ['validation/{id}.json', 'Checks, flags and withheld values for one indicator'], ['crosscheck.json', 'Results of the independent checks'], ['quarantine.json', 'Series on hold, with the reason'], ['releases.json', 'History of data versions']];
+---
+<Base title="Downloads and data API" path="downloads/" description="Free CSV and JSON files for every indicator and country, with stable addresses and examples in Python, R and JavaScript." crumbs={[['Downloads and API', 'downloads/']]}>
+<div class="title"><h1>Downloads and API</h1><p class="lead">Every number on this site is in a plain file at a stable address. No key and no account are needed.</p><div class="row" style="margin-top:22px"><a class="btn primary" href={url('datasets/')}>Pick a dataset</a><a class="btn" href={`${REPO}/tree/data/current`}>Complete snapshot on GitHub</a></div></div>
+<h2 style="font-size:1.5rem;margin-bottom:10px">Addresses</h2><p class="muted" style="margin-bottom:10px;overflow-wrap:anywhere">All paths start with <code>{b}</code></p><div class="tbl"><table><thead><tr><th scope="col">Path</th><th scope="col">Content</th></tr></thead><tbody>{E.map(([a, c]) => <tr><th scope="row"><code>{a.includes('{') ? a : <a href={url('data/v1/' + a)}>{a}</a>}</code></th><td>{c}</td></tr>)}</tbody></table></div>
+<div class="doc" style="margin-top:48px"><h2>How to read an indicator file</h2><p>The <code>data</code> object holds one entry per place. <code>s</code> is the first year and <code>v</code> the list of values, one per year. A missing value is <code>null</code>.</p></div><pre tabindex="0" style="max-width:860px;margin-top:14px">{`{"meta": {"id": "life-expectancy", "unit": "years", ...},
+ "data": {"IND": {"s": 1960, "v": [45.6, 45.8, ...]}}}`}</pre>
+<div class="two" style="margin-top:36px"><div><h3 style="margin-bottom:10px">Python</h3><pre tabindex="0">{`import json, urllib.request
+url = "${b}indicators/life-expectancy.json"
+doc = json.load(urllib.request.urlopen(url))
+ind = doc["data"]["IND"]
+series = {ind["s"] + i: v for i, v in enumerate(ind["v"])}
+print(series[2020])`}</pre></div><div><h3 style="margin-bottom:10px">JavaScript</h3><pre tabindex="0">{`const url = "${b}indicators/life-expectancy.json";
+const doc = await (await fetch(url)).json();
+const { s, v } = doc.data.IND;
+console.log(v[2020 - s]);`}</pre></div><div><h3 style="margin-bottom:10px">R</h3><pre tabindex="0">{`df <- read.csv("${b}csv/life-expectancy.csv")
+india <- subset(df, entity_code == "IND")
+plot(india$year, india$value, type = "l")`}</pre></div><div><h3 style="margin-bottom:10px">Full panel with pandas</h3><pre tabindex="0">{`import pandas as pd
+base = "${b}csv/"
+ids = ["life-expectancy", "gdp-per-capita-ppp"]
+panel = pd.concat([pd.read_csv(f"{base}{i}.csv").assign(indicator=i)
+                   for i in ids])
+wide = panel.pivot(index=["entity_code", "year"],
+                   columns="indicator", values="value")`}</pre></div></div><p class="muted small" style="margin-top:12px">The Python and JavaScript examples run in our automated tests. The R example has not been executed.</p>
+<div class="doc" style="margin-top:44px"><h2>Limits</h2><ul><li>These are static files. The server cannot run queries or filters, so download the file and filter it yourself.</li><li>The address contains <code>v1</code>. If the format ever changes, the new files will get a new address.</li><li>Files are cached for about ten minutes. Compare <code>version</code> to see whether data has changed. The current version is {m.version}.</li><li>The data keeps the licence of its publisher. The code of this site has its own licence.</li><li>Hosting is free and has bandwidth limits. For bulk use, take the snapshot from GitHub.</li></ul></div>
+</Base>

@@ -1,0 +1,16 @@
+{
+ "data_version": "2026.12.29.1229",
+ "created": "2026-12-29T12:29:54Z",
+ "indicators": [
+  {
+   "id": "all",
+   "code": "every World Development Indicators series in the library",
+   "source": "wdi",
+   "official_name": "189 series",
+   "unit": "",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "source_url": "https://datacatalog.worldbank.org/search/dataset/0037712"
+  }
+ ]
+}

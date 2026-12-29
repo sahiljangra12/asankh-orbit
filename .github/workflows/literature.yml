@@ -1,0 +1,25 @@
+name: Literature log
+on:
+  schedule:
+    - cron: "7 17 * * 6"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: literature
+jobs:
+  log:
+    if: vars.AUTOMATION_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - run: scripts/guard.sh
+      - run: python3 pipeline/literature.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save the log if it changed
+        run: |
+          git add research/literature/log.json; git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update literature log"
+          git pull -q --rebase origin main && git push -q origin HEAD:main && gh workflow run deploy.yml --ref main

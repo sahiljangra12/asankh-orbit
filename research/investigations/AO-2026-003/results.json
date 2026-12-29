@@ -1,0 +1,367 @@
+{
+ "from": 2014,
+ "to": 2023,
+ "economies": 217,
+ "indicators": 177,
+ "excluded": [
+  "pm25-above-who",
+  "rail-lines",
+  "rd-technicians",
+  "renewable-electricity-output",
+  "resource-rents",
+  "road-traffic-deaths",
+  "statistical-performance"
+ ],
+ "periodic": [
+  {
+   "id": "account-ownership",
+   "title": "Account ownership at a financial institution or mobile-money provider",
+   "years": 4
+  },
+  {
+   "id": "account-ownership-female",
+   "title": "Account ownership, women",
+   "years": 4
+  },
+  {
+   "id": "diabetes-prevalence",
+   "title": "Diabetes prevalence",
+   "years": 0
+  },
+  {
+   "id": "logistics-index",
+   "title": "Logistics performance index",
+   "years": 4
+  },
+  {
+   "id": "slum-population",
+   "title": "Population living in slums",
+   "years": 6
+  }
+ ],
+ "cells": 384090,
+ "filled": 0.789927,
+ "median_indicator": 0.859908,
+ "worst": [
+  {
+   "id": "multidimensional-poverty-un",
+   "title": "Multidimensional poverty headcount (UNDP)",
+   "topic": "poverty",
+   "filled": 0.0460829,
+   "economies_any": 100
+  },
+  {
+   "id": "rd-expenditure",
+   "title": "Research and development expenditure",
+   "topic": "innovation",
+   "filled": 0.0470046,
+   "economies_any": 102
+  },
+  {
+   "id": "literacy-adult",
+   "title": "Adult literacy rate",
+   "topic": "education",
+   "filled": 0.207834,
+   "economies_any": 132
+  },
+  {
+   "id": "government-debt",
+   "title": "Central government debt",
+   "topic": "economy",
+   "filled": 0.225806,
+   "economies_any": 67
+  },
+  {
+   "id": "literacy-youth",
+   "title": "Youth literacy rate",
+   "topic": "education",
+   "filled": 0.232719,
+   "economies_any": 139
+  },
+  {
+   "id": "poverty-national",
+   "title": "Poverty headcount, national lines",
+   "topic": "poverty",
+   "filled": 0.258525,
+   "economies_any": 146
+  },
+  {
+   "id": "skilled-birth",
+   "title": "Births attended by skilled health staff",
+   "topic": "health",
+   "filled": 0.315207,
+   "economies_any": 173
+  },
+  {
+   "id": "gini-index",
+   "title": "Gini index",
+   "topic": "poverty",
+   "filled": 0.362673,
+   "economies_any": 155
+  },
+  {
+   "id": "income-share-bottom10",
+   "title": "Income share held by lowest 10%",
+   "topic": "poverty",
+   "filled": 0.362673,
+   "economies_any": 155
+  },
+  {
+   "id": "income-share-bottom20",
+   "title": "Income share held by lowest 20%",
+   "topic": "poverty",
+   "filled": 0.362673,
+   "economies_any": 155
+  },
+  {
+   "id": "poverty-upper-middle",
+   "title": "Poverty headcount, upper-middle-income line",
+   "topic": "poverty",
+   "filled": 0.362673,
+   "economies_any": 155
+  },
+  {
+   "id": "poverty-extreme",
+   "title": "Extreme poverty headcount ratio",
+   "topic": "poverty",
+   "filled": 0.362673,
+   "economies_any": 155
+  },
+  {
+   "id": "poverty-lower-middle",
+   "title": "Poverty headcount, lower-middle-income line",
+   "topic": "poverty",
+   "filled": 0.362673,
+   "economies_any": 155
+  },
+  {
+   "id": "income-share-top10",
+   "title": "Income share held by highest 10%",
+   "topic": "poverty",
+   "filled": 0.362673,
+   "economies_any": 155
+  },
+  {
+   "id": "researchers",
+   "title": "Researchers in R&D",
+   "topic": "innovation",
+   "filled": 0.374654,
+   "economies_any": 127
+  }
+ ],
+ "best_n": 37,
+ "under_half": 19,
+ "by_topic": [
+  {
+   "topic": "poverty",
+   "n": 9,
+   "filled": 0.315924
+  },
+  {
+   "topic": "innovation",
+   "n": 6,
+   "filled": 0.510676
+  },
+  {
+   "topic": "education",
+   "n": 15,
+   "filled": 0.575576
+  },
+  {
+   "topic": "governance",
+   "n": 3,
+   "filled": 0.708909
+  },
+  {
+   "topic": "infrastructure",
+   "n": 7,
+   "filled": 0.795194
+  },
+  {
+   "topic": "energy",
+   "n": 14,
+   "filled": 0.808887
+  },
+  {
+   "topic": "health",
+   "n": 20,
+   "filled": 0.812742
+  },
+  {
+   "topic": "employment",
+   "n": 15,
+   "filled": 0.832719
+  },
+  {
+   "topic": "economy",
+   "n": 31,
+   "filled": 0.839646
+  },
+  {
+   "topic": "cities",
+   "n": 7,
+   "filled": 0.846083
+  },
+  {
+   "topic": "agriculture",
+   "n": 11,
+   "filled": 0.868077
+  },
+  {
+   "topic": "technology",
+   "n": 8,
+   "filled": 0.868318
+  },
+  {
+   "topic": "climate",
+   "n": 14,
+   "filled": 0.884891
+  },
+  {
+   "topic": "population",
+   "n": 17,
+   "filled": 0.981025
+  }
+ ],
+ "by_income": [
+  {
+   "income": "Low income",
+   "n": 25,
+   "all": 0.770463
+  },
+  {
+   "income": "Lower middle income",
+   "n": 47,
+   "all": 0.831218
+  },
+  {
+   "income": "Upper middle income",
+   "n": 59,
+   "all": 0.840621
+  },
+  {
+   "income": "High income",
+   "n": 86,
+   "all": 0.738241
+  }
+ ],
+ "territories": {
+  "n": 23,
+  "filled": 0.425841
+ },
+ "countries_only": 0.833092,
+ "by_income_countries": [
+  {
+   "income": "Low income",
+   "n": 25,
+   "all": 0.770463
+  },
+  {
+   "income": "Lower middle income",
+   "n": 47,
+   "all": 0.831218
+  },
+  {
+   "income": "Upper middle income",
+   "n": 58,
+   "all": 0.848461
+  },
+  {
+   "income": "High income",
+   "n": 64,
+   "all": 0.845004
+  }
+ ],
+ "poverty": {
+  "never": 24,
+  "n": 194,
+  "older_than_2018": 37,
+  "median_latest": 2021.0,
+  "by_income": [
+   {
+    "income": "Low income",
+    "none_since_2018": 8,
+    "n": 25
+   },
+   {
+    "income": "Lower middle income",
+    "none_since_2018": 16,
+    "n": 47
+   },
+   {
+    "income": "Upper middle income",
+    "none_since_2018": 16,
+    "n": 58
+   },
+   {
+    "income": "High income",
+    "none_since_2018": 21,
+    "n": 64
+   }
+  ]
+ },
+ "least_covered": [
+  {
+   "code": "LIE",
+   "country": "Liechtenstein",
+   "filled": 0.342373
+  },
+  {
+   "code": "MCO",
+   "country": "Monaco",
+   "filled": 0.394915
+  },
+  {
+   "code": "SMR",
+   "country": "San Marino",
+   "filled": 0.516384
+  },
+  {
+   "code": "PRK",
+   "country": "Korea, Dem. People's Rep.",
+   "filled": 0.524294
+  },
+  {
+   "code": "AND",
+   "country": "Andorra",
+   "filled": 0.528249
+  },
+  {
+   "code": "TUV",
+   "country": "Tuvalu",
+   "filled": 0.555367
+  },
+  {
+   "code": "ERI",
+   "country": "Eritrea",
+   "filled": 0.566667
+  },
+  {
+   "code": "NRU",
+   "country": "Naoero",
+   "filled": 0.567232
+  },
+  {
+   "code": "FSM",
+   "country": "Micronesia, Fed. Sts.",
+   "filled": 0.574011
+  },
+  {
+   "code": "SSD",
+   "country": "South Sudan",
+   "filled": 0.580791
+  }
+ ],
+ "sens": {
+  "any_value": 0.862246,
+  "at_least_5": 0.801114,
+  "countries_only": 0.833092,
+  "all_indicators": 0.763507,
+  "rank_corr_worst": 0.910702
+ },
+ "not_modeled": {
+  "n": 133,
+  "filled": 0.783795,
+  "modeled_filled": 0.808463
+ }
+}

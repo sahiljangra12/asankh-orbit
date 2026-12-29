@@ -11,7 +11,7 @@ export const TOKENS: Record<Theme, Record<string, string>> = {
   },
   light: {
     bg: '#F7F9FC', surface: '#FFFFFF', raised: '#EEF2F8', line: '#D5DCE8', text: '#101827', muted: '#526079',
-    accent: '#2059D5', 'accent-text': '#1B4FC0', 'on-accent': '#FFFFFF', button: '#2059D5', cyan: '#0B7A9E', violet: '#6141D8', pos: '#0B7A5B', warn: '#8F5A00', crit: '#B82F2F',
+    accent: '#2059D5', 'accent-text': '#1B4FC0', 'on-accent': '#FFFFFF', button: '#2059D5', cyan: '#0A7193', violet: '#6141D8', pos: '#0B7A5B', warn: '#8F5A00', crit: '#B82F2F',
     s1: '#2059D5', s2: '#C2660A', s3: '#0E8A6E', s4: '#A23CC0', s5: '#8A7A00', s6: '#0E86AD', s7: '#C43D3D', s8: '#6B4FE0', ctx: '#A7B2C4',
     nodata: '#E6EAF1', 'nodata-ink': '#BAC4D4', border: '#FFFFFF', ocean: '#EAF0F9',
     q0: '#D6E3FF', q1: '#ACC7FB', q2: '#7FA6F2', q3: '#5384E6', q4: '#2F62CE', q5: '#1C459F', q6: '#0F2C6B',
@@ -19,5 +19,7 @@ export const TOKENS: Record<Theme, Record<string, string>> = {
   },
 };
 export const cssVars = (t: Theme) => Object.entries(TOKENS[t]).map(([k, v]) => `--${k}:${v}`).join(';');
-/** Replace every var(--x) in an SVG string by its value, so the file stands on its own. */
-export const resolveVars = (svg: string, t: Theme) => svg.replace(/var\(--([\w-]+)\)/g, (m, k) => TOKENS[t][k] ?? m);
+const hex = (h: string) => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+/** Replace every var(--x), and every mix of two colours, by its value, so an exported file stands on its own. */
+export const resolveVars = (svg: string, t: Theme) => svg.replace(/var\(--([\w-]+)\)/g, (m, k) => TOKENS[t][k] ?? m)
+  .replace(/color-mix\(in oklab, (#\w{6}) (\d+)%, (#\w{6})\)/g, (_, a, p, b) => '#' + hex(a).map((v, i) => Math.round((v * +p + hex(b)[i] * (100 - +p)) / 100).toString(16).padStart(2, '0')).join(''));

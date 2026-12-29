@@ -206,4 +206,3 @@ electricity-carbon-intensity	owid-energy	carbon_intensity_elec	energy,climate	Ca
 electricity-generation	owid-energy	electricity_generation	energy	Electricity generation	TWh	count	1
 electricity-demand-per-capita	owid-energy	electricity_demand_per_capita	energy	Electricity demand per person	kWh per person	rate	0
 multidimensional-poverty-un	wdi	SI.POV.MPUN	poverty	Multidimensional poverty headcount (UNDP)	% of population	share	1
-women-ministers	wdi	SG.GEN.MNST.ZS	governance	Women in ministerial positions	% of ministerial positions	share	1

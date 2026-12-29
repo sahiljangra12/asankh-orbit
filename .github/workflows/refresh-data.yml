@@ -36,11 +36,11 @@ jobs:
             if [ "$off" = "-0500" ] && [ "${{ github.event.schedule }}" != "17 8 * * *" ]; then go=false; fi
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         if: steps.gate.outputs.go == 'true'
       - run: scripts/guard.sh
         if: steps.gate.outputs.go == 'true'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         if: steps.gate.outputs.go == 'true'
         with: { python-version: "3.13", cache: pip, cache-dependency-path: pipeline/requirements.txt }
       - run: pip install -q -r pipeline/requirements.txt

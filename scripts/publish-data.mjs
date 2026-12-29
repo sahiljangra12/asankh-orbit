@@ -31,7 +31,7 @@ const used = new Set(), byEntity = {}, light = [];
 const cell = v => /[",\n]/.test(v) ? `"${v.replaceAll('"', '""')}"` : v;
 for (const c of cat) {
   const data = {};
-  let csv = 'entity_code,entity,entity_type,year,value,unit,indicator,source,release\n';
+  let csv = 'entity_code,entity,entity_type,year,value\n';
   // Reference year: the latest year with at least 75% of the best country coverage. Rankings and map defaults use it.
   const cov = {};
   for (const e of Object.keys(obs[c.id]).sort()) {
@@ -39,9 +39,10 @@ for (const c of cat) {
     (byEntity[e] ??= {})[c.id] = data[e];
     for (const [y, v] of obs[c.id][e]) {
       if (ents[e].type !== 'aggregate') cov[y] = (cov[y] ?? 0) + 1;
-      csv += [e, cell(ents[e].name), ents[e].type, y, v, cell(c.unit), c.id, cell(c.source + ':' + c.code), cell(String(c.release))].join(',') + '\n';
+      csv += [e, cell(ents[e].name), ents[e].type, y, v].join(',') + '\n';
     }
   }
+  c.n_obs = Object.values(obs[c.id]).reduce((a, v) => a + v.length, 0);
   const best = Math.max(...Object.values(cov));
   c.ref_year = Math.max(...Object.keys(cov).map(Number).filter(y => cov[y] >= 0.75 * best));
   c.ref_n = cov[c.ref_year];
@@ -55,7 +56,7 @@ for (const c of cat) {
 const all = Object.values(ents).filter(e => used.has(e.code)).sort((a, b) => a.name.localeCompare(b.name));
 for (const e of all) if (e.type !== 'aggregate') W(`countries/${e.code}.json`, { schema: 1, version: man.version, entity: e, indicators: byEntity[e.code] });
 const src = JSON.parse(readFileSync('pipeline/sources.json', 'utf8'));
-W('manifest.json', { ...man, base: 'data/v1' }); W('releases.json', man.history.slice().reverse());
+W('manifest.json', { ...man, base: 'data/v1', n_published: light.reduce((a, l) => a + l.n_obs, 0) }); W('releases.json', man.history.slice().reverse());
 W('countries.json', all.filter(e => e.type !== 'aggregate')); W('regions.json', all.filter(e => e.type === 'aggregate'));
 W('indicators.json', light); W('sources.json', src); W('quarantine.json', quar); W('crosscheck.json', cross);
 console.log(`published ${light.length} indicators, ${all.filter(e => e.type !== 'aggregate').length} economies, version ${man.version}`);

@@ -1,0 +1,1703 @@
+[
+{
+"id": "population-total",
+"title": "Total population",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "population-growth",
+"title": "Population growth",
+"topic": "population",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "population-density",
+"title": "Population density",
+"topic": "population",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "population-ages-0-14",
+"title": "Population ages 0–14",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "population-ages-15-64",
+"title": "Population ages 15–64",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "population-ages-65-plus",
+"title": "Population ages 65 and above",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "population-female",
+"title": "Female population",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "fertility-rate",
+"title": "Fertility rate",
+"topic": "population",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "birth-rate",
+"title": "Crude birth rate",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "death-rate",
+"title": "Crude death rate",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "adolescent-fertility",
+"title": "Adolescent fertility rate",
+"topic": "population",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "net-migration",
+"title": "Net migration",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "refugees-by-asylum",
+"title": "Refugees by country of asylum (UNHCR mandate)",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "refugees-by-origin",
+"title": "Refugees by country of origin (UNHCR mandate)",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "dependency-ratio",
+"title": "Age dependency ratio",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "dependency-ratio-old",
+"title": "Old-age dependency ratio",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "dependency-ratio-young",
+"title": "Young-age dependency ratio",
+"topic": "population",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-current",
+"title": "GDP (current US$)",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-constant",
+"title": "Real GDP (constant US$)",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-ppp",
+"title": "GDP, PPP (constant international $)",
+"topic": "economy",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-growth",
+"title": "GDP growth",
+"topic": "economy",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-per-capita",
+"title": "GDP per capita (current US$)",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-per-capita-constant",
+"title": "Real GDP per capita (constant US$)",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-per-capita-ppp",
+"title": "GDP per capita, PPP (constant international $)",
+"topic": "economy",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gdp-per-capita-growth",
+"title": "GDP per capita growth",
+"topic": "economy",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "inflation-consumer",
+"title": "Inflation, consumer prices",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "inflation-gdp-deflator",
+"title": "Inflation, GDP deflator",
+"topic": "economy",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gni-per-capita-atlas",
+"title": "GNI per capita, Atlas method",
+"topic": "economy",
+"modeled": false,
+"first_year": 1962,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gni-current",
+"title": "Gross national income (current US$)",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gni-per-capita-ppp",
+"title": "GNI per capita, PPP (current international $)",
+"topic": "economy",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "exports-share-gdp",
+"title": "Exports of goods and services",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "imports-share-gdp",
+"title": "Imports of goods and services",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "trade-share-gdp",
+"title": "Trade openness",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "trade-balance",
+"title": "External balance on goods and services",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "current-account",
+"title": "Current account balance",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "fdi-inflows",
+"title": "Foreign direct investment, net inflows",
+"topic": "economy",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "government-consumption",
+"title": "Government final consumption expenditure",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "government-expense",
+"title": "Government expense",
+"topic": "economy",
+"modeled": false,
+"first_year": 1972,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "government-debt",
+"title": "Central government debt",
+"topic": "economy",
+"modeled": false,
+"first_year": 1989,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "tax-revenue",
+"title": "Tax revenue",
+"topic": "economy",
+"modeled": false,
+"first_year": 1972,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gross-savings",
+"title": "Gross savings",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "capital-formation",
+"title": "Gross capital formation",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "remittances",
+"title": "Personal remittances received",
+"topic": "economy",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "industry-value-added",
+"title": "Industry value added",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "manufacturing-value-added",
+"title": "Manufacturing value added",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "services-value-added",
+"title": "Services value added",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "domestic-credit",
+"title": "Domestic credit to private sector",
+"topic": "economy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "real-interest-rate",
+"title": "Real interest rate",
+"topic": "economy",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "poverty-extreme",
+"title": "Extreme poverty headcount ratio",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1963,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "poverty-lower-middle",
+"title": "Poverty headcount, lower-middle-income line",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1963,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "poverty-upper-middle",
+"title": "Poverty headcount, upper-middle-income line",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1963,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "poverty-national",
+"title": "Poverty headcount, national lines",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1985,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gini-index",
+"title": "Gini index",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1963,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "income-share-top10",
+"title": "Income share held by highest 10%",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1963,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "income-share-bottom20",
+"title": "Income share held by lowest 20%",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1963,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "income-share-bottom10",
+"title": "Income share held by lowest 10%",
+"topic": "poverty",
+"modeled": false,
+"first_year": 1963,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "account-ownership",
+"title": "Account ownership at a financial institution or mobile-money provider",
+"topic": "poverty",
+"modeled": false,
+"first_year": 2011,
+"last_year": 2024,
+"active_years": 4
+},
+{
+"id": "account-ownership-female",
+"title": "Account ownership, women",
+"topic": "poverty",
+"modeled": false,
+"first_year": 2011,
+"last_year": 2024,
+"active_years": 4
+},
+{
+"id": "literacy-adult",
+"title": "Adult literacy rate",
+"topic": "education",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "literacy-youth",
+"title": "Youth literacy rate",
+"topic": "education",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "enrollment-preprimary",
+"title": "Pre-primary school enrollment",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "enrollment-primary",
+"title": "Primary school enrollment",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "enrollment-secondary",
+"title": "Secondary school enrollment",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "enrollment-tertiary",
+"title": "Tertiary school enrollment",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "completion-primary",
+"title": "Primary completion rate",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "completion-lower-secondary",
+"title": "Lower secondary completion rate",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "education-spending",
+"title": "Government expenditure on education",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "education-spending-budget",
+"title": "Government expenditure on education, share of budget",
+"topic": "education",
+"modeled": false,
+"first_year": 1980,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "gender-parity-school",
+"title": "Gender parity index, primary and secondary enrollment",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "pupil-teacher-primary",
+"title": "Pupil–teacher ratio, primary",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "out-of-school-primary",
+"title": "Children out of school",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "attainment-upper-secondary",
+"title": "Adults with at least completed upper secondary education",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "attainment-bachelors",
+"title": "Adults with at least a bachelor's degree",
+"topic": "education",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "life-expectancy",
+"title": "Life expectancy at birth",
+"topic": "health",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "life-expectancy-female",
+"title": "Life expectancy at birth, female",
+"topic": "health",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "life-expectancy-male",
+"title": "Life expectancy at birth, male",
+"topic": "health",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "infant-mortality",
+"title": "Infant mortality rate",
+"topic": "health",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "under5-mortality",
+"title": "Under-5 mortality rate",
+"topic": "health",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "neonatal-mortality",
+"title": "Neonatal mortality rate",
+"topic": "health",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "maternal-mortality",
+"title": "Maternal mortality ratio",
+"topic": "health",
+"modeled": true,
+"first_year": 1985,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "health-spending-gdp",
+"title": "Current health expenditure",
+"topic": "health",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "health-spending-per-capita",
+"title": "Current health expenditure per capita",
+"topic": "health",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "health-out-of-pocket",
+"title": "Out-of-pocket health expenditure",
+"topic": "health",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "hospital-beds",
+"title": "Hospital beds",
+"topic": "health",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "physicians",
+"title": "Physicians",
+"topic": "health",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "nurses",
+"title": "Nurses and midwives",
+"topic": "health",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "immunization-dpt",
+"title": "Immunization, DPT",
+"topic": "health",
+"modeled": false,
+"first_year": 1980,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "immunization-measles",
+"title": "Immunization, measles",
+"topic": "health",
+"modeled": false,
+"first_year": 1980,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "skilled-birth",
+"title": "Births attended by skilled health staff",
+"topic": "health",
+"modeled": false,
+"first_year": 1980,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "tuberculosis-incidence",
+"title": "Incidence of tuberculosis",
+"topic": "health",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "hiv-prevalence",
+"title": "Prevalence of HIV",
+"topic": "health",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "diabetes-prevalence",
+"title": "Diabetes prevalence",
+"topic": "health",
+"modeled": true,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 0
+},
+{
+"id": "stunting",
+"title": "Child stunting (modeled estimate)",
+"topic": "health",
+"modeled": true,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "overweight-children",
+"title": "Child overweight (modeled estimate)",
+"topic": "health",
+"modeled": true,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "road-traffic-deaths",
+"title": "Mortality from road traffic injury",
+"topic": "health",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2019,
+"active_years": 6
+},
+{
+"id": "co2-emissions",
+"title": "Carbon dioxide emissions, excluding land use",
+"topic": "climate",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "co2-per-capita",
+"title": "Carbon dioxide emissions per capita, excluding land use",
+"topic": "climate",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "ghg-emissions",
+"title": "Greenhouse gas emissions, excluding land use",
+"topic": "climate",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "ghg-per-capita",
+"title": "Greenhouse gas emissions per capita, excluding land use",
+"topic": "climate",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "methane-emissions",
+"title": "Methane emissions, excluding land use",
+"topic": "climate",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "nitrous-oxide-emissions",
+"title": "Nitrous oxide emissions, excluding land use",
+"topic": "climate",
+"modeled": true,
+"first_year": 1970,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "co2-intensity-gdp",
+"title": "Carbon intensity of GDP",
+"topic": "climate",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "forest-area",
+"title": "Forest area",
+"topic": "climate",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "pm25-exposure",
+"title": "PM2.5 air pollution, mean annual exposure",
+"topic": "climate",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "pm25-above-who",
+"title": "Population exposed to PM2.5 above WHO guideline",
+"topic": "climate",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2017,
+"active_years": 4
+},
+{
+"id": "protected-terrestrial",
+"title": "Terrestrial protected areas",
+"topic": "climate",
+"modeled": false,
+"first_year": 2013,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "protected-marine",
+"title": "Marine protected areas",
+"topic": "climate",
+"modeled": false,
+"first_year": 2013,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "freshwater-per-capita",
+"title": "Renewable internal freshwater resources per capita",
+"topic": "climate",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "freshwater-withdrawals",
+"title": "Annual freshwater withdrawals",
+"topic": "climate",
+"modeled": false,
+"first_year": 1962,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "water-stress",
+"title": "Level of water stress",
+"topic": "climate",
+"modeled": false,
+"first_year": 1962,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "resource-rents",
+"title": "Total natural resources rents",
+"topic": "climate",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2021,
+"active_years": 8
+},
+{
+"id": "electricity-access",
+"title": "Access to electricity",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "electricity-access-rural",
+"title": "Access to electricity, rural",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "electricity-access-urban",
+"title": "Access to electricity, urban",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "electricity-consumption",
+"title": "Electric power consumption per capita",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "renewable-energy-share",
+"title": "Renewable energy consumption",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "renewable-electricity-output",
+"title": "Renewable electricity output",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2021,
+"active_years": 8
+},
+{
+"id": "fossil-fuel-consumption",
+"title": "Fossil fuel energy consumption",
+"topic": "energy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "energy-intensity",
+"title": "Energy intensity level of primary energy",
+"topic": "energy",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2022,
+"active_years": 9
+},
+{
+"id": "energy-use",
+"title": "Energy use per capita",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "energy-imports",
+"title": "Energy imports, net",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "clean-cooking",
+"title": "Access to clean fuels and technologies for cooking",
+"topic": "energy",
+"modeled": true,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "grid-losses",
+"title": "Electric power transmission and distribution losses",
+"topic": "energy",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "electricity-coal",
+"title": "Electricity production from coal",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "electricity-nuclear",
+"title": "Electricity production from nuclear",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "electricity-hydro",
+"title": "Electricity production from hydroelectric sources",
+"topic": "energy",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "internet-users",
+"title": "Individuals using the Internet",
+"topic": "technology",
+"modeled": false,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "broadband",
+"title": "Fixed broadband subscriptions",
+"topic": "technology",
+"modeled": false,
+"first_year": 1998,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "mobile-subscriptions",
+"title": "Mobile cellular subscriptions",
+"topic": "technology",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "fixed-telephone",
+"title": "Fixed telephone subscriptions",
+"topic": "technology",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "secure-servers",
+"title": "Secure Internet servers",
+"topic": "technology",
+"modeled": false,
+"first_year": 2010,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "hightech-exports",
+"title": "High-technology exports",
+"topic": "technology",
+"modeled": false,
+"first_year": 2007,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "ict-goods-exports",
+"title": "ICT goods exports",
+"topic": "technology",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "ict-service-exports",
+"title": "ICT service exports",
+"topic": "technology",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "unemployment",
+"title": "Unemployment (modeled ILO estimate)",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "unemployment-female",
+"title": "Unemployment, female (modeled ILO estimate)",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "unemployment-male",
+"title": "Unemployment, male (modeled ILO estimate)",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "unemployment-youth",
+"title": "Youth unemployment (modeled ILO estimate)",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "labor-participation",
+"title": "Labor force participation rate",
+"topic": "employment",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "labor-participation-female",
+"title": "Female labor force participation rate",
+"topic": "employment",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "labor-participation-male",
+"title": "Male labor force participation rate",
+"topic": "employment",
+"modeled": true,
+"first_year": 1990,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "employment-ratio",
+"title": "Employment-to-population ratio",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "employment-agriculture",
+"title": "Employment in agriculture",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "employment-industry",
+"title": "Employment in industry",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "employment-services",
+"title": "Employment in services",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "vulnerable-employment",
+"title": "Vulnerable employment",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "self-employed",
+"title": "Self-employed",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "labor-productivity",
+"title": "GDP per person employed, PPP",
+"topic": "employment",
+"modeled": true,
+"first_year": 1991,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "neet-youth",
+"title": "Youth not in education, employment or training",
+"topic": "employment",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "agricultural-land",
+"title": "Agricultural land",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "arable-land",
+"title": "Arable land",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "cereal-yield",
+"title": "Cereal yield",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "food-production-index",
+"title": "Food production index",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "crop-production-index",
+"title": "Crop production index",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "livestock-production-index",
+"title": "Livestock production index",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "fertilizer-consumption",
+"title": "Fertilizer consumption",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "undernourishment",
+"title": "Prevalence of undernourishment",
+"topic": "agriculture",
+"modeled": true,
+"first_year": 2001,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "food-insecurity",
+"title": "Moderate or severe food insecurity",
+"topic": "agriculture",
+"modeled": true,
+"first_year": 2014,
+"last_year": 2024,
+"active_years": 9
+},
+{
+"id": "agriculture-value-added",
+"title": "Agriculture, forestry and fishing value added",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "rural-population",
+"title": "Rural population",
+"topic": "agriculture",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "water-basic",
+"title": "At least basic drinking water services",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "water-safe",
+"title": "Safely managed drinking water services",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "sanitation-basic",
+"title": "At least basic sanitation services",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "sanitation-safe",
+"title": "Safely managed sanitation services",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "open-defecation",
+"title": "People practicing open defecation",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "logistics-index",
+"title": "Logistics performance index",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 2007,
+"last_year": 2022,
+"active_years": 4
+},
+{
+"id": "air-passengers",
+"title": "Air transport, passengers carried",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 1970,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "rail-lines",
+"title": "Rail lines",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 1995,
+"last_year": 2021,
+"active_years": 8
+},
+{
+"id": "container-traffic",
+"title": "Container port traffic",
+"topic": "infrastructure",
+"modeled": false,
+"first_year": 2005,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "women-parliament",
+"title": "Seats held by women in national parliaments",
+"topic": "governance",
+"modeled": false,
+"first_year": 1997,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "oda-received-gni",
+"title": "Net official development assistance received",
+"topic": "governance",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "oda-per-capita",
+"title": "Net official development assistance received per capita",
+"topic": "governance",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "statistical-performance",
+"title": "Statistical performance indicators, overall score",
+"topic": "governance",
+"modeled": false,
+"first_year": 2016,
+"last_year": 2024,
+"active_years": 8
+},
+{
+"id": "rd-expenditure",
+"title": "Research and development expenditure",
+"topic": "innovation",
+"modeled": false,
+"first_year": 1999,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "researchers",
+"title": "Researchers in R&D",
+"topic": "innovation",
+"modeled": false,
+"first_year": 1996,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "rd-technicians",
+"title": "Technicians in R&D",
+"topic": "innovation",
+"modeled": false,
+"first_year": 1996,
+"last_year": 2018,
+"active_years": 5
+},
+{
+"id": "patents-resident",
+"title": "Patent applications, residents",
+"topic": "innovation",
+"modeled": false,
+"first_year": 1980,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "patents-nonresident",
+"title": "Patent applications, nonresidents",
+"topic": "innovation",
+"modeled": false,
+"first_year": 1980,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "journal-articles",
+"title": "Scientific and technical journal articles",
+"topic": "innovation",
+"modeled": false,
+"first_year": 1996,
+"last_year": 2023,
+"active_years": 10
+},
+{
+"id": "ip-receipts",
+"title": "Charges for the use of intellectual property, receipts",
+"topic": "innovation",
+"modeled": false,
+"first_year": 1962,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "urban-population-share",
+"title": "Urban population",
+"topic": "cities",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "urban-population",
+"title": "Urban population, total",
+"topic": "cities",
+"modeled": false,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "urban-growth",
+"title": "Urban population growth",
+"topic": "cities",
+"modeled": false,
+"first_year": 1961,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "largest-city-share",
+"title": "Population in the largest city",
+"topic": "cities",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "agglomerations-million",
+"title": "Population in urban agglomerations of more than 1 million",
+"topic": "cities",
+"modeled": true,
+"first_year": 1960,
+"last_year": 2025,
+"active_years": 10
+},
+{
+"id": "slum-population",
+"title": "Population living in slums",
+"topic": "cities",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2022,
+"active_years": 6
+},
+{
+"id": "sanitation-urban",
+"title": "At least basic sanitation services, urban",
+"topic": "cities",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "water-urban",
+"title": "At least basic drinking water services, urban",
+"topic": "cities",
+"modeled": false,
+"first_year": 2000,
+"last_year": 2024,
+"active_years": 10
+},
+{
+"id": "multidimensional-poverty-un",
+"title": "Multidimensional poverty headcount (UNDP)",
+"topic": "poverty",
+"modeled": false,
+"first_year": 2014,
+"last_year": 2024,
+"active_years": 10
+}
+]

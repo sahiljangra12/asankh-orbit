@@ -59,7 +59,8 @@ def check(rows, meta, entity_codes, this_year):
         errors.append(f"L2 {bad_year} invalid years")
     if bad_val:
         errors.append(f"L2 {bad_val} non-numeric values")
-        return {"status": "failed", "errors": errors, "flags": flags, "stats": {}}
+    if errors and (bad_val or bad_year):
+        return {"status": "failed", "errors": errors, "flags": flags, "stats": {}}  # later checks need clean types
     lo, hi = bounds(meta["kind"], meta["unit"])
     tol = 1e-6 if math.isinf(hi) else (hi - lo) * 1e-4
     out = [(e, y, v) for e, y, v in rows if v < lo - tol or v > hi + tol]

@@ -1,0 +1,2370 @@
+{
+"ABW": {
+"name": "Aruba",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"AFE": {
+"name": "Africa Eastern and Southern",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"AFG": {
+"name": "Afghanistan",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LIC",
+"income_name": "Low income"
+},
+"AFR": {
+"name": "Africa",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"AFW": {
+"name": "Africa Western and Central",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"AGO": {
+"name": "Angola",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"ALB": {
+"name": "Albania",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"AND": {
+"name": "Andorra",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"ARB": {
+"name": "Arab World",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"ARE": {
+"name": "United Arab Emirates",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"ARG": {
+"name": "Argentina",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"ARM": {
+"name": "Armenia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"ASM": {
+"name": "American Samoa",
+"type": "territory",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"ATG": {
+"name": "Antigua and Barbuda",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"AUS": {
+"name": "Australia",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"AUT": {
+"name": "Austria",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"AZE": {
+"name": "Azerbaijan",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"BDI": {
+"name": "Burundi",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"BEA": {
+"name": "East Asia & Pacific (IBRD-only countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"BEC": {
+"name": "Europe & Central Asia (IBRD-only countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"BEL": {
+"name": "Belgium",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"BEN": {
+"name": "Benin",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"BFA": {
+"name": "Burkina Faso",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"BGD": {
+"name": "Bangladesh",
+"type": "country",
+"region": "SAS",
+"region_name": "South Asia",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"BGR": {
+"name": "Bulgaria",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"BHI": {
+"name": "IBRD countries classified as high income",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"BHR": {
+"name": "Bahrain",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"BHS": {
+"name": "Bahamas, The",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"BIH": {
+"name": "Bosnia and Herzegovina",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"BLA": {
+"name": "Latin America & the Caribbean (IBRD-only countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"BLR": {
+"name": "Belarus",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"BLZ": {
+"name": "Belize",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"BMN": {
+"name": "Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"BMU": {
+"name": "Bermuda",
+"type": "territory",
+"region": "NAC",
+"region_name": "North America",
+"income": "HIC",
+"income_name": "High income"
+},
+"BOL": {
+"name": "Bolivia",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"BRA": {
+"name": "Brazil",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"BRB": {
+"name": "Barbados",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"BRN": {
+"name": "Brunei Darussalam",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"BSS": {
+"name": "Sub-Saharan Africa (IBRD-only countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"BTN": {
+"name": "Bhutan",
+"type": "country",
+"region": "SAS",
+"region_name": "South Asia",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"BWA": {
+"name": "Botswana",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"CAA": {
+"name": "Sub-Saharan Africa (IFC classification)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CAF": {
+"name": "Central African Republic",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"CAN": {
+"name": "Canada",
+"type": "country",
+"region": "NAC",
+"region_name": "North America",
+"income": "HIC",
+"income_name": "High income"
+},
+"CEA": {
+"name": "East Asia and the Pacific (IFC classification)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CEB": {
+"name": "Central Europe and the Baltics",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CEU": {
+"name": "Europe and Central Asia (IFC classification)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CHE": {
+"name": "Switzerland",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"CHI": {
+"name": "Channel Islands",
+"type": "territory",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"CHL": {
+"name": "Chile",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"CHN": {
+"name": "China",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"CIV": {
+"name": "Cote d'Ivoire",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"CLA": {
+"name": "Latin America and the Caribbean (IFC classification)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CME": {
+"name": "Middle East and North Africa (IFC classification)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CMR": {
+"name": "Cameroon",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"COD": {
+"name": "Congo, Dem. Rep.",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"COG": {
+"name": "Congo, Rep.",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"COL": {
+"name": "Colombia",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"COM": {
+"name": "Comoros",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"CPV": {
+"name": "Cabo Verde",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"CRI": {
+"name": "Costa Rica",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"CSA": {
+"name": "South Asia (IFC classification)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CSS": {
+"name": "Caribbean small states",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"CUB": {
+"name": "Cuba",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"CUW": {
+"name": "Curacao",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"CYM": {
+"name": "Cayman Islands",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"CYP": {
+"name": "Cyprus",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"CZE": {
+"name": "Czechia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"DEA": {
+"name": "East Asia & Pacific (IDA-eligible countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DEC": {
+"name": "Europe & Central Asia (IDA-eligible countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DEU": {
+"name": "Germany",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"DJI": {
+"name": "Djibouti",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"DLA": {
+"name": "Latin America & the Caribbean (IDA-eligible countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DMA": {
+"name": "Dominica",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"DMN": {
+"name": "Middle East, North Africa, Afghanistan & Pakistan (IDA total)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DNK": {
+"name": "Denmark",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"DNS": {
+"name": "IDA countries in Sub-Saharan Africa not classified as fragile situations",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DOM": {
+"name": "Dominican Republic",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"DSA": {
+"name": "South Asia (IDA-eligible countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DSF": {
+"name": "IDA countries in Sub-Saharan Africa classified as fragile situations",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DSS": {
+"name": "Sub-Saharan Africa (IDA-eligible countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"DZA": {
+"name": "Algeria",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"EAP": {
+"name": "East Asia & Pacific (excluding high income)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"EAR": {
+"name": "Early-demographic dividend",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"EAS": {
+"name": "East Asia & Pacific",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"ECA": {
+"name": "Europe & Central Asia (excluding high income)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"ECS": {
+"name": "Europe & Central Asia",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"ECU": {
+"name": "Ecuador",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"EGY": {
+"name": "Egypt, Arab Rep.",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"EMU": {
+"name": "Euro area",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"ERI": {
+"name": "Eritrea",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"ESP": {
+"name": "Spain",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"EST": {
+"name": "Estonia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"ETH": {
+"name": "Ethiopia",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"EUU": {
+"name": "European Union",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"FCV": {
+"name": "Fragility, Conflict, and Violence (FCV) situations",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"FIN": {
+"name": "Finland",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"FJI": {
+"name": "Fiji",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"FRA": {
+"name": "France",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"FRO": {
+"name": "Faroe Islands",
+"type": "territory",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"FSM": {
+"name": "Micronesia, Fed. Sts.",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"FXS": {
+"name": "IDA countries classified as fragile situations, excluding Sub-Saharan Africa",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"GAB": {
+"name": "Gabon",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"GBR": {
+"name": "United Kingdom",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"GEO": {
+"name": "Georgia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"GHA": {
+"name": "Ghana",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"GIB": {
+"name": "Gibraltar",
+"type": "territory",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"GIN": {
+"name": "Guinea",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"GMB": {
+"name": "Gambia, The",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"GNB": {
+"name": "Guinea-Bissau",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"GNQ": {
+"name": "Equatorial Guinea",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"GRC": {
+"name": "Greece",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"GRD": {
+"name": "Grenada",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"GRL": {
+"name": "Greenland",
+"type": "territory",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"GTM": {
+"name": "Guatemala",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"GUM": {
+"name": "Guam",
+"type": "territory",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"GUY": {
+"name": "Guyana",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"HIC": {
+"name": "High income",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"HKG": {
+"name": "Hong Kong SAR, China",
+"type": "territory",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"HND": {
+"name": "Honduras",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"HPC": {
+"name": "Heavily indebted poor countries (HIPC)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"HRV": {
+"name": "Croatia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"HTI": {
+"name": "Haiti",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"HUN": {
+"name": "Hungary",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"IBB": {
+"name": "IBRD, including blend",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"IBD": {
+"name": "IBRD only",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"IBT": {
+"name": "IDA & IBRD total",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"IDA": {
+"name": "IDA total",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"IDB": {
+"name": "IDA blend",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"IDN": {
+"name": "Indonesia",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"IDX": {
+"name": "IDA only",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"IMN": {
+"name": "Isle of Man",
+"type": "territory",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"IND": {
+"name": "India",
+"type": "country",
+"region": "SAS",
+"region_name": "South Asia",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"INX": {
+"name": "Not classified",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"IRL": {
+"name": "Ireland",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"IRN": {
+"name": "Iran, Islamic Rep.",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"IRQ": {
+"name": "Iraq",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"ISL": {
+"name": "Iceland",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"ISR": {
+"name": "Israel",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"ITA": {
+"name": "Italy",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"JAM": {
+"name": "Jamaica",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"JOR": {
+"name": "Jordan",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"JPN": {
+"name": "Japan",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"KAZ": {
+"name": "Kazakhstan",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"KEN": {
+"name": "Kenya",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"KGZ": {
+"name": "Kyrgyz Republic",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"KHM": {
+"name": "Cambodia",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"KIR": {
+"name": "Kiribati",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"KNA": {
+"name": "St. Kitts and Nevis",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"KOR": {
+"name": "Korea, Rep.",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"KWT": {
+"name": "Kuwait",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"LAC": {
+"name": "Latin America & Caribbean (excluding high income)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"LAO": {
+"name": "Lao PDR",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"LBN": {
+"name": "Lebanon",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"LBR": {
+"name": "Liberia",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"LBY": {
+"name": "Libya",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"LCA": {
+"name": "St. Lucia",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"LCN": {
+"name": "Latin America & Caribbean",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"LDC": {
+"name": "Least developed countries: UN classification",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"LIC": {
+"name": "Low income",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"LIE": {
+"name": "Liechtenstein",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"LKA": {
+"name": "Sri Lanka",
+"type": "country",
+"region": "SAS",
+"region_name": "South Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"LMC": {
+"name": "Lower middle income",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"LMY": {
+"name": "Low & middle income",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"LSO": {
+"name": "Lesotho",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"LTE": {
+"name": "Late-demographic dividend",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"LTU": {
+"name": "Lithuania",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"LUX": {
+"name": "Luxembourg",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"LVA": {
+"name": "Latvia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"MAC": {
+"name": "Macao SAR, China",
+"type": "territory",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"MAF": {
+"name": "St. Martin (French part)",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"MAR": {
+"name": "Morocco",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"MCO": {
+"name": "Monaco",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"MDA": {
+"name": "Moldova",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MDE": {
+"name": "Middle East (developing only)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"MDG": {
+"name": "Madagascar",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"MDV": {
+"name": "Maldives",
+"type": "country",
+"region": "SAS",
+"region_name": "South Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MEA": {
+"name": "Middle East, North Africa, Afghanistan & Pakistan",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"MEX": {
+"name": "Mexico",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MHL": {
+"name": "Marshall Islands",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MIC": {
+"name": "Middle income",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"MKD": {
+"name": "North Macedonia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MLI": {
+"name": "Mali",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"MLT": {
+"name": "Malta",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"MMR": {
+"name": "Myanmar",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"MNA": {
+"name": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"MNE": {
+"name": "Montenegro",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MNG": {
+"name": "Mongolia",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MNP": {
+"name": "Northern Mariana Islands",
+"type": "territory",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"MOZ": {
+"name": "Mozambique",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"MRT": {
+"name": "Mauritania",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"MUS": {
+"name": "Mauritius",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"MWI": {
+"name": "Malawi",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"MYS": {
+"name": "Malaysia",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"NAC": {
+"name": "North America",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"NAF": {
+"name": "North Africa",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"NAM": {
+"name": "Namibia",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"NCL": {
+"name": "New Caledonia",
+"type": "territory",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"NER": {
+"name": "Niger",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"NGA": {
+"name": "Nigeria",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"NIC": {
+"name": "Nicaragua",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"NLD": {
+"name": "Netherlands",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"NOR": {
+"name": "Norway",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"NPL": {
+"name": "Nepal",
+"type": "country",
+"region": "SAS",
+"region_name": "South Asia",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"NRS": {
+"name": "Non-resource rich Sub-Saharan Africa countries",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"NRU": {
+"name": "Naoero",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"NXS": {
+"name": "IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"NZL": {
+"name": "New Zealand",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"OED": {
+"name": "OECD members",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"OMN": {
+"name": "Oman",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"OSS": {
+"name": "Other small states",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"PAK": {
+"name": "Pakistan",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"PAN": {
+"name": "Panama",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"PER": {
+"name": "Peru",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"PHL": {
+"name": "Philippines",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"PLW": {
+"name": "Palau",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"PNG": {
+"name": "Papua New Guinea",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"POL": {
+"name": "Poland",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"PRE": {
+"name": "Pre-demographic dividend",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"PRI": {
+"name": "Puerto Rico (US)",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"PRK": {
+"name": "Korea, Dem. People's Rep.",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LIC",
+"income_name": "Low income"
+},
+"PRT": {
+"name": "Portugal",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"PRY": {
+"name": "Paraguay",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"PSE": {
+"name": "West Bank and Gaza",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"PSS": {
+"name": "Pacific island small states",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"PST": {
+"name": "Post-demographic dividend",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"PYF": {
+"name": "French Polynesia",
+"type": "territory",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"QAT": {
+"name": "Qatar",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"ROU": {
+"name": "Romania",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"RRS": {
+"name": "Resource rich Sub-Saharan Africa countries",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"RUS": {
+"name": "Russian Federation",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"RWA": {
+"name": "Rwanda",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"SAS": {
+"name": "South Asia",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"SAU": {
+"name": "Saudi Arabia",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "HIC",
+"income_name": "High income"
+},
+"SDN": {
+"name": "Sudan",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"SEN": {
+"name": "Senegal",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"SGP": {
+"name": "Singapore",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "HIC",
+"income_name": "High income"
+},
+"SLB": {
+"name": "Solomon Islands",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"SLE": {
+"name": "Sierra Leone",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"SLV": {
+"name": "El Salvador",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"SMR": {
+"name": "San Marino",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"SOM": {
+"name": "Somalia, Fed. Rep.",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"SRB": {
+"name": "Serbia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"SSA": {
+"name": "Sub-Saharan Africa (excluding high income)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"SSD": {
+"name": "South Sudan",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"SSF": {
+"name": "Sub-Saharan Africa",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"SST": {
+"name": "Small states",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"STP": {
+"name": "Sao Tome and Principe",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"SUR": {
+"name": "Suriname",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"SVK": {
+"name": "Slovak Republic",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"SVN": {
+"name": "Slovenia",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"SWE": {
+"name": "Sweden",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "HIC",
+"income_name": "High income"
+},
+"SWZ": {
+"name": "Eswatini",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"SXM": {
+"name": "Sint Maarten (Dutch part)",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"SXZ": {
+"name": "Sub-Saharan Africa excluding South Africa",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"SYC": {
+"name": "Seychelles",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "HIC",
+"income_name": "High income"
+},
+"SYR": {
+"name": "Syrian Arab Republic",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LIC",
+"income_name": "Low income"
+},
+"TCA": {
+"name": "Turks and Caicos Islands",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"TCD": {
+"name": "Chad",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"TEA": {
+"name": "East Asia & Pacific (IDA & IBRD countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"TEC": {
+"name": "Europe & Central Asia (IDA & IBRD countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"TGO": {
+"name": "Togo",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"THA": {
+"name": "Thailand",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"TJK": {
+"name": "Tajikistan",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"TKM": {
+"name": "Turkmenistan",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"TLA": {
+"name": "Latin America & the Caribbean (IDA & IBRD countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"TLS": {
+"name": "Timor-Leste",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"TMN": {
+"name": "Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"TON": {
+"name": "Tonga",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"TSA": {
+"name": "South Asia (IDA & IBRD)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"TSS": {
+"name": "Sub-Saharan Africa (IDA & IBRD countries)",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"TTO": {
+"name": "Trinidad and Tobago",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"TUN": {
+"name": "Tunisia",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"TUR": {
+"name": "Turkiye",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"TUV": {
+"name": "Tuvalu",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"TZA": {
+"name": "Tanzania",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"UGA": {
+"name": "Uganda",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LIC",
+"income_name": "Low income"
+},
+"UKR": {
+"name": "Ukraine",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"UMC": {
+"name": "Upper middle income",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"URY": {
+"name": "Uruguay",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"USA": {
+"name": "United States",
+"type": "country",
+"region": "NAC",
+"region_name": "North America",
+"income": "HIC",
+"income_name": "High income"
+},
+"UZB": {
+"name": "Uzbekistan",
+"type": "country",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"VCT": {
+"name": "St. Vincent and the Grenadines",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"VEN": {
+"name": "Venezuela, RB",
+"type": "country",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"VGB": {
+"name": "British Virgin Islands",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"VIR": {
+"name": "Virgin Islands (U.S.)",
+"type": "territory",
+"region": "LCN",
+"region_name": "Latin America & Caribbean",
+"income": "HIC",
+"income_name": "High income"
+},
+"VNM": {
+"name": "Viet Nam",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"VUT": {
+"name": "Vanuatu",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"WLD": {
+"name": "World",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"WSM": {
+"name": "Samoa",
+"type": "country",
+"region": "EAS",
+"region_name": "East Asia & Pacific",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"XKX": {
+"name": "Kosovo",
+"type": "territory",
+"region": "ECS",
+"region_name": "Europe & Central Asia",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"XZN": {
+"name": "Sub-Saharan Africa excluding South Africa and Nigeria",
+"type": "aggregate",
+"region": null,
+"region_name": null,
+"income": null,
+"income_name": null
+},
+"YEM": {
+"name": "Yemen, Rep.",
+"type": "country",
+"region": "MEA",
+"region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+"income": "LIC",
+"income_name": "Low income"
+},
+"ZAF": {
+"name": "South Africa",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "UMC",
+"income_name": "Upper middle income"
+},
+"ZMB": {
+"name": "Zambia",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+},
+"ZWE": {
+"name": "Zimbabwe",
+"type": "country",
+"region": "SSF",
+"region_name": "Sub-Saharan Africa",
+"income": "LMC",
+"income_name": "Lower middle income"
+}
+}
