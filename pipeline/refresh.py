@@ -151,6 +151,10 @@ def load_owid(source, inds, ents):
     res = {}
     for ind in inds:
         d = df[df["iso_code"].isin(ents.keys()) & df[ind["code"]].notna() & (df["year"] >= start)]
+        if source == "owid-energy":
+            # Publish only rows that Ember covers. electricity_demand is an Ember-only column; rows without it may rest on
+            # Energy Institute data, whose terms limit republication.
+            d = d[d["electricity_demand"].notna()]
         rows = [(a, int(b), float(c)) for a, b, c in zip(d["iso_code"], d["year"], d[ind["code"]])]
         k = cb.loc[ind["code"]]
         src = clean(re.sub(r"\s*\[[^\]]*\]", "", k["source"]))
@@ -161,6 +165,18 @@ def load_owid(source, inds, ents):
             "method": "Processed and harmonised by Our World in Data from the sources named here.", "relevance": "", "original_source": src,
             "periodicity": "Annual", "license": "CC BY 4.0", "release": rel[1] if rel else "", "source_url": f"https://github.com/owid/{repo}"})
     return res, sha256(body)
+
+
+def withhold(iid, rows, rules):
+    """Set aside values that break a documented plausibility rule. They are listed publicly with the source's own number."""
+    keep, held = [], []
+    for e, y, v in rows:
+        r = next((r for r in rules if iid in r["indicators"] and (v > r.get("above", float("inf")) or v < r.get("below", float("-inf")))), None)
+        if r:
+            held.append({"entity": e, "year": y, "source_value": v, "reason": r["reason"]})
+        else:
+            keep.append((e, y, v))
+    return keep, held
 
 
 def read_snapshot(d):
@@ -183,7 +199,7 @@ def main():
     ap.add_argument("--previous"); ap.add_argument("--out", required=True); ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     reg, prev, stamp = registry(), read_snapshot(a.previous), NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
-    reg_hash = sha256((ROOT / "registry/indicators.tsv").read_bytes())[:16]
+    reg_hash = sha256(b"".join((ROOT / f).read_bytes() for f in ("registry/indicators.tsv", "registry/data-rules.json", "pipeline/refresh.py", "pipeline/validate.py")))[:16]
     log = []
     try:
         ents = entities()
@@ -219,6 +235,7 @@ def main():
                 results.update(res)
         except (FetchError, KeyError, ValueError) as e:
             log.append(f"{sid} unavailable: {type(e).__name__}: {e}")
+    rules = json.loads((ROOT / "registry/data-rules.json").read_text())["rules"]
     if prev and not results:
         print("\n".join(log)); print("NO_CHANGE")
         return
@@ -233,7 +250,9 @@ def main():
             rows, meta = r
             meta = {**{k: ind[k] for k in ("id", "source", "code", "topics", "title", "kind", "decimals")},
                     "unit": base_year_unit(ind["unit"], meta["official_name"]), **meta}
+            rows, held = withhold(ind["id"], rows, rules)
             res = check(rows, meta, ents.keys(), NOW.year)
+            res["withheld"] = held
             new = {(e, y): v for e, y, v in rows}
             reasons = list(res["errors"])
             diff, summary = compare_versions(old, new, old_meta, meta)

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "military-expenditure",
+  "code": "MS.MIL.XPND.GD.ZS",
+  "topic": "governance",
+  "title": "Military expenditure",
+  "reason": "Available from the World Bank, but the underlying SIPRI terms do not allow open redistribution. Read it at the source.",
+  "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS"
+ },
+ {
+  "id": "uhc-index",
+  "code": "SH.UHC.SRVS.CV.XD",
+  "topic": "health",
+  "title": "Universal health coverage service index",
+  "reason": "No longer returned by the World Bank API. WHO publishes it under a non-commercial licence."
+ },
+ {
+  "id": "women-business-law",
+  "code": "SG.LAW.INDX",
+  "topic": "governance",
+  "title": "Women, Business and the Law index",
+  "reason": "No longer returned by the World Development Indicators API."
+ },
+ {
+  "id": "trademarks",
+  "code": "IP.TMK.TOTL",
+  "topic": "innovation",
+  "title": "Trademark applications",
+  "reason": "No longer returned by the World Development Indicators API."
+ },
+ {
+  "id": "primary-energy",
+  "code": "",
+  "topic": "energy",
+  "title": "Primary energy by fuel",
+  "reason": "The main global source, the Energy Institute, limits large-scale republication."
+ },
+ {
+  "id": "ai-adoption",
+  "code": "",
+  "topic": "technology",
+  "title": "AI adoption",
+  "reason": "No open dataset yet offers comparable national measurements with broad country coverage."
+ },
+ {
+  "id": "housing-affordability",
+  "code": "",
+  "topic": "cities",
+  "title": "Housing affordability",
+  "reason": "No openly licensed, comparable global series was found."
+ },
+ {
+  "id": "city-level",
+  "code": "",
+  "topic": "cities",
+  "title": "City-level population, green space and heat",
+  "reason": "Current sources describe countries, not individual cities. A city connector is planned."
+ },
+ {
+  "id": "wages",
+  "code": "",
+  "topic": "employment",
+  "title": "Wages and earnings",
+  "reason": "ILO wage series need separate comparability work."
+ },
+ {
+  "id": "institutional-quality",
+  "code": "",
+  "topic": "governance",
+  "title": "Institutional quality",
+  "reason": "Perception-based governance scores need a dedicated uncertainty display before publication."
+ },
+ {
+  "id": "learning-outcomes",
+  "code": "",
+  "topic": "education",
+  "title": "Learning outcomes",
+  "reason": "Harmonised learning scores combine different tests. They need their own comparability notes."
+ },
+ {
+  "id": "temperature",
+  "code": "",
+  "topic": "climate",
+  "title": "Temperature observations",
+  "reason": "Gridded climate data needs area-weighting to country borders. Planned as a separate connector."
+ }
+]

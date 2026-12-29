@@ -15,7 +15,7 @@ def bounds(kind, unit):
     if kind == "years":
         return (0, 120)
     if kind == "growth":
-        return (-100, math.inf)
+        return (-200, math.inf)  # log growth rates can fall below -100
     if kind == "index":
         m = re.search(r"\((\d+)[–-](\d+)\)$", unit)
         if m and int(m[2]) <= 100:

@@ -65,14 +65,32 @@ for iid in ("electricity-access", "urban-population-share", "internet-users"):
         record(f"Population-weighted world average rebuilt: {cat[iid]['title']}", "aggregate", len(q), gap < 3, "3 percentage points (coverage differs by year)", f"largest gap since 2010 is {gap:.2f} points", blocking=False)
 
 
+def ranks(x):
+    o = sorted(range(len(x)), key=x.__getitem__); r = [0.0] * len(x); i = 0
+    while i < len(o):
+        j = i
+        while j + 1 < len(o) and x[o[j + 1]] == x[o[i]]:
+            j += 1
+        for k in range(i, j + 1):
+            r[o[k]] = (i + j) / 2
+        i = j + 1
+    return r
+
+
 def cross(name, iid, other, minr, note, year_min=2000):
+    """Rank correlation is the test, because one faulty country can dominate an ordinary correlation. Both are reported."""
     mine = {(e, y): v for e, y, v in db.execute("select o.e,o.y,o.v from o join e on e.c=o.e where i=? and e.t<>'aggregate' and y>=?", (iid, year_min))}
     ks = [k for k in mine if k in other]
     if len(ks) < 50:
         record(name, "cross-source", len(ks), False, "at least 50 matched values", "too few matched values", blocking=False); return
     a, b = [mine[k] for k in ks], [other[k] for k in ks]
-    r = statistics.correlation(a, b); md = statistics.median(abs(x - y) for x, y in zip(a, b))
-    record(name, "cross-source", len(ks), r > minr, f"correlation above {minr}", f"correlation {r:.4f}, median absolute difference {md:.3g} {cat[iid]['unit']}. {note}", blocking=False)
+    r, rs = statistics.correlation(a, b), statistics.correlation(ranks(a), ranks(b))
+    md = statistics.median(abs(x - y) for x, y in zip(a, b))
+    gap = {}
+    for k, x, y in zip(ks, a, b):
+        gap.setdefault(k[0], []).append(abs(x - y))
+    top = sorted(gap, key=lambda e: -statistics.median(gap[e]))[:3]
+    record(name, "cross-source", len(ks), rs > minr, f"rank correlation above {minr}", f"rank correlation {rs:.3f}, correlation {r:.3f}, median absolute difference {md:.3g} {cat[iid]['unit']}. Largest typical gaps: {', '.join(ents[e]['name'] for e in top)}. {note}", blocking=False)
 
 
 def mine(iid):

@@ -1,0 +1,40 @@
+{
+ "rules": [
+  {
+   "indicators": [
+    "government-debt",
+    "tax-revenue",
+    "government-expense",
+    "domestic-credit"
+   ],
+   "above": 1000,
+   "reason": "More than 1,000% of GDP is not credible for a fiscal or credit ratio. The likely cause is a numerator and denominator in different units."
+  },
+  {
+   "indicators": [
+    "government-debt"
+   ],
+   "below": 0,
+   "reason": "Gross government debt cannot be negative."
+  }
+ ],
+ "cautions": [
+  {
+   "indicators": [
+    "co2-per-capita",
+    "ghg-per-capita",
+    "co2-emissions",
+    "ghg-emissions"
+   ],
+   "entity": "PLW",
+   "note": "The World Bank series (EDGAR) puts Palau far above the Global Carbon Budget estimate, about 83 against 13 tonnes per person in 2024. The gap probably comes from how international fuel is counted. Treat this value with care."
+  },
+  {
+   "indicators": [
+    "freshwater-withdrawals"
+   ],
+   "entity": "EGY",
+   "note": "Values above 100% are possible. The denominator counts only water that originates inside the country, and Egypt relies on the Nile."
+  }
+ ]
+}

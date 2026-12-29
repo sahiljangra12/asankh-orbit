@@ -51,7 +51,6 @@ poverty-extreme	wdi	SI.POV.DDAY	poverty	Extreme poverty headcount ratio	% of pop
 poverty-lower-middle	wdi	SI.POV.LMIC	poverty	Poverty headcount, lower-middle-income line	% of population	share	1
 poverty-upper-middle	wdi	SI.POV.UMIC	poverty	Poverty headcount, upper-middle-income line	% of population	share	1
 poverty-national	wdi	SI.POV.NAHC	poverty	Poverty headcount, national lines	% of population	share	1
-poverty-multidimensional	wdi	SI.POV.MDIM	poverty	Multidimensional poverty headcount	% of population	share	1
 gini-index	wdi	SI.POV.GINI	poverty	Gini index	index (0–100)	index	1
 income-share-top10	wdi	SI.DST.10TH.10	poverty	Income share held by highest 10%	% of income	share	1
 income-share-bottom20	wdi	SI.DST.FRST.20	poverty	Income share held by lowest 20%	% of income	share	1
@@ -88,7 +87,6 @@ physicians	wdi	SH.MED.PHYS.ZS	health	Physicians	per 1,000 people	rate	2
 nurses	wdi	SH.MED.NUMW.P3	health	Nurses and midwives	per 1,000 people	rate	2
 immunization-dpt	wdi	SH.IMM.IDPT	health	Immunization, DPT	% of children ages 12–23 months	share	0
 immunization-measles	wdi	SH.IMM.MEAS	health	Immunization, measles	% of children ages 12–23 months	share	0
-uhc-index	wdi	SH.UHC.SRVS.CV.XD	health	Universal health coverage service index	index (0–100)	index	0
 skilled-birth	wdi	SH.STA.BRTC.ZS	health	Births attended by skilled health staff	% of births	share	1
 tuberculosis-incidence	wdi	SH.TBS.INCD	health	Incidence of tuberculosis	per 100,000 people	rate	0
 hiv-prevalence	wdi	SH.DYN.AIDS.ZS	health	Prevalence of HIV	% of population ages 15–49	share	1
@@ -171,14 +169,10 @@ air-passengers	wdi	IS.AIR.PSGR	infrastructure	Air transport, passengers carried	
 rail-lines	wdi	IS.RRS.TOTL.KM	infrastructure	Rail lines	total route-km	count	0
 container-traffic	wdi	IS.SHP.GOOD.TU	infrastructure	Container port traffic	20-foot equivalent units	count	0
 women-parliament	wdi	SG.GEN.PARL.ZS	governance	Seats held by women in national parliaments	% of seats	share	1
-women-business-law	wdi	SG.LAW.INDX	governance	Women, Business and the Law index	index (0–100)	index	1
 oda-received-gni	wdi	DT.ODA.ODAT.GN.ZS	governance	Net official development assistance received	% of GNI	balance	2
 oda-per-capita	wdi	DT.ODA.ODAT.PC.ZS	governance	Net official development assistance received per capita	current US$	balance	1
-military-expenditure	wdi	MS.MIL.XPND.GD.ZS	governance	Military expenditure	% of GDP	ratio	1
 statistical-performance	wdi	IQ.SPI.OVRL	governance	Statistical performance indicators, overall score	index (0–100)	index	1
 hdi	hdr	hdi	governance	Human Development Index	index (0–1)	index	3
-hdi-female	hdr	hdi_f	governance	Human Development Index, female	index (0–1)	index	3
-hdi-male	hdr	hdi_m	governance	Human Development Index, male	index (0–1)	index	3
 inequality-adjusted-hdi	hdr	ihdi	governance,poverty	Inequality-adjusted Human Development Index	index (0–1)	index	3
 gender-inequality-index	hdr	gii	governance	Gender Inequality Index	index (0–1)	index	3
 gender-development-index	hdr	gdi	governance	Gender Development Index	index (1 = parity)	index	3
@@ -189,7 +183,6 @@ researchers	wdi	SP.POP.SCIE.RD.P6	innovation	Researchers in R&D	per million peop
 rd-technicians	wdi	SP.POP.TECH.RD.P6	innovation	Technicians in R&D	per million people	rate	0
 patents-resident	wdi	IP.PAT.RESD	innovation,technology	Patent applications, residents	applications	count	0
 patents-nonresident	wdi	IP.PAT.NRES	innovation	Patent applications, nonresidents	applications	count	0
-trademarks	wdi	IP.TMK.TOTL	innovation	Trademark applications	applications	count	0
 journal-articles	wdi	IP.JRN.ARTC.SC	innovation,technology	Scientific and technical journal articles	articles	count	0
 ip-receipts	wdi	BX.GSR.ROYL.CD	innovation	Charges for the use of intellectual property, receipts	current US$	money-nominal	0
 urban-population-share	wdi	SP.URB.TOTL.IN.ZS	cities,population	Urban population	% of total population	share	1
@@ -212,3 +205,5 @@ fossil-electricity-share	owid-energy	fossil_share_elec	energy	Fossil share of el
 electricity-carbon-intensity	owid-energy	carbon_intensity_elec	energy,climate	Carbon intensity of electricity	g CO₂e per kWh	rate	0
 electricity-generation	owid-energy	electricity_generation	energy	Electricity generation	TWh	count	1
 electricity-demand-per-capita	owid-energy	electricity_demand_per_capita	energy	Electricity demand per person	kWh per person	rate	0
+multidimensional-poverty-un	wdi	SI.POV.MPUN	poverty	Multidimensional poverty headcount (UNDP)	% of population	share	1
+women-ministers	wdi	SG.GEN.MNST.ZS	governance	Women in ministerial positions	% of ministerial positions	share	1
