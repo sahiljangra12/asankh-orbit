@@ -78,7 +78,7 @@ export function build(s: Spec, docs: Record<string, IndicatorDoc>, ents: Map<str
   if (s.type === 'histogram' || s.type === 'box') {
     const vals = eco.map(e => ({ e, v: val(d, e.code) })).filter((x): x is { e: Entity; v: number } => x.v !== null); if (vals.length < 5) return fail(`Only ${vals.length} countries have a value in ${year}. Choose another year.`);
     const key = (e: Entity) => (s.by === 'income' ? e.income_name : e.region_name) ?? 'Not classified', gs = s.type === 'histogram' ? [{ name: 'All', values: vals.map(x => ({ name: x.e.name, v: x.v })) }] : [...new Set(vals.map(x => key(x.e)))].map(g => ({ name: g, values: vals.filter(x => key(x.e) === g).map(x => ({ name: x.e.name, v: x.v })) })).sort((a, b) => b.values.length - a.values.length);
-    warnings.push('Every country counts once here, whatever its population.'); return { model: { ...base, type: s.type, y: ax, groups: gs, title: s.title ?? `Distribution of ${ax.label}, ${year}`, subtitle: s.subtitle ?? `${vals.length} countries and economies` }, warnings };
+    warnings.push('Every country counts once here, whatever its population.'); return { model: { ...base, type: s.type, y: ax, groups: gs, title: s.title ?? `${ax.label}: spread across countries, ${year}`, subtitle: s.subtitle ?? `${vals.length} countries and economies` }, warnings };
   }
   // scatter and bubble
   const [X, Y] = [D[0], D[1]], need = s.type === 'bubble', dots = eco.map(e => ({ e, x: at(X.data[e.code], year), y: at(Y.data[e.code], year), r: need ? at(pop?.data[e.code], year) : 1 })).filter(q => q.x !== null && q.y !== null && q.r !== null);

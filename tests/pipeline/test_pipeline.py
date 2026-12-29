@@ -40,6 +40,15 @@ class Units(unittest.TestCase):
         k, h = refresh.withhold("government-debt", [("SOM", 2021, 1220628.0), ("IND", 2021, 50.0), ("DOM", 2024, -0.2)], json.loads((R / "registry/data-rules.json").read_text())["rules"]); self.assertEqual(len(k), 1); self.assertEqual({x["source_value"] for x in h}, {1220628.0, -0.2})
 
 
+class PartialGroups(unittest.TestCase):
+    ents = {"WLD": {"type": "aggregate"}, "SAS": {"type": "aggregate"}, **{c: {"type": "country"} for c in ("USA", "CHN", "IND", "FRA")}}; w = {"USA": 26, "CHN": 18, "IND": 4, "FRA": 3}
+    def rows(self, last, world): return [(c, y, 35.0) for y in range(2010, 2025) for c in self.w] + [("WLD", y, 35.0) for y in range(2010, 2025)] + [("SAS", 2025, 9.0), ("WLD", 2025, world)] + [(c, 2025, 15.0) for c in last]
+    def test_false_cliff(self):
+        k, h = refresh.partial_groups(self.rows(["FRA", "IND"], 15.1), {"kind": "share"}, self.ents, self.w); self.assertEqual({(x["entity"], x["year"]) for x in h}, {("WLD", 2025), ("SAS", 2025)}); self.assertIn(("FRA", 2025, 15.0), k); self.assertIn(("WLD", 2024, 35.0), k)
+    def test_leaves_real_changes_and_smooth_estimates(self):
+        for last, world in ((["USA", "CHN", "IND", "FRA"], 15.1), (["FRA"], 35.6)): self.assertEqual(refresh.partial_groups(self.rows(last, world), {"kind": "share"}, self.ents, self.w)[1], [])
+
+
 class Network(unittest.TestCase):
     def test_retry_then_fail(self):
         calls, naps = [], []

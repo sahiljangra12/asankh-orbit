@@ -5,7 +5,7 @@
 | World Bank, World Development Indicators | Published data | CC BY 4.0 | World Bank, World Development Indicators |
 | UNDP, Human Development Report | Published data | CC BY 3.0 IGO | UNDP, Human Development Report |
 | Our World in Data CO₂ dataset, from the Global Carbon Budget | Published data | CC BY 4.0 | Global Carbon Budget, processed by Our World in Data |
-| Our World in Data energy dataset, rows covered by Ember | Published data | CC BY 4.0 | Ember, processed by Our World in Data |
+| Our World in Data energy dataset, rows covered by Ember | Published data | CC BY 4.0 | Ember and Energy Institute, processed by Our World in Data |
 | WHO Global Health Observatory | Cross-check only, not republished | CC BY-NC-SA 3.0 IGO | World Health Organization |
 | Natural Earth, through `world-atlas` | Map geometry, simplified | Public domain | Made with Natural Earth |
 | Geist, Source Serif 4 | Typefaces | SIL Open Font License 1.1 | Vercel; Adobe |

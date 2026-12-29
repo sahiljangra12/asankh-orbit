@@ -180,6 +180,34 @@ def withhold(iid, rows, rules):
     return keep, held
 
 
+def partial_groups(rows, meta, ents, weight):
+    """Set aside group values that rest on too few countries.
+
+    A source may average only the countries that have already reported. When a big economy is still missing, the group value
+    jumps although nothing changed. Test, for each of the last six years: the countries with data hold less than 80% of the
+    GDP held by those of the best earlier year, and the world value moves by more than 10%. From there on, group values are withheld.
+    """
+    if meta["kind"] not in ("share", "ratio", "rate", "balance") or not weight:
+        return rows, []
+    agg = {c for c, e in ents.items() if e["type"] == "aggregate"}; cover, world = {}, {}
+    for e, y, v in rows:
+        if e == "WLD":
+            world[y] = v
+        elif e not in agg:
+            cover[y] = cover.get(y, 0) + weight.get(e, 0)
+    if not world or not cover:
+        return rows, []
+    last, cut = max(max(world), max(cover)), None
+    for y in range(last - 5, last + 1):
+        best = max((w for k, w in cover.items() if y - 10 <= k < y), default=0)
+        if y in world and y - 1 in world and best and cover.get(y, 0) < 0.8 * best and abs(world[y] - world[y - 1]) > 0.1 * max(abs(world[y - 1]), 1):
+            cut = y; break
+    if cut is None:
+        return rows, []
+    why = "Group value from too few countries. Large economies had not reported this year, so the figure is not comparable with earlier years."
+    return [r for r in rows if not (r[0] in agg and r[1] >= cut)], [{"entity": e, "year": y, "source_value": v, "reason": why} for e, y, v in rows if e in agg and y >= cut]
+
+
 def read_snapshot(d):
     d = Path(d) if d else None
     if not d or not (d / "manifest.json").exists():
@@ -242,6 +270,8 @@ def main():
         return
     approved = json.loads((ROOT / "registry/approved-changes.json").read_text())
     obs, catalog, validation, quarantine, updates = {}, [], {}, [], []
+    g = results.get("gdp-constant"); g = g[0] if isinstance(g, tuple) else [(e, y, v) for (e, y), v in prev["obs"].get("gdp-constant", {}).items()] if prev else []
+    weight = {e: v for e, y, v in sorted(g, key=lambda r: r[1]) if ents.get(e, {}).get("type") != "aggregate"}  # latest real GDP
     for ind in reg:
         iid, r = ind["id"], results.get(ind["id"])
         old = prev["obs"].get(iid) if prev else None
@@ -253,6 +283,8 @@ def main():
                     "unit": base_year_unit(ind["unit"], meta["official_name"]), **meta}
             rows, held = withhold(ind["id"], rows, rules)
             res = check(rows, meta, ents.keys(), NOW.year)
+            if not res["errors"]:
+                rows, partial = partial_groups(rows, meta, ents, weight); held += partial
             res["withheld"] = held
             new = {(e, y): v for e, y, v in rows}
             reasons = list(res["errors"])

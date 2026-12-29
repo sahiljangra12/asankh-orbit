@@ -74,7 +74,7 @@ export function renderChart(m: ChartModel, o: Opts): { svg: string; hover: Hover
       legend(se.map(s => [s.name, colors[s.id]])); unitLine(m.y);
       const xs = all.map(p => p[0]), ys = all.map(p => p[1]), from = Math.min(...xs), to = Math.max(...xs), y1 = bottom - S * 1.9;
       const y = scaleY(Math.min(...ys), Math.max(...ys), y1, top + S * 0.4, m.y, m.type === 'area'), x0 = left(y, m.y);
-      const names = m.labels !== false && se.length <= 6 && W0 > 460, lw = names ? Math.min(W0 * 0.24, Math.max(...se.map(s => W(s.name, S))) + S) : S * 1.4, x1 = W0 - pad - lw;
+      const ended = se.filter(s => s.pts.at(-1)![0] >= to - (to - from) * 0.06), names = m.labels !== false && se.length > 1 && se.length <= 6 && W0 > 460, lw = names ? Math.min(W0 * 0.24, Math.max(...ended.map(s => W(s.name, S))) + S) : S * 1.4, x1 = W0 - pad - lw;
       const x = scaleLinear().domain(from === to ? [from - 1, to + 1] : [from, to]).range([x0, x1]);
       out += yAxis(y, m.y, x0, x1);
       const n = Math.max(2, Math.floor((x1 - x0) / (S * 5.5))); for (const t of x.ticks(n).filter(Number.isInteger)) out += text(x(t), y1 + S * 1.6, String(t), { size: S * 0.95, anchor: 'middle' });
@@ -86,7 +86,7 @@ export function renderChart(m: ChartModel, o: Opts): { svg: string; hover: Hover
         const sparse = s.pts.length < (to - from + 1) * 0.6 || s.pts.length < 3;
         const e = s.pts.at(-1)!; for (const [a, b] of sparse ? s.pts : [e]) out += `<circle cx="${f(x(a))}" cy="${f(y(b))}" r="${sparse ? 3.2 : 4}" fill="${c}" stroke="var(--surface)" stroke-width="1.5"/>`;
       }
-      if (names) { const L = se.map(s => ({ s, y: y(s.pts.at(-1)![1]), x: x(s.pts.at(-1)![0]) })).sort((a, b) => a.y - b.y); for (let i = 1; i < L.length; i++) L[i].y = Math.max(L[i].y, L[i - 1].y + S * 1.2); const over = L.length ? L.at(-1)!.y - y1 : 0; if (over > 0) for (let i = L.length - 1, lim = y1; i >= 0; i--) { L[i].y = Math.min(L[i].y, lim); lim = L[i].y - S * 1.2; } for (const l of L) out += text(x1 + S * 0.7, l.y + S * 0.34, clip(l.s.name, S, lw - S * 0.8), { size: S, fill: 'var(--text)' }); }
+      if (names) { const L = ended.map(s => ({ s, y: y(s.pts.at(-1)![1]), x: x(s.pts.at(-1)![0]) })).sort((a, b) => a.y - b.y); for (let i = 1; i < L.length; i++) L[i].y = Math.max(L[i].y, L[i - 1].y + S * 1.2); const over = L.length ? L.at(-1)!.y - y1 : 0; if (over > 0) for (let i = L.length - 1, lim = y1; i >= 0; i--) { L[i].y = Math.min(L[i].y, lim); lim = L[i].y - S * 1.2; } for (const l of L) out += text(x1 + S * 0.7, l.y + S * 0.34, clip(l.s.name, S, lw - S * 0.8), { size: S, fill: 'var(--text)' }); }
       hover = { kind: 'time', x0, x1, y0: top, y1, from: x.domain()[0], to: x.domain()[1], years: [...new Set(xs)].sort((a, b) => a - b) };
     }
   } else if (m.type === 'small') {
