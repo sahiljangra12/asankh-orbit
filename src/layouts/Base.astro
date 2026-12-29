@@ -1,10 +1,10 @@
 ---
-import '@/styles/global.css';
-import Mark from '@/components/Mark.astro';
+import '@/styles/global.css'; import din from '@/assets/fonts/D-DIN-Bold.woff2?url';
+import Mark from '@/components/Mark.astro'; import Photo from '@/components/Photo.astro'; import { photo as shot } from '@/server/photos';
 import { cssVars } from '@/lib/tokens';
 import { NAV, MORE, DATA, HELP, REPO, url } from '@/server/site';
-interface Props { title: string; description: string; path: string; crumbs?: [string, string][]; ld?: object | object[]; noindex?: boolean; image?: string; type?: 'website' | 'article' }
-const { title, description, path, crumbs, ld, noindex, type = 'website' } = Astro.props;
+interface Props { title: string; description: string; path: string; crumbs?: [string, string][]; ld?: object | object[]; noindex?: boolean; photo?: string; tall?: boolean; type?: 'website' | 'article' }
+const { title, description, path, crumbs, ld, noindex, photo, tall, type = 'website' } = Astro.props; const ps = photo ? shot(photo) : null, over = !!photo || path === '';
 const abs = (p: string) => new URL(url(p), Astro.site).href;
 const full = path === '' ? 'AsankhOrbit: explore the world through open data' : `${title} | AsankhOrbit`;
 const lds = [...(ld ? (Array.isArray(ld) ? ld : [ld]) : []), ...(crumbs ? [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', ''], ...crumbs].map(([n, p], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(p) })) }] : [])];
@@ -18,14 +18,15 @@ const csp = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 's
 <meta http-equiv="Content-Security-Policy" content={csp} /><meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>{full}</title><meta name="description" content={description} /><link rel="canonical" href={abs(path)} />
 {noindex && <meta name="robots" content="noindex" />}
-<meta property="og:type" content={type} /><meta property="og:site_name" content="AsankhOrbit" /><meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:url" content={abs(path)} /><meta property="og:image" content={abs('branding/open-graph.png')} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="A globe coloured by life expectancy, with the words One planet, countless questions" /><meta name="twitter:card" content="summary_large_image" />
+<meta property="og:type" content={type} /><meta property="og:site_name" content="AsankhOrbit" /><meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:url" content={abs(path)} /><meta property="og:image" content={abs('branding/open-graph.png')} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="Sunrise over the Earth from orbit, with the words One planet, countless questions" /><meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href={din} as="font" type="font/woff2" crossorigin />
 <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" /><link rel="apple-touch-icon" href={url('apple-touch-icon.png')} /><link rel="alternate" type="application/rss+xml" title="AsankhOrbit research and data updates" href={url('rss.xml')} />
-<meta name="theme-color" content="#05080F" />
+<meta name="theme-color" content="#000000" />
 <style is:inline set:html={`:root{${cssVars('dark')}}html[data-theme=light]{${cssVars('light')}}`}></style>
 <script is:inline>try{var t=localStorage.getItem('ao-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 {lds.map(l => <script is:inline type="application/ld+json" set:html={JSON.stringify(l).replace(/</g, '\\u003c')} />)}
 </head>
-<body data-base={url()}>
+<body data-base={url()} class={over ? 'over' : undefined}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href={url()} aria-label="AsankhOrbit home"><Mark id="hd" /><span>Asankh<span>Orbit</span></span></a>
@@ -38,7 +39,8 @@ const csp = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 's
 <dialog class="menu" id="menu" aria-label="Menu"><div style="display:flex;justify-content:flex-end"><button class="btn icon" data-close aria-label="Close menu"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div><nav aria-label="Menu">{NAV.map(([n, p]) => <a href={url(p)} aria-current={here(p) ? 'page' : undefined}>{n}</a>)}<hr />{[...MORE, ...DATA, ...HELP].map(([n, p]) => <a class="minor" href={url(p)} aria-current={here(p) ? 'page' : undefined}>{n}</a>)}</nav></dialog>
 <dialog id="find" aria-label="Search AsankhOrbit"><div style="padding:16px"><form class="search" action={url('ask/')} role="search" style="position:static"><label class="sr" for="find-q">Search countries, indicators and topics, or ask a question</label><input id="find-q" name="q" type="search" autocomplete="off" placeholder="Country, indicator or question" data-suggest="#find-hits" /></form><ul class="hits" id="find-hits" role="listbox" aria-label="Suggestions"></ul></div></dialog>
 <main id="main" tabindex="-1" style="outline:none">
-{crumbs ? <div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href={url()}>Home</a></li>{crumbs.map(([n, p], i) => <li>{i === crumbs.length - 1 ? <span aria-current="page">{n}</span> : <a href={url(p)}>{n}</a>}</li>)}</ol></nav><slot /></div> : <slot />}
+{ps && <section class:list={['ph', tall && 'tall']}><Photo name={photo!} eager /><div class="wrap ph-in">{crumbs && <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href={url()}>Home</a></li>{crumbs.map(([n, p], i) => <li>{i === crumbs.length - 1 ? <span aria-current="page">{n}</span> : <a href={url(p)}>{n}</a>}</li>)}</ol></nav>}<slot name="hero" /><p class="credit">{ps.caption}. <a href={url(`images/#${ps.slug}`)}>Image: {ps.credit}</a></p></div></section>}
+{crumbs || ps ? <div class="wrap page">{crumbs && !ps && <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href={url()}>Home</a></li>{crumbs.map(([n, p], i) => <li>{i === crumbs.length - 1 ? <span aria-current="page">{n}</span> : <a href={url(p)}>{n}</a>}</li>)}</ol></nav>}<slot /></div> : <slot />}
 </main>
 <footer class="foot"><div class="wrap"><div class="g">
   <div><a class="brand" href={url()} aria-label="AsankhOrbit home"><Mark id="ft" /><span>Asankh<span>Orbit</span></span></a><p class="muted" style="margin-top:14px;max-width:34ch">Explore the world through data. Understand the forces shaping our future.</p><p style="margin-top:14px"><a href="https://sahillab.com">A division of Sahil Lab</a></p></div>

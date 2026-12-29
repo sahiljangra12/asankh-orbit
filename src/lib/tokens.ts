@@ -2,15 +2,15 @@ export type Theme = 'dark' | 'light';
 /** One source for every colour. The layout turns this into CSS variables; exports use the values directly. */
 export const TOKENS: Record<Theme, Record<string, string>> = {
   dark: {
-    bg: '#05080F', surface: '#0C1320', raised: '#131D2F', line: '#22304A', text: '#F3F6FC', muted: '#A6B3C8',
+    bg: '#000000', surface: '#0A0B0E', raised: '#17191E', line: '#2A2D34', text: '#FFFFFF', muted: '#A9AEB8',
     accent: '#397BFF', 'accent-text': '#7FA9FF', 'on-accent': '#FFFFFF', button: '#2B66E3', cyan: '#52D9FF', violet: '#9475FF', pos: '#43D5A0', warn: '#F2B95E', crit: '#FF7474',
     s1: '#397BFF', s2: '#CC7F28', s3: '#22A98B', s4: '#C065D8', s5: '#A79A2C', s6: '#2BA3C9', s7: '#D95F5F', s8: '#8F7BFF', ctx: '#4C5B75',
-    nodata: '#1A2232', 'nodata-ink': '#364460', border: '#05080F', ocean: '#0A1424',
+    nodata: '#1C1F26', 'nodata-ink': '#3E434E', border: '#000000', ocean: '#07090D',
     q0: '#1B2F63', q1: '#22458F', q2: '#2A5FC4', q3: '#397BFF', q4: '#5FA0FF', q5: '#8CC4FF', q6: '#C4E6FF',
     d0: '#F2A65A', d1: '#C4792E', d2: '#7A5432', d3: '#4A5468', d4: '#2F5AA8', d5: '#397BFF', d6: '#9CC0FF',
   },
   light: {
-    bg: '#F7F9FC', surface: '#FFFFFF', raised: '#EEF2F8', line: '#D5DCE8', text: '#101827', muted: '#526079',
+    bg: '#FFFFFF', surface: '#FFFFFF', raised: '#F0F1F3', line: '#D7DADF', text: '#000000', muted: '#565B66',
     accent: '#2059D5', 'accent-text': '#1B4FC0', 'on-accent': '#FFFFFF', button: '#2059D5', cyan: '#0A7193', violet: '#6141D8', pos: '#0B7A5B', warn: '#8F5A00', crit: '#B82F2F',
     s1: '#2059D5', s2: '#C2660A', s3: '#0E8A6E', s4: '#A23CC0', s5: '#8A7A00', s6: '#0E86AD', s7: '#C43D3D', s8: '#6B4FE0', ctx: '#A7B2C4',
     nodata: '#E6EAF1', 'nodata-ink': '#BAC4D4', border: '#FFFFFF', ocean: '#EAF0F9',

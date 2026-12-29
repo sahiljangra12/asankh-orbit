@@ -1,8 +1,8 @@
 ---
 import Base from '@/layouts/Base.astro';
 ---
-<Base title="Compare countries and regions" path="compare/" description="Compare countries, regions and income groups on levels, growth and indexed trends, with checks for units, years and definitions." crumbs={[['Compare', 'compare/']]}>
-<div class="title"><h1>Compare</h1><p class="lead">Put countries, regions or income groups side by side. Weak comparisons are flagged.</p></div>
+<Base title="Compare countries and regions" photo="korea" path="compare/" description="Compare countries, regions and income groups on levels, growth and indexed trends, with checks for units, years and definitions." crumbs={[['Compare', 'compare/']]}>
+<div slot="hero" class="title"><h1>Compare</h1><p class="lead">Put countries, regions or income groups side by side. Weak comparisons are flagged.</p></div>
 <div class="row" id="cp-presets" style="margin-bottom:30px;min-height:36px" aria-label="Examples"></div>
 <div class="work" id="compare"><div class="side"><div id="cp-places"></div><div id="cp-inds" style="display:grid;gap:12px"></div><button class="btn sm" id="cp-add" style="justify-self:start">Add an indicator to the tables</button>
   <fieldset><legend>Period</legend><div class="two" style="gap:12px;grid-template-columns:1fr 1fr"><label class="f">From<select id="cp-from"></select></label><label class="f">To<select id="cp-to"></select></label></div></fieldset>

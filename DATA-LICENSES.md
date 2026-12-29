@@ -15,3 +15,9 @@ not published. Example: military expenditure (SIPRI terms).
 
 Changes made: values are rounded to ten significant digits. Values that break a rule in `registry/data-rules.json` are
 withheld and listed publicly. Nothing else is changed.
+
+## Images and fonts
+
+- Photographs: listed with author, licence and source in `src/content/photos.json` and on the site under Image credits. NASA material follows NASA's media guidelines, and NASA does not endorse this site. Four photographs are CC BY and keep that licence; two are CC0.
+- Country, region and study views: drawn by `scripts/images/render_views.py` from NASA's Blue Marble and Black Marble.
+- D-DIN by Datto: SIL Open Font License 1.1 (`src/assets/fonts/D-DIN-OFL.txt`).

@@ -1,6 +1,6 @@
 ---
-import Base from '@/layouts/Base.astro'; import { TOPICS, url } from '@/server/site'; import { lights } from '@/server/db';
+import Base from '@/layouts/Base.astro'; import Photo from '@/components/Photo.astro'; import { TOPICS, url } from '@/server/site'; import { lights } from '@/server/db';
 ---
 <Base title="Topics" path="topics/" description="Fourteen topics from population to innovation, each with its indicators, charts and country rankings." crumbs={[['Topics', 'topics/']]}>
-<div class="title"><h1>Topics</h1></div><ul class="opts" style="max-width:none">{TOPICS.map(t => <li><a href={url(`topic/${t.id}/`)}><b style="font-size:1.35rem;letter-spacing:-.02em">{t.name}</b><span>{t.q} {lights().filter(l => l.topics.includes(t.id)).length} indicators.</span></a></li>)}</ul>
+<div class="title"><h1>Topics</h1></div><ul class="tiles topics">{TOPICS.map(t => <li><a class="tile" href={url(`topic/${t.id}/`)}><Photo name={t.id} tile /><span><b>{t.name}</b><small>{t.q}</small></span></a></li>)}</ul>
 </Base>

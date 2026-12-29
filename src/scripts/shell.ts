@@ -1,8 +1,10 @@
 import { $, economies, groups, json, lights, link, theme } from './util';
 import { norm } from '@/lib/ask';
 import { esc } from '@/lib/format';
-$('#theme-btn').onclick = () => { const t = theme() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; try { localStorage.setItem('ao-theme', t); } catch {} $('meta[name=theme-color]').setAttribute('content', t === 'dark' ? '#05080F' : '#F7F9FC'); dispatchEvent(new CustomEvent('ao-theme')); };
-$('meta[name=theme-color]').setAttribute('content', theme() === 'dark' ? '#05080F' : '#F7F9FC');
+$('#theme-btn').onclick = () => { const t = theme() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; try { localStorage.setItem('ao-theme', t); } catch {} $('meta[name=theme-color]').setAttribute('content', t === 'dark' ? '#000000' : '#F7F9FC'); dispatchEvent(new CustomEvent('ao-theme')); };
+$('meta[name=theme-color]').setAttribute('content', theme() === 'dark' ? '#000000' : '#F7F9FC');
+const top_ = $('.top'), solid = () => top_.classList.toggle('solid', scrollY > 24); addEventListener('scroll', solid, { passive: true }); solid();
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' }); document.querySelectorAll('[data-rise]').forEach(e => { if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('rise'); io.observe(e); } }); }
 const menu = $<HTMLDialogElement>('#menu'), find = $<HTMLDialogElement>('#find');
 $('#menu-btn').onclick = () => menu.showModal(); $('#find-btn').onclick = () => { find.showModal(); $('#find-q').focus(); };
 for (const d of [menu, find]) d.addEventListener('click', e => { if (e.target === d || (e.target as HTMLElement).closest('[data-close]')) d.close(); });

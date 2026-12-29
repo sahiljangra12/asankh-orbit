@@ -17,7 +17,7 @@ export const TOPICS = [
 export const NAV = [['Explore', 'explore/'], ['Countries', 'countries/'], ['Compare', 'compare/'], ['Data Library', 'datasets/'], ['Chart Studio', 'chart-studio/'], ['Research', 'research/'], ['Methodology', 'methodology/'], ['About', 'about/']] as const;
 export const MORE = [['Ask a question', 'ask/'], ['Statistics lab', 'lab/'], ['Topics', 'topics/'], ['Regions', 'regions/'], ['Cities', 'cities/'], ['Global indicators', 'indicators/'], ['Research calendar', 'calendar/'], ['My workspace', 'workspace/']] as const;
 export const DATA = [['Data sources', 'sources/'], ['Data dictionary', 'dictionary/'], ['Downloads and API', 'downloads/'], ['Updates', 'updates/'], ['Corrections', 'corrections/']] as const;
-export const HELP = [['Help', 'help/'], ['Accessibility', 'accessibility/'], ['Privacy', 'privacy/'], ['Brand', 'brand/']] as const;
+export const HELP = [['Help', 'help/'], ['Accessibility', 'accessibility/'], ['Privacy', 'privacy/'], ['Image credits', 'images/'], ['Brand', 'brand/']] as const;
 export const REPO = 'https://github.com/sahiljangra12/asankh-orbit';
 const B = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 export const url = (p = '') => B + p.replace(/^\//, '');
