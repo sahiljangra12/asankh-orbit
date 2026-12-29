@@ -6,7 +6,7 @@
 |---|---|---|
 | Refresh data | Daily, 3:17 am | Checks all sources, validates, publishes only verified changes |
 | Test and deploy | After data or code changes | Builds, runs all tests, deploys, checks the live site |
-| Operations: health | Daily, about 6 pm | Checks the live site and keeps the schedules switched on |
+| Operations: health | Daily, 5:11 pm in winter and 6:11 pm in summer | Checks the live site and keeps the schedules switched on |
 | Operations: weekly | Sunday morning | Repeats independent checks, reruns the studies, writes a report |
 | Operations: archive | 2nd day of each quarter | Stores the data as a GitHub release |
 | Literature log | Saturday, midday | Confirms references and records searches |

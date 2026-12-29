@@ -16,4 +16,4 @@
 | 12 Security and secrets | Pass | Secret scan in CI; `npm audit` 0 on 2026-12-29 |
 | 13 Destination | Pass | Pages of this repository only |
 | 14 Rollback | Pass | `previous/` on the `data` branch and a data release |
-| 15 Live smoke test | See DEPLOYMENT_STATUS.md | Passes reported before commit `3c8fd4d` do not count |
+| 15 Live smoke test | Pass, 22 of 22 | Passes reported before commit `3c8fd4d` do not count |

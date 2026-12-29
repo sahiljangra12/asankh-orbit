@@ -6,7 +6,7 @@ Measured on 2026-12-29.
 Automated axe checks for WCAG 2 A and AA pass in dark and light themes. Layouts were tested at 13 widths from 320 to 3,440 px. Lighthouse accessibility was 100 on each page measured. Maps and charts have table views, and motion stops when the device asks for reduced motion. Automated tools find only part of all problems; no person who uses assistive technology has tested the site.
 
 ## Performance
-Lighthouse, simulated phone, on a machine that draws the globe in software: content pages 99 to 100, compare 97, explorer 84, homepage 81. The last two were measured before the globe was limited to about 30 frames a second.
+Lighthouse, simulated phone, on a machine that draws the globe in software: content pages 99 to 100, compare 97, explorer 86, homepage 78. Compare has a layout shift of 0.112, above the 0.1 target; homepage and explorer have 0.
 
 ## Security
 - No server, no accounts, no cookies, no tracking, no secrets in the site.
