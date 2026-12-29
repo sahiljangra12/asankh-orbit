@@ -28,7 +28,7 @@ export class LiveChart {
     this.plot.addEventListener('keydown', e => { if (!this.hover || !['ArrowLeft', 'ArrowRight', 'Home', 'End', 'Escape'].includes(e.key)) return; e.preventDefault(); const y = this.hover.years; if (e.key === 'Escape') return this.hide(); this.at = e.key === 'Home' ? 0 : e.key === 'End' ? y.length - 1 : Math.max(0, Math.min(y.length - 1, this.at < 0 ? y.length - 1 : this.at + (e.key === 'ArrowRight' ? 1 : -1))); this.year(y[this.at], true); });
     if (o.bar !== false) this.bar();
   }
-  set(m: ChartModel) { this.model = m; if (this.o.head !== false && !this.fixed) { const put = (c: string, t: string | undefined, tag: string, before: boolean) => { let e = this.el.querySelector<HTMLElement>(':scope>.' + c); if (!e) { e = document.createElement(tag); e.className = c; before ? this.el.insertBefore(e, this.plot) : this.plot.after(e); } e.textContent = t ?? ''; e.hidden = !t; }; put('ttl', m.title, 'h3', true); put('sub', m.subtitle, 'p', true); put('src', m.source, 'p', false); } this.draw(); }
+  set(m: ChartModel) { this.model = m; if (this.o.head !== false && !this.fixed) { const put = (c: string, t: string | undefined, tag: string, before: boolean) => { let e = this.el.querySelector<HTMLElement>(':scope>.' + c); if (!e) { e = document.createElement(tag); e.className = c; before ? this.el.insertBefore(e, this.plot) : this.plot.after(e); } e.textContent = t ?? ''; e.hidden = !t; }; put('ttl', m.title, 'h2', true); put('sub', m.subtitle, 'p', true); put('src', m.source, 'p', false); } this.draw(); }
   private fixed = false;
   draw() {
     this.w = Math.round(this.plot.clientWidth) || 720; this.plot.style.aspectRatio = ''; if (this.view === 'table') { this.plot.innerHTML = tableHTML(this.model); return; }
