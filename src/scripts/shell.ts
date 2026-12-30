@@ -1,6 +1,7 @@
 import { $, economies, groups, json, lights, link, theme } from './util';
 import { norm } from '@/lib/ask';
 import { esc } from '@/lib/format';
+import { related } from './pages';
 $('#theme-btn').onclick = () => { const t = theme() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; try { localStorage.setItem('ao-theme', t); } catch {} $('meta[name=theme-color]').setAttribute('content', t === 'dark' ? '#000000' : '#FFFFFF'); dispatchEvent(new CustomEvent('ao-theme')); };
 $('meta[name=theme-color]').setAttribute('content', theme() === 'dark' ? '#000000' : '#FFFFFF');
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' }); document.querySelectorAll('[data-rise]').forEach(e => { if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('rise'); io.observe(e); } }); }
@@ -19,8 +20,8 @@ document.querySelectorAll<HTMLInputElement>('input[data-suggest]').forEach(inp =
   const run = async () => {
     const my = ++n, q = norm(inp.value); sel = -1; if (!q) { box.innerHTML = ''; inp.setAttribute('aria-expanded', 'false'); return; }
     let h: Hit[]; try { h = await all(); } catch { hits = null; return; } if (my !== n) return;
-    const r = h.map(x => ({ x, s: x.n === q ? 100 : x.n.startsWith(q) ? 50 : x.n.split(' ').some(w => w.startsWith(q)) ? 30 : q.split(' ').every(w => x.n.includes(w)) ? 15 : 0 })).filter(r => r.s).sort((a, b) => b.s + b.x.w - a.s - a.x.w || a.x.t.length - b.x.t.length).slice(0, 7);
-    box.innerHTML = [...r.map(({ x }) => `<a href="${esc(link(x.u))}" tabindex="-1"><span>${esc(x.t)}</span><span>${x.k}</span></a>`), ...(q.includes(' ') || !r.length ? [`<a href="${esc(link('ask/?q=' + encodeURIComponent(inp.value)))}" tabindex="-1"><span>Ask: ${esc(inp.value)}</span><span>Question</span></a>`] : [])].map((a, i) => `<li role="option" id="${box.id}-${i}" aria-selected="false">${a}</li>`).join('');
+    const r = h.map(x => ({ x, s: x.n === q ? 100 : x.n.startsWith(q) ? 50 : x.n.split(' ').some(w => w.startsWith(q)) ? 30 : q.split(' ').every(w => x.n.includes(w)) ? 15 : 0 })).filter(r => r.s).sort((a, b) => b.s + b.x.w - a.s - a.x.w || a.x.t.length - b.x.t.length).slice(0, 7), more = r.length < 7 ? await related(inp.value, 7 - r.length, r.map(({ x }) => x.u)) : []; if (my !== n) return;
+    box.innerHTML = [...r.map(({ x }) => `<a href="${esc(link(x.u))}" tabindex="-1"><span>${esc(x.t)}</span><span>${x.k}</span></a>`), ...more.map(e => `<a href="${esc(link(e.u))}" tabindex="-1"><span>${esc(e.t)}</span><span>${esc(e.k)}</span></a>`), ...(q.includes(' ') || !(r.length + more.length) ? [`<a href="${esc(link('ask/?q=' + encodeURIComponent(inp.value)))}" tabindex="-1"><span>Ask: ${esc(inp.value)}</span><span>Question</span></a>`] : [])].map((a, i) => `<li role="option" id="${box.id}-${i}" aria-selected="false">${a}</li>`).join('');
     inp.setAttribute('aria-expanded', 'true');
   };
   inp.addEventListener('input', run); inp.addEventListener('focus', () => { all().catch(() => { hits = null; }); if (inp.value) run(); });
