@@ -1,10 +1,10 @@
 ---
 import Base from '@/layouts/Base.astro'; import { REPO, url } from '@/server/site'; import { economies, lights } from '@/server/db';
 ---
-<Base title="About AsankhOrbit" photo="airglow" path="about/" description="AsankhOrbit is an independent open data observatory and a division of Sahil Lab." crumbs={[['About', 'about/']]}>
+<Base title="About AsankhOrbit" photo="airglow" path="about/" description="AsankhOrbit is an independent open data observatory and a division of Sahil Labs." crumbs={[['About', 'about/']]}>
 <div slot="hero" class="title"><h1>About AsankhOrbit</h1><p class="lead">AsankhOrbit is a free, independent place to explore the world through data. It brings together {lights().length} indicators for {economies().length} countries and economies.</p></div>
 <div class="cols"><div class="doc"><h2>The idea</h2><p>Official data on the world is public, but it is scattered, full of codes and easy to misread. AsankhOrbit puts it in one place, shows where each number comes from, and says clearly when a comparison is weak or a value is missing.</p><p><i>Asankh</i> means countless. <i>Orbit</i> stands for the distance you need to see how things connect.</p>
-<h2>Who runs it</h2><p>AsankhOrbit is a division of <a href="https://sahillab.com">Sahil Lab</a>, founded by Sahil. The lab is independent. It speaks for no university, agency or data publisher, and none of them endorses this site.</p>
+<h2>Who runs it</h2><p>AsankhOrbit is a division of <a href="https://sahillab.com/sahil-labs/">Sahil Labs</a>, founded by Sahil. The lab is independent. It speaks for no university, agency or data publisher, and none of them endorses this site.</p>
 <h2>What it is not</h2><p>It is not an official statistical office and does not produce new measurements. Its studies are not peer reviewed. It gives no financial, medical or policy advice.</p>
 <h2>Money and ads</h2><p>The site carries no ads, sells no data and needs no account. It runs on free public hosting and open-source software.</p></div>
 <aside class="stack"><h2 style="font-size:1.2rem">Read more</h2><ul class="links" style="margin-top:8px"><li><a href={url('methodology/')}>Methodology</a></li><li><a href={url('sources/')}>Data sources</a></li><li><a href={url('research/')}>Research</a></li><li><a href={url('corrections/')}>Corrections</a></li><li><a href={url('brand/')}>Brand</a></li><li><a href={REPO}>Source code</a></li></ul></aside></div>

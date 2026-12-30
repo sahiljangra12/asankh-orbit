@@ -4,7 +4,7 @@
   "description": "AsankhOrbit global data intelligence platform",
   "scripts": {
     "test": "vitest run",
-    "prepare-data": "node scripts/build-geo.mjs && node scripts/publish-data.mjs && node scripts/copy-research.mjs && node scripts/build-brand.mjs",
+    "prepare-data": "node scripts/build-geo.mjs && node scripts/publish-data.mjs && node scripts/copy-research.mjs",
     "build": "npm run prepare-data && astro build",
     "dev": "astro dev",
     "serve": "node scripts/serve.mjs",
