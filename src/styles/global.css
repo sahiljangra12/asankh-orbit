@@ -101,7 +101,7 @@ h1{font-size:clamp(2.3rem,1.3rem + 3.7vw,4.6rem);letter-spacing:0}h2{font-size:c
 /* photo areas keep white text in both themes */
 .ph,.panel,.tile{--L-ink:#fff;--L-text:#fff;--L-mute:#e2e5ea;--L-btn:#fff;--L-btn-ink:#000;--bg:#000;--surface:rgb(0 0 0/.55);--raised:rgb(255 255 255/.14);--line:rgb(255 255 255/.4);--text:#fff;--muted:#e2e5ea;--accent-text:#fff;--cyan:#8fe6ff;color:#fff;background:#000}
 .ph{position:relative;min-height:min(74svh,760px);display:flex;overflow:hidden}.ph.tall{min-height:100svh}.ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
-.ph::after,.panel::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgb(0 0 0/.78),rgb(0 0 0/.5) 38%,transparent 70%),linear-gradient(0deg,rgb(0 0 0/.78),transparent 52%),linear-gradient(180deg,rgb(0 0 0/.68),rgb(0 0 0/.35) 100px,transparent 190px)}
+.ph::after,.panel::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgb(0 0 0/.78),rgb(0 0 0/.5) 38%,transparent 70%),linear-gradient(0deg,rgba(0,0,0,0.78) 0%,rgba(0,0,0,0.699) 10.4%,rgba(0,0,0,0.56) 18.2%,rgba(0,0,0,0.39) 26%,rgba(0,0,0,0.22) 33.8%,rgba(0,0,0,0.081) 41.6%,rgba(0,0,0,0) 52%),linear-gradient(180deg,rgb(0 0 0/.68),rgb(0 0 0/.35) 100px,transparent 190px)}
 .ph-in,.panel>.wrap{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;padding-block:120px 34px;width:min(100% - 2*var(--gut),var(--L-max))}
 .ph .title{margin:0;max-width:760px}.ph .title .lead{max-width:56ch;color:#fff}.ph .crumbs{margin:0 0 auto;color:#e2e5ea;font-size:.85rem}.ph .crumbs li+li::before{color:#aeb4bf}
 .credit{font-size:.78rem;color:#d3d7de;margin-top:34px;max-width:80ch;line-height:1.45}.credit a{color:inherit}
@@ -119,3 +119,5 @@ section.band+section.band{border-top:0}section.band{padding-block:clamp(64px,8.5
 @media(max-width:760px){.top .wrap{min-height:64px}.ph{min-height:84svh}.ph-in{padding-block:86px 26px}.ph::after,.panel::after{background:linear-gradient(0deg,rgb(0 0 0/.92) 8%,rgb(0 0 0/.62) 42%,transparent 72%),linear-gradient(180deg,rgb(0 0 0/.72),rgb(0 0 0/.4) 110px,transparent 190px)}.credit{margin-top:22px}.ph .row .btn,.panel .row .btn{flex:1 1 auto}.tile{aspect-ratio:16/10}}
 @media(max-height:520px) and (orientation:landscape){.ph,.ph.tall,.panel{min-height:max(100svh,420px)}.ph-in,.panel>.wrap{padding-block:84px 20px}}
 @media print{.ph,.panel{min-height:0}.ph-img{display:none}.ph{color:#000}}
+th button{white-space:nowrap}
+@media(max-width:480px){.act .btn{flex:1 1 auto;white-space:nowrap}}
