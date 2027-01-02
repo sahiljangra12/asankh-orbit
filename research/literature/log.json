@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2027-01-02",
  "references": {
   "10.1257/aer.101.7.3078": {
    "doi": "10.1257/aer.101.7.3078",
@@ -14,7 +14,7 @@
    "pages": "3078-3108",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-001",
    "review": "abstract",
@@ -36,7 +36,7 @@
    "pages": "1523-1565",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-001",
    "review": "abstract",
@@ -59,7 +59,7 @@
    "pages": "145-169",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-001",
    "review": "abstract",
@@ -82,7 +82,7 @@
    "pages": null,
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-001",
    "review": "abstract",
@@ -102,7 +102,7 @@
    "pages": "231-248",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-002",
    "review": "metadata only",
@@ -122,7 +122,7 @@
    "pages": "113-158",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-002",
    "review": "metadata only",
@@ -144,7 +144,7 @@
    "pages": "97-120",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-002",
    "review": "abstract",
@@ -165,7 +165,7 @@
    "pages": "925-985",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-002",
    "review": "abstract",
@@ -186,7 +186,7 @@
    "pages": "841",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-002",
    "review": "abstract",
@@ -206,7 +206,7 @@
    "pages": null,
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-003",
    "review": "abstract",
@@ -227,7 +227,7 @@
    "pages": "116-132",
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-003",
    "review": "metadata only",
@@ -250,7 +250,7 @@
    "pages": null,
    "type": "journal-article",
    "corrections": [],
-   "confirmed": "2026-12-29",
+   "confirmed": "2027-01-02",
    "retracted": false,
    "research": "AO-2026-003",
    "review": "abstract",
@@ -263,7 +263,7 @@
    "research": "AO-2026-001",
    "query": "electricity access developing countries",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.47191/jefms/v7-i7-88",
@@ -278,15 +278,15 @@
      "retracted": null
     },
     {
-     "doi": "10.1016/j.jup.2022.101486",
-     "title": "Gauging energy poverty in developing countries with a composite metric of electricity access",
-     "year": 2023,
-     "retracted": null
-    },
-    {
      "doi": "10.1016/j.enpol.2013.08.028",
      "title": "To regulate or not to regulate off-grid electricity access in developing countries",
      "year": 2013,
+     "retracted": null
+    },
+    {
+     "doi": "10.1016/j.jup.2022.101486",
+     "title": "Gauging energy poverty in developing countries with a composite metric of electricity access",
+     "year": 2023,
      "retracted": null
     },
     {
@@ -319,15 +319,63 @@
    "research": "AO-2026-001",
    "query": "electricity access developing countries",
    "source": "OpenAlex",
-   "date": "2026-12-29",
-   "error": "https://api.openalex.org/works?search=electricity%20access%20developing%20countries&per-page=8&filter=type:article&select=doi,title,publication_year,is_retracte",
-   "hits": []
+   "date": "2027-01-02",
+   "hits": [
+    {
+     "doi": "10.1016/j.worlddev.2010.02.021",
+     "title": "Access and Affordability of Electricity in Developing Countries",
+     "year": 2011,
+     "retracted": false
+    },
+    {
+     "doi": "10.1016/j.enpol.2008.01.041",
+     "title": "Assessment of access to electricity and the socio-economic impacts in rural areas of developing countries",
+     "year": 2008,
+     "retracted": false
+    },
+    {
+     "doi": "10.1016/j.enpol.2018.08.009",
+     "title": "The nexus between access to electricity and labour productivity in developing countries",
+     "year": 2018,
+     "retracted": false
+    },
+    {
+     "doi": "10.1016/j.jup.2022.101486",
+     "title": "Gauging energy poverty in developing countries with a composite metric of electricity access",
+     "year": 2023,
+     "retracted": false
+    },
+    {
+     "doi": "10.1016/j.enpol.2010.05.014",
+     "title": "Estimating rural populations without access to electricity in developing countries through night-time light satellite imagery",
+     "year": 2010,
+     "retracted": false
+    },
+    {
+     "doi": "10.1016/j.renene.2013.01.057",
+     "title": "Alternative pathways for providing access to electricity in developing countries",
+     "year": 2013,
+     "retracted": false
+    },
+    {
+     "doi": "10.1016/j.enpol.2016.04.010",
+     "title": "Mini-grid based off-grid electrification to enhance electricity access in developing countries: What policies may be required?",
+     "year": 2016,
+     "retracted": false
+    },
+    {
+     "doi": "10.1016/j.enpol.2013.08.028",
+     "title": "To regulate or not to regulate off-grid electricity access in developing countries",
+     "year": 2013,
+     "retracted": false
+    }
+   ]
   },
   {
    "research": "AO-2026-001",
    "query": "rural electrification impact evaluation",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.32479/ijeep.8941",
@@ -383,7 +431,7 @@
    "research": "AO-2026-001",
    "query": "rural electrification impact evaluation",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.32479/ijeep.8941",
@@ -439,7 +487,7 @@
    "research": "AO-2026-001",
    "query": "electrification sub-Saharan Africa measurement",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1111/j.1467-6346.2019.08919.x",
@@ -495,7 +543,7 @@
    "research": "AO-2026-001",
    "query": "electrification sub-Saharan Africa measurement",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1038/s41560-024-01609-4",
@@ -528,15 +576,15 @@
      "retracted": false
     },
     {
-     "doi": "10.1088/1748-9326/aa7b29",
-     "title": "Lighting the World: the first application of an open source, spatial electrification tool (OnSSET) on Sub-Saharan Africa",
-     "year": 2017,
-     "retracted": false
-    },
-    {
      "doi": "10.32604/cmc.2020.05598",
      "title": "Microgrids-As-A-Service for Rural Electrification in Sub-Saharan Africa",
      "year": 2020,
+     "retracted": false
+    },
+    {
+     "doi": "10.1088/1748-9326/aa7b29",
+     "title": "Lighting the World: the first application of an open source, spatial electrification tool (OnSSET) on Sub-Saharan Africa",
+     "year": 2017,
      "retracted": false
     },
     {
@@ -551,12 +599,18 @@
    "research": "AO-2026-002",
    "query": "Preston curve life expectancy income",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.18069/firatsbed.1642449",
      "title": "Türkiye in the Framework of the Preston Curve and Wilkinson Hypothesis: The Transformation of Income Growth, Income Distribution, and Life Expectancy",
      "year": 2025,
+     "retracted": null
+    },
+    {
+     "doi": "10.61925/swb.2026.4406",
+     "title": "The Preston Curve Revisited: Income Growth, HealthProgress and the Convergence of Life Expectancy in 158Countries, 1965–2023",
+     "year": 2026,
      "retracted": null
     },
     {
@@ -594,12 +648,6 @@
      "title": "Peculiar Relations of Life Expectancy with Economics according to the Preston Curve and with Cultural Values according to the Hofstede Dimensions in Former Soviet Union and Yugoslavia Countries",
      "year": 2024,
      "retracted": null
-    },
-    {
-     "doi": "10.31988/scitrends.27861",
-     "title": "Life Expectancy Decreased In Many High-Income Nations, Including US And UK",
-     "year": 2018,
-     "retracted": null
     }
    ]
   },
@@ -607,7 +655,7 @@
    "research": "AO-2026-002",
    "query": "Preston curve life expectancy income",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "",
@@ -619,6 +667,12 @@
      "doi": "10.18069/firatsbed.1642449",
      "title": "Türkiye in the Framework of the Preston Curve and Wilkinson Hypothesis: The Transformation of Income Growth, Income Distribution, and Life Expectancy",
      "year": 2025,
+     "retracted": false
+    },
+    {
+     "doi": "10.61925/swb.2026.4406",
+     "title": "The Preston Curve Revisited: Income Growth, HealthProgress and the Convergence of Life Expectancy in 158Countries, 1965–2023",
+     "year": 2026,
      "retracted": false
     },
     {
@@ -650,12 +704,6 @@
      "title": "Mining away the Preston curve",
      "year": 2015,
      "retracted": false
-    },
-    {
-     "doi": "10.1142/s3060901125500309",
-     "title": "Integrating Preston’s Curve and the SDH Framework in China: How Natural Resources, Healthcare, and Environmental Degradation Shape Life Expectancy",
-     "year": 2025,
-     "retracted": false
     }
    ]
   },
@@ -663,7 +711,7 @@
    "research": "AO-2026-002",
    "query": "income and health across countries",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1093/eurpub/ckag169.417",
@@ -719,7 +767,7 @@
    "research": "AO-2026-002",
    "query": "income and health across countries",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1002/hec.918",
@@ -775,7 +823,7 @@
    "research": "AO-2026-002",
    "query": "economic growth mortality decline causality",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1023/a:1020831902045",
@@ -831,7 +879,7 @@
    "research": "AO-2026-002",
    "query": "economic growth mortality decline causality",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "",
@@ -887,7 +935,7 @@
    "research": "AO-2026-003",
    "query": "missing data development indicators",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1016/j.worlddev.2025.106957",
@@ -943,7 +991,7 @@
    "research": "AO-2026-003",
    "query": "missing data development indicators",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1177/09622802231165001",
@@ -970,6 +1018,12 @@
      "retracted": false
     },
     {
+     "doi": "",
+     "title": "Multiple Imputation for Missing Data: Concepts and New Development",
+     "year": 2000,
+     "retracted": false
+    },
+    {
      "doi": "10.1177/000271627139300106",
      "title": "Analysis of Socio-Economic Development Through a System of Indicators",
      "year": 1971,
@@ -979,12 +1033,6 @@
      "doi": "10.1016/j.jspi.2013.04.010",
      "title": "Nonparametric estimation for survival data with censoring indicators missing at random",
      "year": 2013,
-     "retracted": false
-    },
-    {
-     "doi": "",
-     "title": "Multiple Imputation for Missing Data: Concepts and New Development",
-     "year": 2000,
      "retracted": false
     },
     {
@@ -999,7 +1047,7 @@
    "research": "AO-2026-003",
    "query": "statistical capacity developing countries",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.5089/9781475552003.001",
@@ -1055,7 +1103,7 @@
    "research": "AO-2026-003",
    "query": "statistical capacity developing countries",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.52041/serj.v13i2.276",
@@ -1111,7 +1159,7 @@
    "research": "AO-2026-003",
    "query": "World Bank statistical performance indicators",
    "source": "Crossref",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1108/srj-12-2022-0553",
@@ -1156,8 +1204,8 @@
      "retracted": null
     },
     {
-     "doi": "10.3233/sju-1999-16401",
-     "title": "Performance indicators for international statistical organisations",
+     "doi": "10.1177/0258042x9902400208",
+     "title": "World Development Indicators 1997. The World Bank",
      "year": 1999,
      "retracted": null
     }
@@ -1167,7 +1215,7 @@
    "research": "AO-2026-003",
    "query": "World Bank statistical performance indicators",
    "source": "OpenAlex",
-   "date": "2026-12-29",
+   "date": "2027-01-02",
    "hits": [
     {
      "doi": "10.1108/srj-12-2022-0553",
@@ -1200,15 +1248,15 @@
      "retracted": false
     },
     {
-     "doi": "10.3233/sji-230093",
-     "title": "Country statistical capacity: A recent assessment tool and further reflections on the way forward",
-     "year": 2024,
-     "retracted": false
-    },
-    {
      "doi": "10.24818/jamis.2020.03003",
      "title": "Environmental, social, governance (ESG), and financial performance of European banks",
      "year": 2020,
+     "retracted": false
+    },
+    {
+     "doi": "10.3233/sji-230093",
+     "title": "Country statistical capacity: A recent assessment tool and further reflections on the way forward",
+     "year": 2024,
      "retracted": false
     },
     {
